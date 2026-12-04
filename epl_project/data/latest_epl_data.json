@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-04 08:27:35",
+    "timestamp": "2026-12-04 17:30:23",
     "season": 2025,
     "standings": [],
     "fixtures": [],
@@ -7,18 +7,23 @@
     "news": [
         {
             "source": "BBC",
-            "title": "Troy Deeney's Team of the Week: Wirtz, Fernandez, Barnes, Colwill - BBC",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYeThHVDNmZDhfN1V0TWlGQTczY2lHWHVVWXdHdkFwZk1yb1luVVV4NE9Yc0hmLXN1eHY3S3RQN1ZkQ2g2azNqUllLUDU2SHhwdUJLUlFxOFJwRXhXSmhPd0E2UzNSUGJz?oc=5"
+            "title": "Premier League team news, build-up and news conferences: Pochettino, Alonso Arteta all speaking - BBC",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44dWRJal9hRU5icFk1aUlUeWZrbi05RzlBcTJFODlyOGtKejBaQmpjZHAxWkFRem1QZW5ZaDJGR213Sm1UQ2ZvTXBvVlhsdEwtbzVzWmV4UkFoYU9jWjUzQ2J2aFhTQQ?oc=5"
         },
         {
-            "source": "Sky Sports",
-            "title": "Premier League predictions & Jones Knows' best bets: Newcastle vs Sunderland, Tottenham vs Arsenal and more! - Sky Sports",
-            "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSERzSTdlVE5sYXoyZ2lkOGt0aWRWOGJUX3lQMFVGWU1ZMWFlRTgtSHloel9hSURfTmRfOE84WmhhOWxaV0k1VndERUdGOXdoNmxGQ0owVWllWU5ySGw0ODNOZ2tQRXdPUkx0UGxuRTFrbFp3WXJlZWl4QlpkeVdSUmJENlJtdEtQN09FTlZxS05vbzZIN1Y1T25DMkJTYUxwZ1V5TzZDbHl3MklmZ2JjdVptWkQ4TmhUWnJxVEpRQnZRQzZqcDNJekFfRWNwMDY3NlNsYWdlNnFoWGd2a2pOWllRMEVGYVBOUUcw?oc=5"
+            "source": "BBC",
+            "title": "Premier League team news, build-up and news conferences: Pochettino, Alonso, Arteta & more - BBC",
+            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5zZTAtYU8teExhNHNRZnhsckRiOEF3cXpmdWZoUTd1YWFOY1JFcE1jZ2w4T04yWnRnVk1tdzFYTklvRGt5RDZPNS1tdVM3VUhSbkotNW15UzBZam03aUZiaXVnMA?oc=5"
         },
         {
             "source": "The Guardian",
-            "title": "Tottenham 1-1 Fulham: Premier League – as it happened - The Guardian",
-            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOUpCcU5IaHlsVHdKLW9vOWpVSlpvWENGckdtNXVLdm5QUjlZOXBySDduMWFNUUlfRmJqRE1PeFNnY0FFc1Q4Um5TN2VvYU1qdWdnM1F4dHNjOW5DS3RVZmczWm1reGxDa3hfOURuSUJYZjRiM1otdlhUYTJoZVdtV1MzZjl3MkRrSE5NdzZpOTZUWVU1dW9sMTYzd1FNdWN4ZkRKSlZaLU5DYWNDUXNxV1dLTm4?oc=5"
+            "title": "Pochettino says United ‘not in the best mental state’; Nyoni signs six-year Liverpool deal: football – live - The Guardian",
+            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWUNBUTVCYkJrWFk4TUNBRURBWnpwWEdITGJYcUExU01uOHpCRm5mSkJ2T2dqU2c0ZDJIVFI0UEVUUGFxNjBTQy1vb3ZzMm1MaVRkYVlnMEx5RDI5MjdXVDJJQVJnU2FoV2txMHdpMm9oWWtqR1JnSGs5ZV91ZDQ3N3NUdXc0WXJBRkFQTkRWZnRLWmdaWERFR3VhN1BFZzhEMWRhdy11X0t4VUZDcHZKN3N3VWVWVzR1RDNIZmlyaGNoUzdQUzFJ?oc=5"
+        },
+        {
+            "source": "懂球帝",
+            "title": "Fabrizio Romano: Virgil van Dijk undecided on Liverpool future, not offered to Barcelona - 懂球帝",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBMOHhCeFVIZEhiZV82U2g1SkU5Q2k0U1AwNTJmdGVldFIwb0R0cm1nUlRQMmdzOE1TMndHVkptcFlrZ3pWUXJPUVBhdUR2OXc?oc=5"
         },
         {
             "source": "Read Liverpool",
@@ -31,24 +36,19 @@
             "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNajlhZU10N3R3NjF1YUw2WWNRd3plaEV5SE9VNERZU2VySGQ2OG1GZHctV1otUXhTMXhHb2RscUVIdmFlQkpjOExxX3k4dnJXSkVydlJrV1FVSG45S1hkRDJUNXpXV1BPQUpMLVBVYm1TZUxGMGdGLWhQeU5qVWR3U1BjS1pOem1pS1hFTDhlV2g1QjRXekRSRHlvREN1TTN2YnJyaGUxNmNDOXlDT3JvMHlOQWxVWnVkNlpscF9pRlJZTGtJWlk4S2hKQXBkYnA2ZHAzeXVkT3pjOHBNLTNzYWEwaUx5OHN4VTRLTlZISXJsckx4Sm1BX0RsYTJrTHdjUHc?oc=5"
         },
         {
-            "source": "SussexWorld",
-            "title": "'Officially signed' - Fabrizio Romano issues shock agent update for £40m Brighton star - SussexWorld",
-            "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxON21JREFyM3FHdDFfQkZJOUl1X1hNSUdsbDdxUU1laEctN0JwSmFYRXdKMzR3ZzZZM0RSOWdBcG5sSHRMLURpRURWNkF3RFRPTmNLRi1EUnJLajFkUmVEbktRZi1rM0syVnd0RzhBOGU5NGVzQmMwOUJNeTVUQ2FrRkttX1hoSXJWUExsSGpWRFV6cTJCQWl6MTB5SW1EZkQ2ZUlkNnVYcnhpaXlVR3hRUXRRcFJKaWVuc19IWnI4QjJELWpwN2s5MmVlNWx2SUN2a3ppVGJ0TjhBMG1QZml5ZHk5aWJPdkd0TF9DRW5MYmJCLTJMNkE?oc=5"
-        },
-        {
             "source": "The New York Times",
             "title": "The Athletic FC: Ask David Ornstein your questions - The New York Times",
             "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTmlLRFpmSWxfc05fbFZDbE0xdGVvREhOMTlob0VibEV0RlAwT0JQSW8wbHNXazJCVmNmS2RuWHpobjlCT2dMaHBNZldVbVdpTGIyX0pYaEhRV1dJdndsVHNYQXFHVEVOV0N4Nm5SYkEwbGlMb0NrWWhFcldnb1JKMml2VW5fRnNLUk9WQzJwUVVNZlB3VEE?oc=5"
         },
         {
-            "source": "The New York Times",
-            "title": "Manchester United director of football Jason Wilcox leaves club - The Athletic - The New York Times",
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV0xHMWFrUktPNjdTX3JxMnUwRFUtb1FXSGkzd01SWVphbGZ6cnJZM0hRQVFLazJzRTJzYnFvZ2FybElCdWk1UzdmN0pnN0JhQXZpclg3cmZSNGxwWXlWa1BQb0NybVdnX2lkSWtqQXc1TTJSTS1peUtZcHA1RzZnMFFpVS0telBSY05QQUV1NnUycnFG?oc=5"
+            "source": "LiveScore",
+            "title": "Jason Wilcox leaves role as Man Utd director of football - David Ornstein - LiveScore",
+            "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSzJHbmxmamY2YWpmWGtCb3gzQVNjTnhLVW1sa1N3NlcxVFZIUzJRQVFsSDNGLXlULWZuVjhacE9GbFlpVlNGUlRnN1RhcjNkZm5rQk5RU2NCN0NYSnd4aXQ4VTk4TkZhZU9Uai1UTjlPRGRTdlBYc19LSFhSOXgyTEFTaV85b0dFV3BwYjZGWDk3VFNoMjJJY0dJRlBiZnFCT2lwemR2dkZsdWNUSlBVSV9EUFM1STVaMjFmVGIyTHQtZDZ2MXN1c1l4MkVIWXIyNXh4R3MteVVad0FydGRRQ25B?oc=5"
         },
         {
             "source": "The New York Times",
-            "title": "Manchester United director of recruitment Christopher Vivell extends contract - The Athletic - The New York Times",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNenYwOHdzX2JXZ2Q3Smh0cXF4LTRnTms5LTM4djdGMFFrM3hzWHo2UjdPOU9DRVlYNFpVU0VNUnIyeVRqSXZRMnlTaXRNUHF0VFlMczF6c20tNnhIMzl2Zi0yeS1yaVRDY0U3UjNhUWg4M1lVMHgxTzJFZlZhSlUwS0RKU3NlUkNvRmRPV2RPM1praDFMU28zWjYtTzd4WG8?oc=5"
+            "title": "Manchester United director of football Jason Wilcox leaves club - The Athletic - The New York Times",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV0xHMWFrUktPNjdTX3JxMnUwRFUtb1FXSGkzd01SWVphbGZ6cnJZM0hRQVFLazJzRTJzYnFvZ2FybElCdWk1UzdmN0pnN0JhQXZpclg3cmZSNGxwWXlWa1BQb0NybVdnX2lkSWtqQXc1TTJSTS1peUtZcHA1RzZnMFFpVS0telBSY05QQUV1NnUycnFG?oc=5"
         },
         {
             "source": "Sky Sports",
@@ -62,13 +62,28 @@
         },
         {
             "source": "Sky Sports",
-            "title": "Tottenham transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts - Sky Sports",
-            "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWVp3WUhtRmhYc2JBU3ZFTjB6bzlqWTYwcEE1T2tCeVIySGtjTzljdTNVQ3pjSkdqbXY2b1lsT0tNWEk5cW9NRmNfS1RRVy11cFJxT082dEFDdld3X1QxQmhENXJMMzAxOEIyQ3hsSzhtLWNhWXVqa1lWazZKYThqT2J6bHFuQVRhdTk0a1ByaFhOMEZUYjlPVmRHX1BYdDE0WUpGVXNXcTFyRmcwNGJpc0tZVFV0VVQ5OG1QR090bktnRUp1TzZZT3FST0hpX3k5eGVIYkFFbHFsVEtXcXc3b2ZOWVJ5ZzdRQW9QT0pCRQ?oc=5"
+            "title": "Aston Villa transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts - Sky Sports",
+            "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNcjdXYWthZjE3ZWY0LXVtNzl0Ulg2T0ZlcEt5MnAtQURWWGpXOVlwQm53dUtxLTRBZDJNQXRSYzRDYmg5V2NsZmFjZGJVVjYtNlpXdnFqVU40U253dUppX2FqcEN5VGVlZkoxamdFakpFclFrZWFGWUxFOVRSNG1Sb3lhb2VxNW5OTHdZRHZzZGFPNUdJREFiUlYzckcyWkxTUW50TU5BMUxZeFVKMmpVVFl6SFM3S0t3cWlkUFk3UThlZmVhem80akl6S1ZVMzR4a3hYQVh4OG8xS3dFZ291OVdoeWY4MWxBeW1FbU5qd2c2QQ?oc=5"
+        },
+        {
+            "source": "SPOTV NEWS",
+            "title": "[공식발표] 'PL 역대 도움 3위' 파브레가스, 프리미어리그 명예의 전당 입성! 은사 벵거도 축하 \"자격 없다고 생각할 사람 세상에 단 한 명도 없을 것\" - SPOTV NEWS",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzWDlhdzR1eXVmM1V4MW1FcXBmaWZabTlSbnFDX2YxMjRkNTAyZWpWNkRveUZndlBHVEtMdmZrMzcyMm9MZ1dTQ1VnMU1NR3dBV216UEwyTHM5VGo3MmVmMHN5SEdDZXM4cnRPOUdtU2g?oc=5"
         },
         {
             "source": "스포츠조선",
             "title": "\"바지 좀 입어라!\"…축구 유니폼 색깔 논란, 팬들 \"하의 안 입은 줄\" - 스포츠조선",
             "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBIa2l5RGJ6WEhBNndMYnM5SGIybm01ZTF1T2lTMElzWHk4cDZ4VEVlaDBJN0FsR2V3bGNXTXpxSHlDSUFCN0lQSGRGSDZoZ2dSSEFjeDFuamh0TVFCSGJ1alR3bFZWUXZlOEs4bFdkRDdDLVhudnhqSEJRX2htUQ?oc=5"
+        },
+        {
+            "source": "한겨레",
+            "title": "EPL 심판기구, 아스널 ‘요케레스 핸드볼’ 논란 VAR 실수 인정 - 한겨레",
+            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14OGJLLVZPUVM1TmVEMGh2SDVkN3RYN1lmZTgzZ2pjMG1kNW1wOXVUbHdtNnk4RDI2Q3BhTGlISHdzNXB0YXJydVdWQmcyRkhNZDZjSWQxRml3MldWbDhNWDY2d2w?oc=5"
+        },
+        {
+            "source": "국제뉴스",
+            "title": "\"후반 추가시간 5분 바르콜라 극장골\"…리버풀, 선덜랜드 2-1 꺾고 3위 도약 - 국제뉴스",
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NWmhUbXo4NExPTkxqSjRXREN6NzNsVnhFM1diZ0tqMUJMaFZBUmFEdUZBTi1kdklYam9EMUs0U2N4bUgtZGJsdEpldnYybVFBNi1KMnN2TWxZN0V1aDZzejNRdFU1Qzh5U0dMb2hR?oc=5"
         },
         {
             "source": "이투데이",
@@ -77,33 +92,18 @@
         },
         {
             "source": "조선일보",
-            "title": "2대2로 끝났는데… EPL 심판기구, 뒤늦게 \"핸드볼 오심 인정\" - 조선일보",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaU9qQ0owdGNNdWJFVi1CNDFSYXlFWU95VG93ZmRiTlJTb1E5N19zWWFDMS1FUzVJUUpsWDJld1FjVXM0b05nZzdBbERaLXBFWDlINUlaa0wycEY4NWtPTk83S0YwYl96YkFNT3F6MkRUMzJVZ2N3ZU5VSndva2l5OHVMRjFJVlpscXdZ?oc=5"
+            "title": "EPL 명문 맨유, 정말 강등되나...뉴캐슬에 져 리그 3연패+11경기 무승 - 조선일보",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaHZpdk5NX2NqclROclVuNWtid3dweXNveGQ3OFVVT1FwbXQ1V2JQOTdTNVlOdU5tT3lHRlloclpYUFFsd0NEUVhLaHBObUs2c2w0ckxIZlZLdGxmLTVFWklxdWNnU0JNZFo2Vm9QUERVWVh1clhnTEp5SnBaNmtnNVpWZHc4TU10Sy1n?oc=5"
         },
         {
-            "source": "국제뉴스",
-            "title": "\"후반 추가시간 5분 바르콜라 극장골\"…리버풀, 선덜랜드 2-1 꺾고 3위 도약 - 국제뉴스",
-            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NWmhUbXo4NExPTkxqSjRXREN6NzNsVnhFM1diZ0tqMUJMaFZBUmFEdUZBTi1kdklYam9EMUs0U2N4bUgtZGJsdEpldnYybVFBNi1KMnN2TWxZN0V1aDZzejNRdFU1Qzh5U0dMb2hR?oc=5"
+            "source": "스포탈코리아",
+            "title": "'10경기 0골 0도움' 배준호, 끝내 韓 프리미어리거 등극 실패하나! 계약 만료 임박→아스널 16세 천재 임대설까지 - 스포탈코리아",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbHE0R1pIQkhSV3ZYdFBBMkZIbVF4aFd1MmRCek50OTVocVRjcGJnMlU5Q3VzWlltR29vS3ZGZjVkNFhDUzVmNTBQeV8wbUF0WEI5UlZ4TWQtS2VXeElGdEYxYUQ4RUxEMDlrREktczRvS0ZWYWJRSk5hVm9uZU1nb1VR?oc=5"
         },
         {
-            "source": "Manchester City FC",
-            "title": "홀란드, 리즈전 삼중 대기록 달성하며 시티의 승리 가도 복귀 이끌어 - Manchester City FC",
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQVNTQks3eEtNTzAwZndmcEl2ejBhOWZGUWxEX25WYmRaRGwtNlhWMUFJdDdxZC1SeXVPa1F6OWJlbGM2V2dqQ2JnZ3hSZm5WVzA5emdDdUQwajJwT0ZOb3pWUDVIZS1PakN2VmFxRFB4bjdpS2YwaVIxSEpOQmxnNV8zbS15UnBhX19TaGk5RnVXUEd2?oc=5"
-        },
-        {
-            "source": "SPOTV NEWS",
-            "title": "[공식발표] 맨유 결국 수뇌부까지 무너졌다! 'EPL 19위 추락' 월콕스 디렉터 전격 경질…떠나는 순간에도 랫클리프 구단주 저격 \"최소 2건의 영입 무산시켰다\" - SPOTV NEWS",
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XRndWajJUX0pVWlNzbXlhZHdSdnNRTEJUQVNPRFNPN2xUUEdzSWY1Z0hjSkJqTU9ES1VPQTd0TnJibVJOckxyYkNGcGtka0VuRUVsUVE1Rkt1V05vMXdTdHl4Z2VWWjZfNS1YNzVibHo?oc=5"
-        },
-        {
-            "source": "Naver Blog",
-            "title": "[오피셜] 경악 또 경악! 토트넘 미쳤다! \"마침내 손흥민 없이 이길 수 있는 방법 찾았다\" 점유율 앞세운 데 제르비호...6경기 5승으로 챔스 보인다! - Naver Blog",
-            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DVGViRUVxWFVwcjdxSEFnVUE5R3NPSmJZcTI1ejU2THplZ3BERklyS2Z1TWVWSFBlM1hudFNBZ3lDVkEwWFJZZWljTlN1SDJYYnhpdlJJM190R3J2N19N?oc=5"
-        },
-        {
-            "source": "스포츠경향",
-            "title": "‘강등 확률 39.4%’ 포체티노 와도 끝없는 추락···‘리그 19위’ 맨유, 진짜 다가온 강등의 공포 - 스포츠경향",
-            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hRmZvSDFtVGtDMGkybXlvWDlQU3FNWk5la3NCeFlNQ1c1b0oza3NTMldoUmhwSG8zbE1XNWY1ak1JMnNscHM5aXB2Um1SbWNTWEozSHV4UWxzMFM1N2fSAWNBVV95cUxNSkhkSW5mS0VYTVZZY0RVM0xnU09OMWVJVkNjcWNzRGptN0pwVmxEUTNCM3ZqM3NMRmVIay1CMnVpMUtkWjV5RE96Zm94UDVZTGNRdnlIMHRjcHZNQ0ZCQ0NNZWc?oc=5"
+            "source": "엑스포츠뉴스",
+            "title": "손흥민 발굴→맨유 충격 이적 '오피셜' 보인다!…'SON 영입 주도' 前 토트넘 스카우트, 포체티노와 재회하나→'EPL 19위' 구원투수 급부상 - 엑스포츠뉴스",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40bi1rMTQ1TVUzRFpnOHRxank2ZGgyMGVhd0Y1RDRNZHZaRzVjNlZhVUNpcnR4ZzNJNlZqZnZWdGZXZ2pTZTJvb2JkcEtVUUJDVzBFcw?oc=5"
         }
     ],
     "transfers": [
@@ -115,7 +115,7 @@
             "to": "Manchester City"
         },
         {
-            "player": "Summer transfers 2026: All the Chelsea ins, outs and new contracts so far | News | Official Site",
+            "player": "FPL 2026/27: New Chelsea signings prices confirmed | News | Official Site",
             "date": "2026-12-04",
             "type": "Rumor/Verified News",
             "from": "Unknown",
