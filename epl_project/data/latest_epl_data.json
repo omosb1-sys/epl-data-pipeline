@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-04 17:30:23",
+    "timestamp": "2026-12-05 00:18:48",
     "season": 2025,
     "standings": [],
     "fixtures": [],
@@ -7,23 +7,23 @@
     "news": [
         {
             "source": "BBC",
-            "title": "Premier League team news, build-up and news conferences: Pochettino, Alonso Arteta all speaking - BBC",
-            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44dWRJal9hRU5icFk1aUlUeWZrbi05RzlBcTJFODlyOGtKejBaQmpjZHAxWkFRem1QZW5ZaDJGR213Sm1UQ2ZvTXBvVlhsdEwtbzVzWmV4UkFoYU9jWjUzQ2J2aFhTQQ?oc=5"
-        },
-        {
-            "source": "BBC",
             "title": "Premier League team news, build-up and news conferences: Pochettino, Alonso, Arteta & more - BBC",
-            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5zZTAtYU8teExhNHNRZnhsckRiOEF3cXpmdWZoUTd1YWFOY1JFcE1jZ2w4T04yWnRnVk1tdzFYTklvRGt5RDZPNS1tdVM3VUhSbkotNW15UzBZam03aUZiaXVnMA?oc=5"
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB3aFpZY3NKVFl0VEpXUzZKbi15TlRRc2w2cVRuMTl1Y0R1UWxabHhfc0FoQ1UxZXNqTGNLa0RIdjhzUUNmMnFNUEVFOFpfaEF1OGVrRGxCcWJiUkNSQ2dXaDdFUjNVd294WkhubnN0bw?oc=5"
         },
         {
             "source": "The Guardian",
-            "title": "Pochettino says United ‘not in the best mental state’; Nyoni signs six-year Liverpool deal: football – live - The Guardian",
+            "title": "Pochettino says United ‘not in the best mental state’; Nyoni signs six-year Liverpool deal: football – as it happened - The Guardian",
             "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWUNBUTVCYkJrWFk4TUNBRURBWnpwWEdITGJYcUExU01uOHpCRm5mSkJ2T2dqU2c0ZDJIVFI0UEVUUGFxNjBTQy1vb3ZzMm1MaVRkYVlnMEx5RDI5MjdXVDJJQVJnU2FoV2txMHdpMm9oWWtqR1JnSGs5ZV91ZDQ3N3NUdXc0WXJBRkFQTkRWZnRLWmdaWERFR3VhN1BFZzhEMWRhdy11X0t4VUZDcHZKN3N3VWVWVzR1RDNIZmlyaGNoUzdQUzFJ?oc=5"
         },
         {
+            "source": "TNT Sports",
+            "title": "Premier League - Mikel Arteta rules out Max Dowman loan as Trey Nyoni signs new Liverpool contract - TNT Sports",
+            "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNTk1pRnplMzdxeFFTcGx2YVZ0M1NXa2xncWZmTERGNWI2LTc3UkVSQm1SX25IaXpUSzJONktucWM5cGNPUGpFdWRuemR1MENIWnpZeF9mSmotQTV4cnFJQUxZYzd3b1Baa05FdW8wU19UMlJoOElBSjloNks2aFB6LVBzM2F6cHEyWExKT3JWbUt2N0M2bWd3Mk03MzF5XzJMOG1nWGNxMXk2NWZwc3FZVVBOUzYwUzdzelFYTG05aWc5WUkxY3AwYlZYT3R4ejRKTzBPcVhGZkdreldsLUkzRWJmZGFIUlFxZExnTl8zNEE1OUMxSG1CYklBYk9Sa1E0bTNEMG9TLUJGVVd2ZlZpNHpUOHFla18wWmxSYjdGUHY2RWpMNF9wWEJIM3A5MFZ1eGh2UVZDcjZtTVlnbjlMRFk5QlRnNTdDUzZKZG5n?oc=5"
+        },
+        {
             "source": "懂球帝",
-            "title": "Fabrizio Romano: Virgil van Dijk undecided on Liverpool future, not offered to Barcelona - 懂球帝",
-            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBMOHhCeFVIZEhiZV82U2g1SkU5Q2k0U1AwNTJmdGVldFIwb0R0cm1nUlRQMmdzOE1TMndHVkptcFlrZ3pWUXJPUVBhdUR2OXc?oc=5"
+            "title": "Fabrizio Romano: Roma must be creative in January, Lookman deal has room - 懂球帝",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAwYW5ER0FOTGhoUUN0NnlJX1J3WHpoLV9pYkNWOVlYTmhMNWp3VkdyUGQwZG1LS2ExUm9Ya2pBU01sMDYtOTdsSmhDTkRqa0E?oc=5"
         },
         {
             "source": "Read Liverpool",
@@ -31,9 +31,9 @@
             "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLUpKX0NPVThPWFNzTlMwYmE3NkhROEdZdUNnb3dLMjgteHFuV3h1VkM5bGNVbkdRSVhPcDBVY0ZENjZlRi13cElOc3JtUXV6X01Td3FCUnI5aTlvbEt2S0dLNTNEREh1WHlFREdyNXdrU2FZaXllNHA1c09QbmthX1YycGUtcU96UmJMeDVhc3JKNzRzM3JPenlYMzMtRWlwM19kWXVsRmNSQQ?oc=5"
         },
         {
-            "source": "LiveScore",
-            "title": "Fabrizio Romano Transfer News: Hall to Man Utd truth, Arsenal agreement, Real Madrid's next signing - LiveScore",
-            "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNajlhZU10N3R3NjF1YUw2WWNRd3plaEV5SE9VNERZU2VySGQ2OG1GZHctV1otUXhTMXhHb2RscUVIdmFlQkpjOExxX3k4dnJXSkVydlJrV1FVSG45S1hkRDJUNXpXV1BPQUpMLVBVYm1TZUxGMGdGLWhQeU5qVWR3U1BjS1pOem1pS1hFTDhlV2g1QjRXekRSRHlvREN1TTN2YnJyaGUxNmNDOXlDT3JvMHlOQWxVWnVkNlpscF9pRlJZTGtJWlk4S2hKQXBkYnA2ZHAzeXVkT3pjOHBNLTNzYWEwaUx5OHN4VTRLTlZISXJsckx4Sm1BX0RsYTJrTHdjUHc?oc=5"
+            "source": "懂球帝",
+            "title": "Fabrizio Romano: Aston Villa ready to let Tammy Abraham leave in January as West Ham circle - 懂球帝",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB0SGtISjktY0dUX0c4Y1RFTmY3eGRic3kxVGN3V2pkck9YS2J6WUZnWTVYYTNTRkJYTmVKZTZmdFVoZUNfZjJ4N0wyUzJwQ0U?oc=5"
         },
         {
             "source": "The New York Times",
@@ -52,18 +52,33 @@
         },
         {
             "source": "Sky Sports",
+            "title": "Aston Villa transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts - Sky Sports",
+            "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNcjdXYWthZjE3ZWY0LXVtNzl0Ulg2T0ZlcEt5MnAtQURWWGpXOVlwQm53dUtxLTRBZDJNQXRSYzRDYmg5V2NsZmFjZGJVVjYtNlpXdnFqVU40U253dUppX2FqcEN5VGVlZkoxamdFakpFclFrZWFGWUxFOVRSNG1Sb3lhb2VxNW5OTHdZRHZzZGFPNUdJREFiUlYzckcyWkxTUW50TU5BMUxZeFVKMmpVVFl6SFM3S0t3cWlkUFk3UThlZmVhem80akl6S1ZVMzR4a3hYQVh4OG8xS3dFZ291OVdoeWY4MWxBeW1FbU5qd2c2QQ?oc=5"
+        },
+        {
+            "source": "Premier League",
+            "title": "Fixture amendments for Premier League matches in January and early February - Premier League",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaG9pMTJiMldrOGR4cHI3eUk2TktaTXdLOU55aE1rcVdKSmpSelh0LTR4dzk2YWUtWmxvazR0NGhpQVJ2REwxczA5QkR5R2IzT0xJblJBQll4bUh2VlNPdVo0UTBwWFh1ZjFHcnREUy1mcXEwcTY5UEJTa0ZKSy1vUUl0UjFyV3A5UVlCdXZNYWwwRjRCNUtPRTlOc1Z4c09meVBRdHBaemxXZlNldThTUm90SG95V2w0U1kxUVNyMA?oc=5"
+        },
+        {
+            "source": "Sky Sports",
             "title": "Transfer Centre LIVE! Football transfer news, updates and rumours - Sky Sports",
             "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeVdkVlNUdFpSOHJBeFZRaURCSmVRQVozM05xRTIxX0ZFWjdLQm1iWGlLcm5tLVFlRG10M2xjM3g0SUJFbGRld0ppMXNjN05KblBSVTZuSUdHMS1qWDJMQzRJaVI1elBmVG1KWWFQeHZja3VscDRaYnRjQmdRdmNRV0hxRnNzQ3I3dlVCQ251TGYxWnZJeGZaZHFraWxpTGRNaG5haVluQklnamtPYy1ZSlNSak1Ec1d6?oc=5"
         },
         {
-            "source": "Sky Sports",
-            "title": "Man Utd transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts - Sky Sports",
-            "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVGxETjVqU2RwQ2J1N2o5MHliQkNSM2lLejh6TGN1UjIyTnZ3R3YyZVlQM0NBZ3dVOXF0Wk5yWHpvRl9zcmpmU2plOXRZeEhULTJuZGo3TDg2ai1SaUZObl9Md2IzUWUzNVU4LXhRWEhoeHhRZDFYb0x5T2F5dGFqZlZRWEhGZE5NTjNLdEpUSFV6bFJFM3BaQnZYU3p5OEJsMTJHS0xNbGlwbzZWM3o5a2FlUEZ1ZEtjaUIzdWxUaEdzNlcyNGMtTGE3N0FnN1pCZnk2TjBoZ1dnQUxyWUhLb0VFYWF0VC1VMDJiZQ?oc=5"
+            "source": "마이데일리",
+            "title": "프리미어리그 역대 최다 득점자 일갈! \"내가 본 최악의 맨체스터 유나이티드다\"…맨유 캡틴 행동도 맹비난 - 마이데일리",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tYlFUQ2tjQlFOQWxWTExZUDZRWjF5VEEwN180Z1VVZ1ZfTnRCQXhwcTFMRXdwNnFIVmRkZ1JsNlJIbk5ZbXYxN2FtdFpyTlJFSUloQXZpM3F4YnVjZzdmdA?oc=5"
         },
         {
-            "source": "Sky Sports",
-            "title": "Aston Villa transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts - Sky Sports",
-            "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNcjdXYWthZjE3ZWY0LXVtNzl0Ulg2T0ZlcEt5MnAtQURWWGpXOVlwQm53dUtxLTRBZDJNQXRSYzRDYmg5V2NsZmFjZGJVVjYtNlpXdnFqVU40U253dUppX2FqcEN5VGVlZkoxamdFakpFclFrZWFGWUxFOVRSNG1Sb3lhb2VxNW5OTHdZRHZzZGFPNUdJREFiUlYzckcyWkxTUW50TU5BMUxZeFVKMmpVVFl6SFM3S0t3cWlkUFk3UThlZmVhem80akl6S1ZVMzR4a3hYQVh4OG8xS3dFZ291OVdoeWY4MWxBeW1FbU5qd2c2QQ?oc=5"
+            "source": "조선일보",
+            "title": "EPL 명문 맨유, 정말 강등되나...뉴캐슬에 져 리그 3연패+11경기 무승 - 조선일보",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaHZpdk5NX2NqclROclVuNWtid3dweXNveGQ3OFVVT1FwbXQ1V2JQOTdTNVlOdU5tT3lHRlloclpYUFFsd0NEUVhLaHBObUs2c2w0ckxIZlZLdGxmLTVFWklxdWNnU0JNZFo2Vm9QUERVWVh1clhnTEp5SnBaNmtnNVpWZHc4TU10Sy1n?oc=5"
+        },
+        {
+            "source": "스포츠조선",
+            "title": "'손흥민 스승' 포체티노 '오피셜' 폭탄 발언, 리그 3경기 전패 후 \"이게 맨유의 현실이다\"...이적시장만 기대하나, \"1월이 중요\" - 스포츠조선",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TMTBCWGhvNE5ubWJ1emtrY3MwYnFRTExPbDBsNUY5Vm56YmpmZXVZTU5Yd0JvdEV1Vnd2dmxETXdXN3ViZEswbHdkekk4YjRxNUM3V19ER1BTVDNabk5ybWRKMnFzSWROMTVXLWhzdlJXd1BtS01tdy1hZjZrdw?oc=5"
         },
         {
             "source": "SPOTV NEWS",
@@ -89,21 +104,6 @@
             "source": "이투데이",
             "title": "아스널 또 무승부…프리미어리그 순위는? - 이투데이",
             "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MTDVPWGxRcHpTNGlqcGdEY3hjbzdoLXBBNnk2VWhha1RpWnFUNks5bWZOdVBuY3lnVkpCY2FZMTg4enU5em9MbjRHbmIxakVOM0xHLQ?oc=5"
-        },
-        {
-            "source": "조선일보",
-            "title": "EPL 명문 맨유, 정말 강등되나...뉴캐슬에 져 리그 3연패+11경기 무승 - 조선일보",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaHZpdk5NX2NqclROclVuNWtid3dweXNveGQ3OFVVT1FwbXQ1V2JQOTdTNVlOdU5tT3lHRlloclpYUFFsd0NEUVhLaHBObUs2c2w0ckxIZlZLdGxmLTVFWklxdWNnU0JNZFo2Vm9QUERVWVh1clhnTEp5SnBaNmtnNVpWZHc4TU10Sy1n?oc=5"
-        },
-        {
-            "source": "스포탈코리아",
-            "title": "'10경기 0골 0도움' 배준호, 끝내 韓 프리미어리거 등극 실패하나! 계약 만료 임박→아스널 16세 천재 임대설까지 - 스포탈코리아",
-            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbHE0R1pIQkhSV3ZYdFBBMkZIbVF4aFd1MmRCek50OTVocVRjcGJnMlU5Q3VzWlltR29vS3ZGZjVkNFhDUzVmNTBQeV8wbUF0WEI5UlZ4TWQtS2VXeElGdEYxYUQ4RUxEMDlrREktczRvS0ZWYWJRSk5hVm9uZU1nb1VR?oc=5"
-        },
-        {
-            "source": "엑스포츠뉴스",
-            "title": "손흥민 발굴→맨유 충격 이적 '오피셜' 보인다!…'SON 영입 주도' 前 토트넘 스카우트, 포체티노와 재회하나→'EPL 19위' 구원투수 급부상 - 엑스포츠뉴스",
-            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40bi1rMTQ1TVUzRFpnOHRxank2ZGgyMGVhd0Y1RDRNZHZaRzVjNlZhVUNpcnR4ZzNJNlZqZnZWdGZXZ2pTZTJvb2JkcEtVUUJDVzBFcw?oc=5"
         }
     ],
     "transfers": [
@@ -116,7 +116,7 @@
         },
         {
             "player": "FPL 2026/27: New Chelsea signings prices confirmed | News | Official Site",
-            "date": "2026-12-04",
+            "date": "2026-12-05",
             "type": "Rumor/Verified News",
             "from": "Unknown",
             "to": "EPL Club"
