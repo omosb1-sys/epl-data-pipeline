@@ -1,29 +1,14 @@
 {
-    "timestamp": "2026-12-06 04:35:23",
+    "timestamp": "2026-12-06 14:01:29",
     "season": 2025,
     "standings": [],
     "fixtures": [],
     "top_scorers": [],
     "news": [
         {
-            "source": "The Guardian",
-            "title": "Chelsea 3-0 Liverpool: Premier League – as it happened - The Guardian",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOczd4dWNjczd6T3VZY3MyY2h4Mi1NclREWE9ucEcxcHdiT2JNOVQwNTRuWmViLVNmN3V6cTFHTmdPd0JNcFFHeHNhbGN4N2pUZzJzV3FEZ25XbzVwMVZ6LU84anA1MFFVSjZLMVp2SE9jZGdHZzJzU2dBWUdQSlFRWmNLY1A2NFBQQ1loU2dnemxIb3lVY0ZlUThJd0tXMGpqQlRzaWwyZWZJR1E?oc=5"
-        },
-        {
-            "source": "BBC",
-            "title": "Man Utd 3-1 Coventry: Hosts overcome 95-minute delay to secure much-needed victory - BBC",
-            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XVnJrbjRGbHBxWWlLSHkxLTZYRDVIS1JQX0hqSjZqQ1NzeGhQS2pzOHpPWWVkRnRsc3FBbXlvR3NzQXkxMkJOaW1CS0c3NXd3Y1ZKbkdBaTBiaGxuOWhma0tKMmNhUQ?oc=5"
-        },
-        {
-            "source": "Sky Sports",
-            "title": "Brentford 1-1 Man City: Igor Thiago hits late equaliser as Enzo Maresca's side miss chance to cut Arsenal's lead to one point - Sky Sports",
-            "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQ3lsOVl1T3FBN2gyZzlKSmdKbTZOLWhXSnZhNW9GTXM4bmF6amZGaGtvblJ0eDdLcGRzaC1oU0JoaXl4U3dSclZiX29KeVhPbzVWVDRLN0c1MFU0WEhxV1lZQ201MnRJVVdTTDhpeHowcUh0Um1peGRPbTZEODRVQzBOZlFOeGl2T29zRV9Fdl94a2NrbVU3MDNLSTBYckFxZGdCaHJCM3Z0dW44QTU2dmZNN0pXb2t2bGtJMDNIYXdjcHoyN1VLbUVBOXpfNWozallRdkJIczlNNHFUTlpsVVhldkNfYVBPc3JHMi1aanBOdGlGQ0E?oc=5"
-        },
-        {
-            "source": "Read Liverpool",
-            "title": "‘Message’ – Fabrizio Romano confirms overnight Liverpool contract update - Read Liverpool",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQc2NVRmhLTk1Bd0k4UTlpRVRtR3NIT1IxVmZZcUVVZnUzWk1EZDRwcm5POGYxdDgyZ0p3V1F3N2xaRm1RNGhyUi1qbmJRdng4SFZtZV96NlA2dldqd3lKcENPdF80YkJsQUJteDRxMnExVnJlOFVWbHBTSXZkX1h4aG1DWm10RG1jQzBYNldZTUdsR05sczlMNzdtMzlvVWhZOGNSMg?oc=5"
+            "source": "LiveScore",
+            "title": "“I wouldn’t be surprised…” – Fabrizio Romano makes major Chelsea transfer claim - LiveScore",
+            "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMXMwSWl4RUUwTkNiNXpLaVlMRlM0M2M2MWw2U2Ria0Z1Sjd3YzljX1U3dkJVV0JwamNJNEljRnZTUk9zTWlkOXA1QXpKLUtRaEpBeWZhR3dCdHM2Z3ViYmotUmlCaWFKaVJzcVJSVWRDRDU0azNIWVR4NzhHWjBaTTlTeWlOMUd4M1pYMk5icF84c2RsRDVyTENPdHY5elNLakEtTjBpVDVBZzFrN3drY1JnUmYxb3U4U0lObDhfVGpLbG5feC00RHZsWVdFUzhWeUlZY2RCdWVNUE11RDRF?oc=5"
         },
         {
             "source": "懂球帝",
@@ -31,9 +16,9 @@
             "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBtOFdzaHVqVDhmek1yNTl5dVNJZUVydXpvRXBDRW15UVN2SEEwODkySVFWa20tNnJGQkR4cUlLbzdPNTVPTmdOYlE3ZElHYXM?oc=5"
         },
         {
-            "source": "LiveScore",
-            "title": "Fabrizio Romano Transfer News: Hall to Man Utd truth, Arsenal agreement, Real Madrid's next signing - LiveScore",
-            "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNajlhZU10N3R3NjF1YUw2WWNRd3plaEV5SE9VNERZU2VySGQ2OG1GZHctV1otUXhTMXhHb2RscUVIdmFlQkpjOExxX3k4dnJXSkVydlJrV1FVSG45S1hkRDJUNXpXV1BPQUpMLVBVYm1TZUxGMGdGLWhQeU5qVWR3U1BjS1pOem1pS1hFTDhlV2g1QjRXekRSRHlvREN1TTN2YnJyaGUxNmNDOXlDT3JvMHlOQWxVWnVkNlpscF9pRlJZTGtJWlk4S2hKQXBkYnA2ZHAzeXVkT3pjOHBNLTNzYWEwaUx5OHN4VTRLTlZISXJsckx4Sm1BX0RsYTJrTHdjUHc?oc=5"
+            "source": "Read Liverpool",
+            "title": "‘Message’ – Fabrizio Romano confirms overnight Liverpool contract update - Read Liverpool",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQc2NVRmhLTk1Bd0k4UTlpRVRtR3NIT1IxVmZZcUVVZnUzWk1EZDRwcm5POGYxdDgyZ0p3V1F3N2xaRm1RNGhyUi1qbmJRdng4SFZtZV96NlA2dldqd3lKcENPdF80YkJsQUJteDRxMnExVnJlOFVWbHBTSXZkX1h4aG1DWm10RG1jQzBYNldZTUdsR05sczlMNzdtMzlvVWhZOGNSMg?oc=5"
         },
         {
             "source": "The New York Times",
@@ -52,8 +37,13 @@
         },
         {
             "source": "Sky Sports",
-            "title": "Hull City transfers, latest news, rumours and gossip: Live updates, goals and highlights - Sky Sports",
-            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSEt5MVJXa0ZrZWRROUtnMVdEeUJ5OGJKMjRvX2hIVVRyWHl1TDJnOFpXS0o5eEEwaGtXZ2RMamNEMDZXdUZRMGozeVdVSUpWblpwQkhKQy1ILVM5b2hrZVlTRHVFRnhGY2Z5ck94dkQ3dXFySzRxWUE3dkdqclFjTUQtUW9pNkdrTFZRd2k5UXhQS1hlMksxNVF6czh4dzJXZThDaE5JMmtyOV9aSDZXaDJMMXRtWmF3bzlEZXU5MW1aYjEtN0h1ekJWbzZnSkkxdTRZcw?oc=5"
+            "title": "Transfer Centre LIVE! Football transfer news, updates and rumours - Sky Sports",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeVdkVlNUdFpSOHJBeFZRaURCSmVRQVozM05xRTIxX0ZFWjdLQm1iWGlLcm5tLVFlRG10M2xjM3g0SUJFbGRld0ppMXNjN05KblBSVTZuSUdHMS1qWDJMQzRJaVI1elBmVG1KWWFQeHZja3VscDRaYnRjQmdRdmNRV0hxRnNzQ3I3dlVCQ251TGYxWnZJeGZaZHFraWxpTGRNaG5haVluQklnamtPYy1ZSlNSak1Ec1d6?oc=5"
+        },
+        {
+            "source": "Sky Sports",
+            "title": "Premier League releases full written reasons of Man City charges guilty verdict judgement - Sky Sports",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdDJvVWN3VG05RlVDUTVsT3dCdm1tbS1UWEktNDdDS0ZHOF83TllkcTN6Uy0xTkNOOUJjQlgzVkpqMXVBUG5rUE5ENF9GZEV3emZpRUU0V2ZyZ2V1TUtzMFRwTklFamZJRXZsaGdFT2dsV3hOU0xYT09qX25hVkVOWDhuZGNoVDl3a1NibmJHVVhRRnlidzVKMEh6RHJ5TlpCSm5Sa0p4c0pGTUk1U2I5X0d4SUVrOGtBZ0JWNXp3WlRHMmFCRkdYbk9LeDNNQ2lRUU1pcA?oc=5"
         },
         {
             "source": "Premier League",
@@ -61,29 +51,19 @@
             "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaG9pMTJiMldrOGR4cHI3eUk2TktaTXdLOU55aE1rcVdKSmpSelh0LTR4dzk2YWUtWmxvazR0NGhpQVJ2REwxczA5QkR5R2IzT0xJblJBQll4bUh2VlNPdVo0UTBwWFh1ZjFHcnREUy1mcXEwcTY5UEJTa0ZKSy1vUUl0UjFyV3A5UVlCdXZNYWwwRjRCNUtPRTlOc1Z4c09meVBRdHBaemxXZlNldThTUm90SG95V2w0U1kxUVNyMA?oc=5"
         },
         {
-            "source": "Sky Sports",
-            "title": "Transfer Centre LIVE! Football transfer news, updates and rumours - Sky Sports",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPem5jYzJ0Sm9pblg3TmZOalRkaXpDdGNvSGd1WUpQNlROVkw3UVdvdF9zXzhoWWE1RVBFZ3ROQ013OWZWdl9xOHM3d1ZMQWs5VHVfUWpFRDVzbDBIYXItY2lxTk5iYW4zVVptb0M0b29DSERtQVc1eGFkeE1DVWh5akF4anNQNjc1VWhQcVNZVTdFZEhuUXdWVnBHaVFybUpUbURhVEM2LUEwWEtYMEJibzdFZGFxc2tWMWc?oc=5"
-        },
-        {
             "source": "뉴시스",
             "title": "EPL 맨유, 리그 12경기 만에 승리…팬 시위로 킥오프 95분 지연 - 뉴시스",
             "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9fRlUxWG1uenRXOGg0MFBicFN1OXRzZlJiREJxSDE5SjhvSHpZUzgySDIwV2FuaENOdEQ4UFlCNTBsV09tNlpTWFREUlI4VFZOM2hKY3FtQlFfbkNLTFF5dNIBeEFVX3lxTFBlS19NUjZybWxXOEtKN05DVndGUzVCWk5QVHJJRmtaWHdPUFNYY1BNck9DMlY0Mk5CUUtuVWVjdU1FNFVob05qdTNTVjlRaG12RmY4YkpBTGhlVUJWQTlnY3pJMTlRUXZXZFN3bnZObS1ReTFyaDRFSQ?oc=5"
         },
         {
-            "source": "news.sbs.co.kr",
-            "title": "팬 시위로 킥오프 95분 지연됐지만…맨유, EPL 12경기 만의 승리 - news.sbs.co.kr",
-            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMEhTLTFqQWRpVTViSW9yN2JSM0JwSm5KSUhUcEFGN29kZ0JnTlpnQzM0Nzg2WjdrVlhxd3A0WHF6SmMxZkJiem96d0dCUXZuQlkteVZBRW1iOXFONmlibXVhTjhxNVpuYnJLYmstWXFJZmZqSF9uOWhPNGFtWWJCZTVXUGV3UQ?oc=5"
+            "source": "스포츠조선",
+            "title": "[오피셜] '127골-71도움' 손흥민도 해내지 못한 미친 대기록...맨유 행복의 공식발표 \"브루노 역대 8번째 EPL 75골-75도움 가입' - 스포츠조선",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBUOE9pVmdic3JNM0RnUGtwTVF4UVE4QU0xNllFWGNGbF9DNVZoUFQtcWZNbGVOX3NlYXQzajd6M05kWDJVWkJqMS1CcXg0bGNheDJhU2kwMEZTa2l4YmphM0xuYl9sN3YybDBvbC10NTVqTE5acUNIX241dlNrdw?oc=5"
         },
         {
-            "source": "뉴시스",
-            "title": "쿠냐 멀티 골 맨유, 12경기 만에 승리 - 뉴시스",
-            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1aOUN1SjNjMlNVQXRUZ05wNkhlWDlicTdDM25xTVdpNEhMV1FRZ0J0VGxxMTRzR0gxYVVnTjRXb3JFZ2dkRWpwWWEtTkkzNzNpTGRZZW0yeks0OTBPZ1BUTXhFa0JUZw?oc=5"
-        },
-        {
-            "source": "Manchester City FC",
-            "title": "홀란드, 프리미어리그 통산 득점 단독 20위 등극 - Manchester City FC",
-            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSC1VVEVXS0lDVDVrdjJzVHRrUTc4STY3OXhYeVdJVlA5NTB4ZnBCaUJoeDBmZHNDamVabkNxSVNWUmFocG51RVhKN2I4RXVCLWlZbjJDTFpmWnRPRVRYdTNVTS1yNFhqaVZGZWpJQ1N5OGdGc3ViaWttNzNobmtDQ0V4aHJhRHd2NXl5ci13?oc=5"
+            "source": "조선일보",
+            "title": "격렬한 시위가 자극제 됐나...맨유, 12경기 만에 승리 - 조선일보",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbElud1J4c3NMa2xyVUl1VTlhTVpVa0h1WW9kMklTVU9VZ2phcHpRVTVWUzh2cER6VnUwbWlqeHMzWXpDRlg3V01ubzRQaTlKZGpEZDNHN3ZkNHI2c0NwcVlKSTVHZHhERjh2M2c2bGxUY2Z4bkU3bXZ5UUs2VVZVcnBkV0xFVDZ1Uzdz?oc=5"
         },
         {
             "source": "스포츠경향",
@@ -91,9 +71,14 @@
             "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GSzVpcHRGU3ZkeThMVFNVdUxzbVFYald1MjFFdG9uVVZLVlRVM0EzSm1heU9UeHh0SjI2d1FsTjZvMExfZkJEOVV1My1uQzZPZjZRUHM4QWE5c3BnSmfSAWNBVV95cUxOUlNwWnBoWjNMNTg2cU8wQlJhOHdYSjRJZ0h2ZDN4LTdmTkt2Q1NVVXd2dF9XQkd0Rk9nZUp5T3hCc29RdmRCeFd1SjdEd05zLVVIRUVqb25fYWFvUHF2MzVsT0k?oc=5"
         },
         {
-            "source": "스포츠조선",
-            "title": "\"바지 좀 입어라!\"…축구 유니폼 색깔 논란, 팬들 \"하의 안 입은 줄\" - 스포츠조선",
-            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBIa2l5RGJ6WEhBNndMYnM5SGIybm01ZTF1T2lTMElzWHk4cDZ4VEVlaDBJN0FsR2V3bGNXTXpxSHlDSUFCN0lQSGRGSDZoZ2dSSEFjeDFuamh0TVFCSGJ1alR3bFZWUXZlOEs4bFdkRDdDLVhudnhqSEJRX2htUQ?oc=5"
+            "source": "Manchester City FC",
+            "title": "홀란드, 프리미어리그 통산 득점 단독 20위 등극 - Manchester City FC",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSC1VVEVXS0lDVDVrdjJzVHRrUTc4STY3OXhYeVdJVlA5NTB4ZnBCaUJoeDBmZHNDamVabkNxSVNWUmFocG51RVhKN2I4RXVCLWlZbjJDTFpmWnRPRVRYdTNVTS1yNFhqaVZGZWpJQ1N5OGdGc3ViaWttNzNobmtDQ0V4aHJhRHd2NXl5ci13?oc=5"
+        },
+        {
+            "source": "마이데일리",
+            "title": "프리미어리그 역대 최다 득점자 일갈! \"내가 본 최악의 맨체스터 유나이티드다\"…맨유 캡틴 행동도 맹비난 - 마이데일리",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tYlFUQ2tjQlFOQWxWTExZUDZRWjF5VEEwN180Z1VVZ1ZfTnRCQXhwcTFMRXdwNnFIVmRkZ1JsNlJIbk5ZbXYxN2FtdFpyTlJFSUloQXZpM3F4YnVjZzdmdA?oc=5"
         },
         {
             "source": "일간스포츠",
@@ -101,9 +86,9 @@
             "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UZUI2T0FjeUotWUcxWDJGOWNYcnJ6RVpXRkVvU3VZdW1wU0lzTGN4UG1ZLWxudHVhTVFzT3VXTXloaDNGLVdqS0xtOE1qUzJLZC1mLXl4OVF4UmM?oc=5"
         },
         {
-            "source": "포포투",
-            "title": "[속보] 맨유, 킥오프 연기 공식 발표! 팬들 훈련장서 선수단 버스 막기 시위...\"예기치 못한 상황 발생\" - 포포투",
-            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5jZ2JtOXYxdlJpYlNUeFhBVzFZVVNzMjBhOGw0bzF0MklxMFpYdGNKX28yd3NmajJDbW1PbEJTUlNXZ0JteThKVnBWUVcwVTNWRHdjVWVLVlJJN3hHdWRfNXpic24zckJVR3R2NEFQWE5KUQ?oc=5"
+            "source": "스포탈코리아",
+            "title": "손흥민마저 넘어선 '日 축구 간판'의 추락…월드컵 출전 불발→올 시즌 0분, 미토마 끝낸 2026년 복귀 실패 \"두 차례 문제 있었어\" - 스포탈코리아",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQd0ZJVmo4N21qZGpEYktDVG4xNDN0cjJacTV4Z0lMbUVpRExCVmlOb1BZWGxEOVBpU3gzSHFGY1ZfeXpBenBEVC1hUVNLdkc4Y3NKYU1oUkNZVzgxUm4yMEY4SVFrM2RzY3VySVJyczB3S0Jyb1dXN19mLWJXMy1Ic1pB?oc=5"
         }
     ],
     "transfers": [
