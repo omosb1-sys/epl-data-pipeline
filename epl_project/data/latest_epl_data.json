@@ -1,34 +1,34 @@
 {
-    "timestamp": "2026-12-10 20:23:47",
+    "timestamp": "2026-12-11 10:41:35",
     "season": 2025,
     "standings": [],
     "fixtures": [],
     "top_scorers": [],
     "news": [
         {
+            "source": "The Guardian",
+            "title": "Premier League: 10 things to look out for this weekend - The Guardian",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTnFxMnAwQ1lPYy01ejhHb2lIb3dOUEdVVzVWcmtqSHJBU2t3YVFtd3FSMjBaVExoUXM0ZzQ5WlliOWNpa0tuYWFlMml3aDFEMDVUbEt5QVF3YjYtWUFhZWNSZENwSTE4bWZNeDJxSHM4X0N4UlAwNVBsSGlJRnEycm1pWVhBSndMZXY2VGJZUlJVbGRtbldXQVdwQ05vZXE2bXhWRg?oc=5"
+        },
+        {
             "source": "BBC",
             "title": "Premier League predictions: Chris Sutton v The Twang frontman Phil Etheridge - & AI - BBC",
             "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JZU1fTWNKVjRsb1luRkZTZlQ1d25HaHJicXp1NnJ3MEtTTVJEZTdxaGJMT1Y1dlBRNk0tdVVQYnY4T2RxU3puT3RvYnhzUkdDMzNCYUxid1JvS0lfZmtqU1lSUVUtY0Z0?oc=5"
         },
         {
-            "source": "Sky Sports",
-            "title": "Champions League last 16 qualification and play-offs: What Arsenal, Liverpool, Villa, Man City and Man Utd need... - Sky Sports",
-            "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNLTZtM0VNOEJYSW02UVB2c1NKTjZrbE5CRVMtcUpZMjJ6WU1hMnZFU2ZFQ1dOZmk5blNQOEQtMVNyUWN2T2lqNGE4U3FMc09sc1ExaGF6RmYtNE15V0pTdFZIU1lieXUyUnpVRXFTSUxZeGVmOC1MQ0hfd0pzZTB0YjhHVnJTMWpXNTVrTF9PNGdaNzc3Z3hxRFNsRGhVb01CcGh1VUc1OHRjUVlPRjlMejJzRklDYTBhVE81SmZJQVZHcEtwMng5cEZfbUpGRkJRek5zc1ExLUo2ME5GX2VaTUlxRWpiYVloMzdHVA?oc=5"
-        },
-        {
-            "source": "BBC",
-            "title": "Fantasy Premier League: FPL expert Pras picks his team for gameweek 15 - BBC",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GS1YycUF5N2ZReVZmdFU1UWEwVF9GZTBwMkloc2ozVWE1Ul9XQ2E4bUVwNTA2cFk2Tmt3Tkx6U1o3UUc3VjRQU00tMmZQTjRuMWpCdW1DLUdsbEhGZ3RXZ05vZHdYMmxE?oc=5"
-        },
-        {
-            "source": "LiveScore",
-            "title": "“I wouldn’t be surprised…” – Fabrizio Romano makes major Chelsea transfer claim - LiveScore",
-            "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMXMwSWl4RUUwTkNiNXpLaVlMRlM0M2M2MWw2U2Ria0Z1Sjd3YzljX1U3dkJVV0JwamNJNEljRnZTUk9zTWlkOXA1QXpKLUtRaEpBeWZhR3dCdHM2Z3ViYmotUmlCaWFKaVJzcVJSVWRDRDU0azNIWVR4NzhHWjBaTTlTeWlOMUd4M1pYMk5icF84c2RsRDVyTENPdHY5elNLakEtTjBpVDVBZzFrN3drY1JnUmYxb3U4U0lObDhfVGpLbG5feC00RHZsWVdFUzhWeUlZY2RCdWVNUE11RDRF?oc=5"
+            "source": "Liverpool FC",
+            "title": "Video: Liverpool's 10 best Premier League wins against Leeds United - Liverpool FC",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV2llc3d6VlN4c1RJT2dMc05oWmlCMDJrS2E4NnNnbXlQZWVEbmo1UkFETE90VU1pQ1N5MC1VVVFOdEhjUzRrOVRPYi1UempwdTVJNEp6X0F4NFltN1REWWQ4djNKOVlwb1JGUVgxbzl3Nk9fYWhCcE8wamJRNEpTWmM1bHRWUm1ZX1BmamI1bzBHNWlYTmtfVWp3?oc=5"
         },
         {
             "source": "懂球帝",
             "title": "Fabrizio Romano: Real Madrid still want Michael Olise but Bayern won't sell - 懂球帝",
             "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5amsxZWVxLWxKMEt3aFhoV3B3aFJEMGZNT2JYcGg1YURpNjhNejAxRDdIVmZKRlplb1JaWEM1Yi00VkowS3JqeTdpSFgwRUk?oc=5"
+        },
+        {
+            "source": "LiveScore",
+            "title": "“I wouldn’t be surprised…” – Fabrizio Romano makes major Chelsea transfer claim - LiveScore",
+            "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMXMwSWl4RUUwTkNiNXpLaVlMRlM0M2M2MWw2U2Ria0Z1Sjd3YzljX1U3dkJVV0JwamNJNEljRnZTUk9zTWlkOXA1QXpKLUtRaEpBeWZhR3dCdHM2Z3ViYmotUmlCaWFKaVJzcVJSVWRDRDU0azNIWVR4NzhHWjBaTTlTeWlOMUd4M1pYMk5icF84c2RsRDVyTENPdHY5elNLakEtTjBpVDVBZzFrN3drY1JnUmYxb3U4U0lObDhfVGpLbG5feC00RHZsWVdFUzhWeUlZY2RCdWVNUE11RDRF?oc=5"
         },
         {
             "source": "Liverpool FC",
@@ -46,14 +46,9 @@
             "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYzYwVkZNX3E1YjdkVHB4TGxFWllldUFwNnNUdmo2dlJmeHRycVEtMjVjSzhYVnljYzVScE1lYWg0THVVdTFRY0dqZ3BxOWlWWm92WS1mNXpJM25VdWdCM3dsRWFUNnRfR1J4UmI1TmU0NUZKYjVQNmVPNkdnVWVhRzdlbndJSkxwVGtjR3Q5UEp0OXh5dTJ0cENWaWIyNUFaM3ZTbXBPSQ?oc=5"
         },
         {
-            "source": "The New York Times",
-            "title": "Declan Rice becomes Arsenal’s highest-paid player on new five-year deal - The Athletic - The New York Times",
-            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWHVJM3BMdmxRYWdFRTZjSG9DYnhwNldlUEY1SndsODExTkViZl96X3BvbXdESHNhNUNRaXR1RVBBQjN0OEl1Q0Y2QmtPeFdVbFpmWTJPS1R6d201ZnRJZG1ScUpCVjkzaEJ2bGxaMUF1eE9zYXlyVWhaSkU4ekN0N05IMXVCSmNTU3FnQ0R1ZVozZw?oc=5"
-        },
-        {
-            "source": "Sky Sports",
-            "title": "Arsenal transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts - Sky Sports",
-            "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZE55eDRGUF9sdGtWcnF0MkNGU19ZYkpkQWN1U0dHakxncEpSQlpOTkFHMjYzQmk2MVdLZkZLeWtNRU4wb1ltX0w5bW4xdS11eVIwaVpvTzlUTUFSdUJPdDllYW1DaEdjbFJLaWozWUFoczg3Qm1Od2NMYUxOZnVrajBaWUljSm5PX2Zpb3d6VUNGRnRyX0pqQ0dqYWxJdGV1cmJtdGxJU1VleXRub2x1Rl9RY1QwTEZNXzlBUnR1TjFvaFltTHdtX3pHT3lTV3NNbHVDcnN5ZFNjY3lSMmdYLUplRDdONWE1Q2d4bA?oc=5"
+            "source": "Yahoo",
+            "title": "Liverpool dealt January transfer blow after David Ornstein’s latest update - Yahoo",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObGdwMDNNa2NnSmZyX201TkRVRlZRa291eXJTMWd0S2hoS2h6cmFadnMyV3I2bFBrLXdmYkZzODRiUlBqWkxkVmhfWGNPOExUdG1WWktxV1BrRjVkZDNDV0UtM09Hc2RKd3FBdlZoQkx4NU1DVVAwSU9VeHQ0SGg1Zlhucm9rVlRxRU9xRnh3?oc=5"
         },
         {
             "source": "Sky Sports",
@@ -61,9 +56,34 @@
             "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeVdkVlNUdFpSOHJBeFZRaURCSmVRQVozM05xRTIxX0ZFWjdLQm1iWGlLcm5tLVFlRG10M2xjM3g0SUJFbGRld0ppMXNjN05KblBSVTZuSUdHMS1qWDJMQzRJaVI1elBmVG1KWWFQeHZja3VscDRaYnRjQmdRdmNRV0hxRnNzQ3I3dlVCQ251TGYxWnZJeGZaZHFraWxpTGRNaG5haVluQklnamtPYy1ZSlNSak1Ec1d6?oc=5"
         },
         {
+            "source": "Sky Sports",
+            "title": "Sunderland transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts - Sky Sports",
+            "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNmxZaHNHekZGb1hRNjR3bVkwRHBzd0V5OUZPT05YNG5WZVhaNTdPcU9Wa1BCZks3S2VianpqWUJOOGlBYjJRS1F0YUhRcC1BOWZGaTNQMWNkVF9IclJzUzJVVlQ3amxEQlJIOE1OTDQtVGpsN0dsWGs1bXJpd0dUdVIya3M2VmdGV2I2Wi1JcVhoTV8wbGVJRHBNY1ZmTGRHSTE4cFc0WHBwM0RyZk9HQmZIU0hlblZuT0Z3RTdWMWxlaFFZQlNYOFdTenhXeHoyUHlJeHJxN0lMU2E0cmRqY0lzcWVOMDdhMUdVVnRxNUs?oc=5"
+        },
+        {
             "source": "talkSPORT",
             "title": "Premier League festive fixtures 2026/27 – full schedule confirmed with dates, kick-off times, radio and television picks - talkSPORT",
             "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUUxpYlhNUEFmOWl4NTN1b1JmUkRPektkVnVaeEVfc2R1WjhOWHBLYXFhNDFXeHpfbHFrR0pOTDR3aFpYd096YmVjZmRoc1ZCb2xOc2tZMDRadFNudVBzQkZNU3RNRW5EellGX3A2MkVzZWpHYzNERjdqcTVCdXJXemZuWmV4VzNSZ3F5czZSUHk1MU5TQU8tR3RadXM4SDV1Rm5uaEJycXg0TGRGeVc0?oc=5"
+        },
+        {
+            "source": "스포츠경향",
+            "title": "‘11연승’ 질주하던 본머스, 어느새 3경기 ‘무승’…한풀 꺾인 돌풍 - 스포츠경향",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Rb0VfOGFPMHktTkpXOXhJQ2k2UWFKdzdOcVo5eEdaVFZYelV2N0hobGNwajhTZ0lUTFNJekVmVXBGMWc4bmt3YlA2QXkzZmIxdGRkd1VSQTg0eC1uLXfSAWNBVV95cUxPT0RNMTU3QjZsU1AtVkljUzVNVDhScEdPMXVxZVF3QWo1SUVoT09renJlTHUzUXRGdjN6d2hIVklwTWMtUVdiNENjZUl6b2VsMk5qYkhYaXpBZVBSQWhNR00wVDQ?oc=5"
+        },
+        {
+            "source": "뉴시스",
+            "title": "박지성, 메시와 함께 뛴다…'절친' 테베스 은퇴 경기 출전 - 뉴시스",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kVzE3NEVZajhZR09GMkNyMExaMEpTd09IM1k4X1Jac2gwcHZ6REI1N0JMa3cwSDlpT1FYSnlJbmF5MURqaDY2dV9rM3lIWXhiTDhNYWdBMGRJdFJkcjkyVdIBeEFVX3lxTE1ndnlVMThYLU9fSGtDUkpldTdDUkc2RTBWUXRBdVVQLVFjbHFOR2Izc1hydHlqSjBZTWR0QThhMkljMFY4bktQMzdjaW5TdkJMWGRYcHlsTlRCV2tCSGdwX1pweVdXSmFfRHB0cTIzM2pGZXBfejhjYQ?oc=5"
+        },
+        {
+            "source": "뉴스핌",
+            "title": "[EPL] '유로파리그 5회 우승' 에메리 감독, 2031년까지 애스턴 빌라와 동행 - 뉴스핌",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ySDJycm53UVRxekVmNmtEOXJDOTVFMTdPbGE0cXFIamdJUGtESnhEcEFtdkpxanBMZzE2MTFiNG00LVUteURlRjg3ZzRzWjQ0dG5pYzJzOFQ1dUY1?oc=5"
+        },
+        {
+            "source": "마이데일리",
+            "title": "흔들리는 EPL→UEFA 챔피언스리그에서 무너진 EPL 강호들! 아스널·맨시티·리버풀 모두 패배 - 마이데일리",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DenNqa2pTbUlIQlNrZGstOEZ5X1BWQzhfVlhWTzdYbThOS2FNc21VVXZWUHgyZmY4NV9jOHJVZUVld0pWWUU0VDRqbG5IcEpRRUhFcnBXb3ktZGZ5QWYyVg?oc=5"
         },
         {
             "source": "이투데이",
@@ -81,29 +101,9 @@
             "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0zQ2E4MmhfNjZmd0Zhbm1fV3d0RW1MUGNNcHlVXzN4UVpjbkhBN3dzU2VEbDVfS1BtRnM5WVQ0U2Mxc3lGVDllZ1VKcDNKU3hwM2lFY1pVcExDazBUOXlxOGJXWmdmU2VNcTNualVzYWlwbjBmSURDRGUxQUhNdw?oc=5"
         },
         {
-            "source": "www.xportsnews.com",
-            "title": "'세계 최고 리그' EPL 초대형 치욕 위기!…UEFA 챔피언스리그 최근 10경기 '딱 1승'→5개 구단 모두 '16강 직행 실패' 가능성 - www.xportsnews.com",
-            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5feGJXaWVxZjQ4R1UtV2RFQU9rdkM1N2FRQ2Z2UHc3Zm5nbjRlV3MxQlNHT0p6XzFWWEd1bV9hTTl4TnEyY0t5aG9yZDlfT1hVZ0xKNA?oc=5"
-        },
-        {
             "source": "조선일보",
             "title": "‘명불허전’ 음바페, EPL 최강 방패 아스널에 멀티골 폭발…레알 마드리드 4대2 승리 - 조선일보",
             "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMmFXdDVPVDNYWjB0c0VEczhDNmNDeVRkS19qLTYxZ1dqd211aGFCN1ZnZDFyMkFXazRWVFFSa1lDNU56bEVvRU9iRDlrMEhSeG9YMGh5eENiSVdOMkpmenFUTWVaTy1hNnBHM3F1TWlfcUFsb2FTN2c3d2xkZl9yZnJYTXdFOVd3VmYw?oc=5"
-        },
-        {
-            "source": "스포츠경향",
-            "title": "[UCL·리뷰] ‘4분 만에 2골’ 음바페 ‘멀티골’ 작렬! 레알 마드리드의 런던 원정 ‘EPL 1위’ 아스널 ... - 스포츠경향",
-            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuNHVybDhlRGJ3cW9jTFFzekJUbG5YdHdLbHFGdVdUZGlKZmExaEpmemxRS3lCT2R2eWRjQzFHVmFxWURsbUVqVW5PS0d0UzhIUGprQ1hfd2pWLWtKOGfSAWNBVV95cUxQT3VJckVwemRRNldqVFg3dzRrVjNOQ2xub0FZZzBQLXBxYkx2YUszTGJlcEVHV1licGJUY1NfNzByZTZNb0FNZ1V6U19WanZ3Uk95NzI3QWs4Wi1mWno3d0RGOUU?oc=5"
-        },
-        {
-            "source": "인터풋볼",
-            "title": "日 열도 굴욕...3년 전 아시안컵 떠오르네! 여름 최고 영입→\"너무 불안해, 빌드업보다 선방 잘해야지\" 비판 - 인터풋볼",
-            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhbUx5YjhGSVhNZzBHRVNYeVNBeGtQVjZrNmpWcXFuU1BGRTY4RmlHN0IxZDhCN1RIblR2cE5EZG9uZndhRmJqcG9IUkJiajdCNkFBT3VhT0xJblRZeWZmN3hfOTJYV29nT0Zqa3JucUtoUzRw?oc=5"
-        },
-        {
-            "source": "한국일보",
-            "title": "손흥민 EPL 데뷔골 도운 에릭센, 34세에 축구화 벗었다 - 한국일보",
-            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5iUlU0QkRCUlY1RWNiTGN1NFdybHZmeElOd1R5dkR4S0I1QkZrZnpabkwtcWY4ZjFmNFAyaTE4d3hkc2xWekFTZXVTcWFCSHRoUVlFamNmZ1M1VFRNcm9QdFFTZmJWTEVkeGZ5TGR30gFzQVVfeXFMT0d1OGJSQmFjUTNIb1F1RDhJVmZvWlhYVFl0Z2hCMGY5SDl4U2tZOEdqcnVIaEZVQkJ1eGRrZ0o4d1ljX3hQQkwxbGZpVzRTamdudHgwVkdzT3F3dkxCVVg0bVg3TkM5a0JXQVk0cTRwdFU1dw?oc=5"
         }
     ],
     "transfers": [
@@ -113,6 +113,20 @@
             "type": "Official Transfer",
             "from": "Bournemouth",
             "to": "Manchester City"
+        },
+        {
+            "player": "FPL 2026/27: New Chelsea signings prices confirmed | News | Official Site",
+            "date": "2026-12-11",
+            "type": "Rumor/Verified News",
+            "from": "Unknown",
+            "to": "EPL Club"
+        },
+        {
+            "player": "Confirmed: Chelsea want €100m forward after transfer demand",
+            "date": "2026-12-11",
+            "type": "Rumor/Verified News",
+            "from": "Unknown",
+            "to": "EPL Club"
         }
     ]
 }
