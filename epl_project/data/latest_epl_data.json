@@ -1,10 +1,106 @@
 {
-    "timestamp": "2026-12-16 16:24:57",
+    "timestamp": "2026-12-16 23:16:34",
     "season": 2025,
     "standings": [],
     "fixtures": [],
     "top_scorers": [],
-    "news": [],
+    "news": [
+        {
+            "source": "BBC",
+            "title": "Premier League: Why did Hull City's Oli McBurnie get yellow card for mask celebration v Tottenham Hotspur? - BBC",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nVzJhbTBqeUxVdHJKaE5XRG5HOGd5dXNxbi1HVDFLTDRhcGwzRFpoRmxQaWZkZlhyNjF1OVpHY1BDMlRZYkk5UUZzMWVFOE00V0gxdGtEeEVhXzhqRFlRS1NDS2dhSldD?oc=5"
+        },
+        {
+            "source": "Hull Live",
+            "title": "Matt Crooks' hilarious response as he demands first Premier League goal is credited to him - Hull Live",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeUk1Zk42ZDhPcV9DNHpwYlVZVEdHQ1VlR2t5VUs2YWgwV1poVGtRVGFnYWZzMGxhbUhXMDA1d3pLS2xzRWVVVXBqVGg5c0p6Y3MzX2h3V01Hdks5d1FxNTJJdjBoMnZudmhYWnFRZmd0QWhGV1pYYXZYV0owR0FFZFZIYUFacWlZWEJxNHZ3eHpJZUt2TlFYdUhuSTVzQU9qVkpzMW5zclY3OHIt?oc=5"
+        },
+        {
+            "source": "Sky Sports",
+            "title": "Hull City vs Tottenham LIVE! Premier League match updates, news, score and how to watch and stream - Sky Sports",
+            "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPck5ZNTVjMUhnaDAtRThBV3NuSFJTaGdLdE9DM0NxWHNVTVFtT3padlZXYUsybC1TS1hUTmZlNmI4ZVRKNGhGdFM1aHE5SmIxRzRyZlpBUi1uTHFGSjU1RkpPd2RBN0dsUXUtal9OR3ZUenU2YUQ5VW1feUcxZndxMGlPampORDJrSlMweWpkTElxWms4aHNobGpkaHJ5VndoSlNDSnJNV3d0dlBJRTJ5eXNjNUJ6VVpXNkFfdklhSGtQNmRQLXRlUGlnSU0yVHlJc19hUEJwZVlQZ2tiRkpmZmpFTQ?oc=5"
+        },
+        {
+            "source": "懂球帝",
+            "title": "Fabrizio Romano: No talks over Manchester United–Barcelona swap for Lisandro Martinez and Alejandro Balde - 懂球帝",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA2Y1pZaFViSWJvTVB0Vjd4ZFlmeGFwWHZPWlFBRDdWTHQ5eTcxVjZlNjU2ZUxjUXpsM19iWmx6cGp2YzNxU28zS05BVUZmVGc?oc=5"
+        },
+        {
+            "source": "FootballTransfers.com",
+            "title": "Fabrizio Romano Transfer News: JJ Gabriel official, Balde exit, Arsenal contract updates - FootballTransfers.com",
+            "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOSTdKUTVpX0Q0UjRndUpTR2c5MWFyemM4alJvODY3U2RkMjhLaGhtTERaZU1sZlB1LWRsbTRpZWlFeXNSd0RlWUUwWE1xeEM1QlNLUnJlMEJvNkJtTVU0aThfTTlYa0ZSb3FvU2haQVhHTFJqUXFjUEp5ZzdQN2ZtVmFpbVp6NzF3S0FoNVBXTHBEa2Q2NXJXQllBb1BMeDVBVENwNzd5WDVkOUN0X29paThvQVlTb0hUSnJmeWRVVUstUU9aRkUtQkdWamM5cnRFYTRST2JsWVlZM3pjQXZMTE1ERnQ0czY5ZFNuVnVwVGlJWmZi?oc=5"
+        },
+        {
+            "source": "LiveScore",
+            "title": "Fabrizio Romano Transfer News: Mourinho's Madrid stance, Garnacho, Bruno Fernandes - LiveScore",
+            "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMEJRLXd0RUQ0bGxRMVpJVEpxbTg5bmE0RDZCd1A1U1lLaENKS04waG1kallxeE5yUVhaWG5aNXIySU5QTU1JSGswc2JsWmlzUm14OEVxUGxWeC1zeUo2UUNteS14c0EzVFBmVkpGWHAyb0xEMTM4WXdmZHR2WnJlOTdubl96RjBvMGxuUVphRGc1VXJZNlBSa08xeUtFYUhvRGpLVG1rS0RsbkxWcWxSRmZTR3JJTXkyYlJfR2ZidElKalRHMHdvdDV4bmN3R09lUXk1cC1WYmlENS05alE?oc=5"
+        },
+        {
+            "source": "The New York Times",
+            "title": "David Ornstein’s The Athletic FC Q&A: Is Antonio Nusa an Arsenal target in January? And who is Marcus Reed? - The New York Times",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUzNyY3VYU1pBajBQem5heGxaMkFvakhxOHJjWHNOUTNVV05WaWhJeExGb2JPVjFrQmZSYmVtT2VVaUlhMFc0YmcwcFNvWk91NzExWnd6VXpQTXRUZmRsN29fX1BZY2g5Z3dxc1N4ZEpxQ2tzX3p4YzBNY2FBR1JOaDNGRnlsWElEV3R6MDBpZjE?oc=5"
+        },
+        {
+            "source": "The New York Times",
+            "title": "The Athletic FC: Ask David Ornstein your questions - The New York Times",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOVpGWjJ3cFctbktjNm9pd19hb0JrekNkZ3FwOUFqRWJWU1ZKeWxIb202QVJXb3R5aEgtTk1OSzZGUUs1R3NFNEY1bTdvTVVmV2h5TFA2cF9CSVN5ZWtPTk9FTkhpOS16emxxMjMtM1E0T2FPM19uUHlRLWQzWVdpUEJIUEk0Z3dpRHJBTm51c1hVTW9jZU43dTAxVVB0T1ZaU05VejdsMA?oc=5"
+        },
+        {
+            "source": "The New York Times",
+            "title": "David Ornstein’s The Athletic FC Q&A: Will Man Utd protests affect Glazers? Are clubs circling City players? - The New York Times",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb0hDc3NlekNoYmNkaDZqNnpxX3FWM200bWI3MXI5aXdiWVFtdFlvaEFsRjljbHVGcmFxTmoyQ2JKenprTEpEMldnNnFVa1g1ajdEYUdGQ0xDSXg1SUpyTG5QTDF0SzJsY1RSY2xZN1ZzTFNXMXdybVRaZXdNQ0sySGpWRFM5ckxJcHdhb3llaE9QS0x3YUFnUFJmSW8?oc=5"
+        },
+        {
+            "source": "Sky Sports",
+            "title": "Transfer Centre LIVE! Football transfer news, updates and rumours - Sky Sports",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5wTjRESXdPR1l3a0ItLW5rZkJyQlRDbmJoVGI5ME9iTnFmeXRzdXNaSnRPdXhHcHQwNzJqWEF5MjZCb19zZGhwUGZuOFp0S0EwdmhB?oc=5"
+        },
+        {
+            "source": "talkSPORT",
+            "title": "Premier League Boxing Day and New Year fixtures 2026/27 – full schedule with kick-off times, radio and television picks - talkSPORT",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYzNmdGQtRXFJVWlhdUppOFVNUUg4YVBvYWY0eE92S0xKMFE1SHM3enRTbjZoUVMwMVhFZFR3SUIxS3BRTFdXaTV6VlVuZXNUV1VGZGk0R1gwTzJzNjJFYldRUmkyYmVLdVlYcEI5ZGQ5U0lpR1Z1NHJCNzEzQWkxcjlCbV9LbzYtc0lHc0c4VjZtMjREbWUzVEJMaFlVTHFla0huVUxodVE3V1A0bGtGdUJOTQ?oc=5"
+        },
+        {
+            "source": "마이데일리",
+            "title": "'프리미어리그 공공재' 감독의 확신! \"모든 것을 갖추고 있다\"…맨체스터 유나이티드 무너뜨린 공격수 영입 적극 추천 - 마이데일리",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DWjhrYlJ2Ni1zcFcwQ3NKS1RILVVDYXVmTkZ0NnV0WFIzNG9MVW5ySzZGZWFuMHVDNnlJRkh1TFFIaFNDNG0xREdEME9ya1lsdkJJV2t4enlMenFqTnI2bA?oc=5"
+        },
+        {
+            "source": "SPOTV NEWS",
+            "title": "‘韓 역대급 좌절’ 일본은 곧 프리미어리그 감독까지 배출할까, “모리야스 왓포드 차기 감독 후보…최근 6년 동안 PL에 있었던 팀” - SPOTV NEWS",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MUXc2aDRqcnM3VDk3dDRIdUlpcHdEaDNDa1Q3VFBjcDZrMUFaZko3bHlfRU1ZT0tzUXVGa3ZqNmgzMUdVUjYtcUtyOXEzdDRCY1htVzVLSHQ3QWZZYnlJMGc4aFA3Wk9LdUJqcjQzQnA?oc=5"
+        },
+        {
+            "source": "조선일보",
+            "title": "맨시티, 2부 강등보다 더 끔찍한 시나리오 있다 'PL 퇴출→경기 기록 삭제→하부 리그 가입도 투표로' 결정 - 조선일보",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQm56UWdLLURmcW5BZzZrOEQxV1h5cGZZLS1MU3p2Y2ltUXpJWDdNMVVLLXFtZDd0aC1EcFA1YnZiTTBjVGxzbTQ1UVJYQ1ZMaWNHMWplQlBzNE04dWswNlZYSjYybHRaOU44d3ZLVnNZQzc0TTJhTzhLQ2swR3BRb2hHVExCdmx6RzlB?oc=5"
+        },
+        {
+            "source": "네이트",
+            "title": "'세계 축구 탄식'···손흥민이 너무 그립다, EPL 심각한 '월드 클래스' 기근 사태 \"수준 너무 떨어져 씁쓸해\" - 네이트",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpU0JmYVJNX3lXSU54bmlMS3JjWndoOUZHcy1keXlxV20wUHVuZGNXaUpUQlhjMEFycGdfMlVNT3FuTzJfb19XZWxjNmx3N25QVUFXc25B?oc=5"
+        },
+        {
+            "source": "일간스포츠",
+            "title": "박지성 절친 작심 비판 \"퍼거슨 시대 뛸 수 있는 맨유 선수 현재 없어\" - 일간스포츠",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Xb1JidjNYNHh5UU9ja0c1bkl3ZDh0S2NwblpFUmlaTERYQTRpdnljM0RZbC15R2MzUWZWVklheW9tRjg3VjZDcDdadHppOTQzVU11NjhCWllmT00?oc=5"
+        },
+        {
+            "source": "인터풋볼",
+            "title": "“맨유? 크리스마스엔 프리미어리그 꼴찌!” 리버풀 레전드의 ‘파격’ 예상…“결국엔 강등권에서 벗어날 거야” - 인터풋볼",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE00WlJpZm5YbzlEWURvUlM2MVI4amptOHMydW1lVVFITlVGQVhGWDBPaElGMHZKOGgxU192OTFEa3dBVlE2cXpQYzFoQ1cybzAzcDZaRGVtcEYwYzhMS0F3MW9tZURpb0l3U0x0U0Y3U3U2dEQ3?oc=5"
+        },
+        {
+            "source": "뉴시스",
+            "title": "맨시티, 3부 브래드퍼드 5-0 완파…英 리그컵 4강 진출 - 뉴시스",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5NZlNFclpwSjNvRjhZX01xMEw0cW5mWnZyeTh1c3ktSGVjZUlpcENKX2ZJTjNzREo0eGRjb21yTWdQRkpKZ0ZsemQySEpab01pcFVfdGhjUTFUdkprMkt3VNIBeEFVX3lxTFBoVWpIajJPdGpmdE52NjBXR0JOMEJ6YnBuWFVReWFVSTZnbEZFeTQ2Qlk5Q0dsZWxzOXVTbWREMHdxMFNWNU9SS3ZYUjNVS0FEMUIwNGdfdzZKWG9Vc2hIamE1MTlZVlBSV1l0V284ZGtOLWRyaFltMA?oc=5"
+        },
+        {
+            "source": "스포츠조선",
+            "title": "'박지성 절친' 에브라 충격의 폭탄 발언 \"맨유, 차라리 강등되라...가슴 아프지만 새 시작해야\" - 스포츠조선",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE81Y0VpZ3gtemhxMU84aE5UWExKbjdlS0NTMXQwR0QweGMxUjZEXzZFN3c3bGRHRVJUU3FHaWF1VGhTenEtck53bHdhQmNhUHVxbk5GT3o3MFZIdGNXSE1ud3dQUURrUDRjQVdkMG94UDRZSTNuTGdwUGwtZWljQQ?oc=5"
+        }
+    ],
     "transfers": [
         {
             "player": "Antoine Semenyo (🚨 Verified by Senior Analyst)",
