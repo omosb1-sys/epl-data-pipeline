@@ -1,24 +1,24 @@
 {
-    "timestamp": "2026-12-18 05:59:28",
+    "timestamp": "2026-12-18 12:00:14",
     "season": 2025,
     "standings": [],
     "fixtures": [],
     "top_scorers": [],
     "news": [
         {
-            "source": "The Guardian",
-            "title": "Manchester United playing the right tune to be the Premier League’s Christmas No 20 | Max Rushden - The Guardian",
-            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLWVvcE5UVDF0ZzA4MGdGNFh1dzByb3lnUUc0VnlpUGp0dDBZcElDN1J4VFNrLXVSNG5fdXFOQURFQTNmd3hUZlRTUWRNS1laMnMzMWlHUHJzSnVuOHdpT0ZMSG9fQi1MTzNNNk80dmhRTTlBLTdZVXFBbTZab0tKVXB5VFF0S05jMDE0YUZuSFdYNWstWmZxakxBTHl1eVFVQ2ZtRjM5eTd4UllhbURUQWU4RkVjTTBWXzh3OXlRU3JyUQ?oc=5"
-        },
-        {
-            "source": "Sky Sports",
-            "title": "SCORE PREDICTION: 1-1 | JONES KNOWS' BEST BET: Lewis Hall to be carded (4/1 with Sky Bet) - Sky Sports",
-            "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNSW1jMFAtdGV2SlVKZFNRSkgzRklHQnZmZVVnMnBoT0VqM2M0SzdQdmxQQ2hzS0JqWmRFbTFWRFUtNl9DbGc1UTF0NWRDNGU4YnZocmJ3dHlJb2tQMk9jTFQ4T3BUMm9mQkd3eVNaMHJURVZIY1NmWE5FMGxibW9oLWpLX1dzQm0zNk92ZTJadjM4ZUQ3U1MyR2dQRUVGa3pibEcwdW9fdnlPM1dXaGotWDMzXzEzSHdUdUltRjFUVWhlMTg0Y0c3RVd4aE5GamxWelc2RXl3emctbEdUd0hzbHZQZWpsVm9iQnZwMXVmbEY4bXVk?oc=5"
-        },
-        {
             "source": "BBC",
-            "title": "Premier League build-up, team news, news conferences & predictions: Maresca, Arteta, Iraola and more - BBC",
-            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAwQndGWU1mS281anRUTTNUNFdRc3FBc3E3anNUNW9vdGV5SG4wLWF0UzBJSElUel94RWhjQmN3b3VsQmtVbWtsU1hPYUtKQVl6aGxvZUg1c0FrajRraW9wRHFxOFdMZw?oc=5"
+            "title": "Premier League team news LIVE: Maresca, Pochettino, Arteta and more speaking - BBC",
+            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CTHlLQmhHaF9fbE5BcGZiZHUxZTI1UmpDWVJ1NzlaYkFQZ0JqZUpPYUtnX0QwSlU5STNHUVFJOWFEbVlUQ0dIdHZuQU9RdW1CanptS3RzUWlYUjkxUE9YWDQ3aw?oc=5"
+        },
+        {
+            "source": "talkSPORT",
+            "title": "Premier League news LIVE: O’Neil in danger of sack, Maresca press conference at 9:30, teams learn Carabao Cup fate - talkSPORT",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ1htT215MUZGSUNHbFdWcWdXcnhnUXlqaFBwV0dNZkQxNUUzRXlkSkQyWW9NUHU2ZTIyNnJhV2pIcjM1ZS16ZEtWWndDd0FETVYxMnU2bnhuZDVYVnloN3dab05MQVhCeV9fOVlMZmpIZjlSbEd4bS1fRGF1YXV6QWRjRkwwM2FLcVdaRG9OSTNFOGY5T0x6TVJaQndrNzJReGQwQg?oc=5"
+        },
+        {
+            "source": "The Guardian",
+            "title": "Maresca says players will still want to join City; men charged over Udogie incident; WCL draw: football – live - The Guardian",
+            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQenMwT0Jwb0tuejMzUjlyZ3YxWWZDMlJERm1vUUdTR2pSbmlZQU9TMDFPbElqS2RfYnRSRWdoU1NxempUVDdxZWNFRGhKcGRDM2ZwbHZpMm9sZVBUNEh2bEJsd1JoRGx2S2pBTHllRkp4VXVjS3RlMjlOdEM2SzVzWWltd3M5V0xXSTc5TkwwdnBGTHQ1RHFtWjQ4RmpjWXlGZHZZS0YzdkNDeG9zei1XTXlyelFqRWN0VEhONTJZa0lPeVVRN1hlbF9R?oc=5"
         },
         {
             "source": "懂球帝",
@@ -31,9 +31,9 @@
             "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOSTdKUTVpX0Q0UjRndUpTR2c5MWFyemM4alJvODY3U2RkMjhLaGhtTERaZU1sZlB1LWRsbTRpZWlFeXNSd0RlWUUwWE1xeEM1QlNLUnJlMEJvNkJtTVU0aThfTTlYa0ZSb3FvU2haQVhHTFJqUXFjUEp5ZzdQN2ZtVmFpbVp6NzF3S0FoNVBXTHBEa2Q2NXJXQllBb1BMeDVBVENwNzd5WDVkOUN0X29paThvQVlTb0hUSnJmeWRVVUstUU9aRkUtQkdWamM5cnRFYTRST2JsWVlZM3pjQXZMTE1ERnQ0czY5ZFNuVnVwVGlJWmZi?oc=5"
         },
         {
-            "source": "LiveScore",
-            "title": "Fabrizio Romano Transfer News: Mourinho's Madrid stance, Garnacho, Bruno Fernandes - LiveScore",
-            "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMEJRLXd0RUQ0bGxRMVpJVEpxbTg5bmE0RDZCd1A1U1lLaENKS04waG1kallxeE5yUVhaWG5aNXIySU5QTU1JSGswc2JsWmlzUm14OEVxUGxWeC1zeUo2UUNteS14c0EzVFBmVkpGWHAyb0xEMTM4WXdmZHR2WnJlOTdubl96RjBvMGxuUVphRGc1VXJZNlBSa08xeUtFYUhvRGpLVG1rS0RsbkxWcWxSRmZTR3JJTXkyYlJfR2ZidElKalRHMHdvdDV4bmN3R09lUXk1cC1WYmlENS05alE?oc=5"
+            "source": "Liverpool FC",
+            "title": "Liverpool are ‘serious’ about signing a player described by - Liverpool FC",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WT1drTHJkQS1yU2NwM3gwZHU3X3p5dm5Ja1c0cldWS3lvQi05eHl4VlVTQVhxRTBMSHVfUUZFX2R4cEZEWXp5bWRzelotd1BUNS14XzJ3V2hucDByVm8tTTN1SkJWVldBV05nc1lac0lsVFEwd0hwNk1n?oc=5"
         },
         {
             "source": "The New York Times",
@@ -52,13 +52,13 @@
         },
         {
             "source": "Sky Sports",
-            "title": "Man City Premier League charges: Appeal process, punishment hearing and what happens now after guilty verdict - Sky Sports",
-            "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxORkM3REItVlZKbms3eldjbGRtS3J3MXpNTzQzLV9pYXBwRk9ZN2Qzck9XQVhnWnQzallrWlNkWmk2eFpIQWczaDJlWHBWdEdnMjVRdFh5U0FhblNSQllYZzZjRndJMTljbVJ6c3dYUlI5Q280TVFuanFZRzJ5ZC1wZHVGMVlLVUtKTEN5NWV3YU1MUVh0Q2REVXpNeDVVU0kxQmk4SXgzdktES1BfQVk0Q2hHTTd0c3pFU3ViVV9fTFBsSFY1cEZBX1Q3Qy1taGtQYlltTVhZdHRhMHRtTlFqcFVaMkVVa0lCTTYxYg?oc=5"
+            "title": "Transfer Centre LIVE! Football transfer news, updates and rumours - Sky Sports",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5wTjRESXdPR1l3a0ItLW5rZkJyQlRDbmJoVGI5ME9iTnFmeXRzdXNaSnRPdXhHcHQwNzJqWEF5MjZCb19zZGhwUGZuOFp0S0EwdmhB?oc=5"
         },
         {
             "source": "Sky Sports",
-            "title": "Transfer Centre LIVE! Football transfer news, updates and rumours - Sky Sports",
-            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5wTjRESXdPR1l3a0ItLW5rZkJyQlRDbmJoVGI5ME9iTnFmeXRzdXNaSnRPdXhHcHQwNzJqWEF5MjZCb19zZGhwUGZuOFp0S0EwdmhB?oc=5"
+            "title": "Man City Premier League charges: Appeal process, punishment hearing and what happens now after guilty verdict - Sky Sports",
+            "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxORkM3REItVlZKbms3eldjbGRtS3J3MXpNTzQzLV9pYXBwRk9ZN2Qzck9XQVhnWnQzallrWlNkWmk2eFpIQWczaDJlWHBWdEdnMjVRdFh5U0FhblNSQllYZzZjRndJMTljbVJ6c3dYUlI5Q280TVFuanFZRzJ5ZC1wZHVGMVlLVUtKTEN5NWV3YU1MUVh0Q2REVXpNeDVVU0kxQmk4SXgzdktES1BfQVk0Q2hHTTd0c3pFU3ViVV9fTFBsSFY1cEZBX1Q3Qy1taGtQYlltTVhZdHRhMHRtTlFqcFVaMkVVa0lCTTYxYg?oc=5"
         },
         {
             "source": "Premier League",
@@ -66,9 +66,9 @@
             "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUm1jSnd4T2dCSTE2dThFbzZsOHB3QjRjTVp2SGJBZGZtZWphRUJKNW9mUXlxMER4Nk1tdF81a1dTT3piSWNPcGZ6NUFJcmV2U2xKSVptV1E5TkZMcUx2NW5qeWcxSTVnemxWVlk2VVhzbC1aLWhOdUN1V0dFQzdiUnpSQ1BPdk5FbzhDSXppbnVTVXl0STNzLTdTMV9WR3Z2MkRhV1dB?oc=5"
         },
         {
-            "source": "뉴스1",
-            "title": "'EPL 챔피언' 잡은 英 4부 팀의 돌풍 멈췄다…리그컵 8강 탈락 - 뉴스1",
-            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QbVZ5ajJCMF9pYlV6REc1a2kzYUdwaE9iYkdFcW1KNmd3M2JSU2M0VUpvanhhckx4ZFZSblcwR25XaVZ0bFZwdnNWSGRKNzR4a2VRUGtNQUNpUnFSVmpObA?oc=5"
+            "source": "www.xportsnews.com",
+            "title": "大韓民國 손흥민, 이 정도면 EPL 불멸의 기록!…아무도 못 깬다, 케인과 47골 합작 '넘사벽 1위'→영국 매체도 깜짝 주목 \"이 듀오 절대 잊지 마\" - www.xportsnews.com",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE12NUlpb2tNN1FjZWJzeE1jQzlyY2NuQ1kyVGdXMGdTUS1GbFhZMzJncmFwVXJPWGtHT205WnBlR2tKbWtMaDBRLUNBeThUYzJtMmoxMA?oc=5"
         },
         {
             "source": "스포츠조선",
@@ -76,9 +76,9 @@
             "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBON0plWWlCNHNYaWhqeXpHS2Z1aUZJVjRCYUtnV2JkamxydWVVZXV5dGVQZVcwU1BJX2tMcHJlbWVwd05KTl9QOHRkSXZuZE1nWEZuRVM3QmpveHg2UEE1VTlLYWlVb1h4WElSckUwTG9sb1dFMlBxT0g4a24xQQ?oc=5"
         },
         {
-            "source": "스포츠경향",
-            "title": "‘韓 축구 캡틴’ 손흥민, ‘또 선정!’ 그 누구도 미워하지 않는다→英매체 선정, 세계 축구 팬들의 사랑받는 스... - 스포츠경향",
-            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wR0tZUHByV09fRkFFbmtOaEJoakIyWFVQYmJxVjd3a1pFeGQ5M29aUUlCLTR3c3FBNUxBcWMwNjQ0VHV6OFVFMWczdGV2RkpxYkJiZDVNMExEVHZLaVHSAWNBVV95cUxOU0xKMnJjaXpXME1pNVRDbFJRYWVRcXBjdWJCSE81SVpDaTBwemplc3d0MGxDbExyeWZoVW5sNDRPOGZVZlRWa3FLNGFfNEEtV242U0xTRndvcHlibF9uUkJGcFk?oc=5"
+            "source": "뉴스1",
+            "title": "'EPL 챔피언' 잡은 英 4부 팀의 돌풍 멈췄다…리그컵 8강 탈락 - 뉴스1",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QbVZ5ajJCMF9pYlV6REc1a2kzYUdwaE9iYkdFcW1KNmd3M2JSU2M0VUpvanhhckx4ZFZSblcwR25XaVZ0bFZwdnNWSGRKNzR4a2VRUGtNQUNpUnFSVmpObA?oc=5"
         },
         {
             "source": "SPOTV NEWS",
