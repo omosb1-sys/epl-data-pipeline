@@ -1,24 +1,24 @@
 {
-    "timestamp": "2026-12-19 00:56:44",
+    "timestamp": "2026-12-19 05:50:50",
     "season": 2025,
     "standings": [],
     "fixtures": [],
     "top_scorers": [],
     "news": [
         {
-            "source": "Manchester United",
-            "title": "Team news for Arsenal encounter - Manchester United",
-            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeUIwVnQtR01GT3ZVMjFHdENDdGVaRndSX1ZmbGV4bkg4U2JZakczZVBIbm9veFM1Tl9DVnRSSzFGTFZXR2VWNTJQWEhheUE5REFWUnNFTHFNZDlIZzFaa0tPYU1tRWVRbnVieG9uaUFpTHhDa0xad0VMSXJvb2RiNA?oc=5"
-        },
-        {
             "source": "BBC",
             "title": "Premier League team news LIVE: Maresca, Pochettino, Arteta and more speaking - BBC",
             "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CTHlLQmhHaF9fbE5BcGZiZHUxZTI1UmpDWVJ1NzlaYkFQZ0JqZUpPYUtnX0QwSlU5STNHUVFJOWFEbVlUQ0dIdHZuQU9RdW1CanptS3RzUWlYUjkxUE9YWDQ3aw?oc=5"
         },
         {
-            "source": "BBC",
-            "title": "Man City: Enzo Maresca says players will be 'very happy' to join in January - BBC",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5fcjlraEpHTDF0SE5iYUd2eE0yQk5mem1Sa181UWFKVTd4elJKY053Vjc5RWhrX29aeGRwdGdneEt3QmJmV2pqSTlLSkRaNVk1R3A1TE1FTnJXenNwcEo0Sy1CLUhxUUx6?oc=5"
+            "source": "Yahoo",
+            "title": "'They're quite unlucky!' - Mikel Arteta surprises rivals with bold verdict on Manchester United's Premier League relegation fears - Yahoo",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQnNhNTd4ZFJmMG9NMTdxTmJCdnY0MzBMQWZlZnlaMFJIbF9hc1JSZ3Vkb0kwT3pLVnIyUTdyMlNQdW4tNWUybEM4d0pXT2lqdUktV0QwaW1hR2dkWWtfRmlqd19aTGsydjRCVDJONHRlMVNITUhqOVpTd0ZvZDN4MjYwOUxvX0h4?oc=5"
+        },
+        {
+            "source": "Manchester United",
+            "title": "Team news for Arsenal encounter - Manchester United",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeUIwVnQtR01GT3ZVMjFHdENDdGVaRndSX1ZmbGV4bkg4U2JZakczZVBIbm9veFM1Tl9DVnRSSzFGTFZXR2VWNTJQWEhheUE5REFWUnNFTHFNZDlIZzFaa0tPYU1tRWVRbnVieG9uaUFpTHhDa0xad0VMSXJvb2RiNA?oc=5"
         },
         {
             "source": "懂球帝",
@@ -52,23 +52,18 @@
         },
         {
             "source": "Sky Sports",
-            "title": "Man City transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts - Sky Sports",
-            "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQT3h4Z0lUOUN1emVYVTI2SXlXXzh0MG5GUFNHWVE4bFluS0UzYU5nWmE4aVlsNnlaUlk5bUw2TlpsdU44QmYtY1BEOExjRXdlOW9xd3lDVlBKWWZmZVllNWdxdWlYS2oyYzd5TFExTGdBeGxaNnQ2YWlnSUM3d3hLOTdfMEM4ZVJHRkQ3SWZDWGtMVkFoS0JUSnA2Skp5ckNRd3M5NDgtUEpJd210UWw0a0NtUmNqS0o3RFZtYVlXZ1JxQUJZelZtZVVrWngwNmJmWFh0bmJwc0huR2psVVdiYy05VW1rYU1Xd0o3eTN3?oc=5"
-        },
-        {
-            "source": "Sky Sports",
             "title": "Transfer Centre LIVE! Football transfer news, updates and rumours - Sky Sports",
             "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5wTjRESXdPR1l3a0ItLW5rZkJyQlRDbmJoVGI5ME9iTnFmeXRzdXNaSnRPdXhHcHQwNzJqWEF5MjZCb19zZGhwUGZuOFp0S0EwdmhB?oc=5"
         },
         {
-            "source": "London Evening Standard",
-            "title": "Arsenal XI vs Man Utd: Confirmed team news and predicted lineup - London Evening Standard",
-            "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZHc5Tm8ybjVnOHZveUIwZHJQRVBtM3dpUFRjbmtuSF9YRjJWRkdSaWFmNU9qbllfbkJfdnlTOG5PN0lZX3BFTnJNbnZITFY2dUZlS0lvTl9lV0otLWxYMVhqYmEzeWpNWUxDNkdxaXppSzh6ZEJtUEMyRkFGLW8ySkJzUmZGVmZGVjZIZk9nWHJmRDZTeHAxSF9IazlpNVZXUHlYQUxITE1rTDJJR2FXOHNpQlVWdGNRd2pyM3JGbDBiYS15RExMUl9DTEFmcGt5dkpYTVhhUWtQLXVkR2pUZ0xIT3VxZw?oc=5"
+            "source": "Sky Sports",
+            "title": "Everton transfers, latest news, rumours and gossip: Live updates, goals and highlights - Sky Sports",
+            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOM1E1YmRUQmtLR0s5MkFmQUE4d1dBbDFpR3M1VFNFZ0pOS2VEbEpuVUdMa1IzQ0J4bmJHdTVha1BNSXliR1lGVXF2OHdkWURBWnpEUVE3V09wTE1PdDVtZWJlc2Z3UENNY0hGSURIWENkOHhsNDBnd3QweEFST0xqMVgzTFFiWUxZLWFsWDRaTzNiUDRUbkl6S2FrNE1HSmpGcFEybEhSeUZPNndfLTlrMFVUQmpudjFTSl9EUUpEZUNkVzNDZzhQdURjcG1pZkFxRVE?oc=5"
         },
         {
-            "source": "주간경향",
-            "title": "맨시티 제재와 UAE 오일 머니 사이, 딜레마에 빠진 영국 - 주간경향",
-            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mZm4wR1o0c0lhVEU0b0NaV1gtZkVKdU9QWUoxeFd3VmtXX3FkMFhRUGJ6STFRZzhuY1hOcEROQUpOeFg4cmZOcXlLRlVBSm9kOVF5bEhfN2JlQ2RmVXc?oc=5"
+            "source": "Premier League",
+            "title": "Fixture amendments for Premier League matches in December - Premier League",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUm1jSnd4T2dCSTE2dThFbzZsOHB3QjRjTVp2SGJBZGZtZWphRUJKNW9mUXlxMER4Nk1tdF81a1dTT3piSWNPcGZ6NUFJcmV2U2xKSVptV1E5TkZMcUx2NW5qeWcxSTVnemxWVlk2VVhzbC1aLWhOdUN1V0dFQzdiUnpSQ1BPdk5FbzhDSXppbnVTVXl0STNzLTdTMV9WR3Z2MkRhV1dB?oc=5"
         },
         {
             "source": "SPOTV NEWS",
@@ -91,9 +86,14 @@
             "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBON0plWWlCNHNYaWhqeXpHS2Z1aUZJVjRCYUtnV2JkamxydWVVZXV5dGVQZVcwU1BJX2tMcHJlbWVwd05KTl9QOHRkSXZuZE1nWEZuRVM3QmpveHg2UEE1VTlLYWlVb1h4WElSckUwTG9sb1dFMlBxT0g4a24xQQ?oc=5"
         },
         {
-            "source": "인터풋볼",
-            "title": "“맨유? 크리스마스엔 프리미어리그 꼴찌!” 리버풀 레전드의 ‘파격’ 예상…“결국엔 강등권에서 벗어날 거야” - 인터풋볼",
-            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE00WlJpZm5YbzlEWURvUlM2MVI4amptOHMydW1lVVFITlVGQVhGWDBPaElGMHZKOGgxU192OTFEa3dBVlE2cXpQYzFoQ1cybzAzcDZaRGVtcEYwYzhMS0F3MW9tZURpb0l3U0x0U0Y3U3U2dEQ3?oc=5"
+            "source": "조선일보",
+            "title": "\"강등권? 맨유는 맨유! 우리 구단 진짜 매력적\" 포체티노의 '근자감'...\"맨유의 가치는 돈으로 못 매겨\" - 조선일보",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUUotaVNtTGRuV281dTVCT2hraW1ILU4yRGItUkVDQVFoQ2NLYzBvd2N0VGFPOGJwMTFTUThBQ2o3NUpRQ0dFQ09ydEFkQnFOUlV3T2RBMVJXcWpDZGxhUzd5YUFEZVRjVHVqNUpvcXZmR1ZSRGR6NHVBUXUwZEprZkNfMmtqeFJhR0xj?oc=5"
+        },
+        {
+            "source": "스포츠경향",
+            "title": "‘日 축구 기쁜 소식!’ 이강인과 같은 ‘505억의 사나이’ 등극···獨 매체 선정 ‘아시아 최고 가치 공동 2... - 스포츠경향",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE12S3ZjVTRqUFhrTUNtT2VNRGFJYkU3VC03S0JiQmcwcUZuTUU4RXNPSV9vUjJyZEk5aFFlZmRaNHY2Uld6VUN3VlZiV2VHSWRnY241b3JkdDZXMDhzT2fSAWNBVV95cUxNQnQtTDlGR2xLMHF5S1hQcnZHVXBYRC1kLTJEdHh3NXdnaXMxR3pmX1VNMEhZaGdFMmgwWnFxT1dSdExGc1JiWEduZ3R3ejI0RjAwSjBXRFRmTS1nVUlCLXdLejg?oc=5"
         },
         {
             "source": "금강일보",
@@ -101,9 +101,9 @@
             "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBndkI3NnpoRGxZaDE5UGk5bU1BZEpHbXlveklyM2dJOENLcFZLeXM1eF9ZejgyN091Q29UeWVwTlZCZWY1TTFqa3NpWGNfTkUyd3JtUXY3by14MVNxVlZucnY4VTBBdU13d0E?oc=5"
         },
         {
-            "source": "파이트타임즈",
-            "title": "맨유 7명 부상 악재, 포체티노 체제서 강등 위기 - 파이트타임즈",
-            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WUDJfamFJMDg1Y3FCR1lCTTRDcjZyak5rWjZ0UlVhRDlVdHVWejVwNk84NlF5TlJMM3hQNDlKeHJVamtMZ0ZFNGQ2S1pvWVZkLUNqMXBFQndISng1YmlVaG9tQjBvZw?oc=5"
+            "source": "이투데이",
+            "title": "‘바리 멀티골’ 에버턴, 플리트우드 4-0 완파…10년 만에 리그컵 4강 - 이투데이",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0yajBTM1loSVQ5b1hXaDhNWVZuLWlNLWhtRVZBNXpvRDBvZFZ3aXhCcE1keE5tYlZNOWFWYnJjMWM3dzF6RzhJcU5CWlRZSGJtS2Zwdw?oc=5"
         }
     ],
     "transfers": [
