@@ -1,24 +1,24 @@
 {
-    "timestamp": "2026-12-19 16:09:36",
+    "timestamp": "2026-12-19 19:59:22",
     "season": 2025,
     "standings": [],
     "fixtures": [],
     "top_scorers": [],
     "news": [
         {
+            "source": "The Guardian",
+            "title": "(1) Liverpool v Tottenham: Premier League – live - The Guardian",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPREY4MFA2VzB4ckJkaHRPbVRrWFlwbGlYTUFJUGFsTXJHSTFPTW9meGxjdWVRNGpWUzV2MnpsNUc1X3JFSHV5N3FuNDQ0X2haVHhvT3BnZDNsbl9oODU0RHdGak42TWNOSnlZSVA1N1NsMGhLZVN4eXVSdlZpNF9vVm8wemltby1ncUpEaGtvTHdDb1otU0dyNlRFOA?oc=5"
+        },
+        {
             "source": "BBC",
             "title": "Manchester City vs Hull City: Premier League preview, team news, stats & head-to-head - BBC",
             "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE45bU5DMmdPNlpCY2dNZUcwcGlRMEJreXdQS0M4SDR2TTdPY3VGNHp3VURZdkFaZjBSQVBJQWVIRXp4QWttcmVSVlRPbmpVX1NPLW5wYXk2M1lqUWJzV25SZHd0bw?oc=5"
         },
         {
-            "source": "Manchester United",
-            "title": "Team news for Arsenal encounter - Manchester United",
-            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeUIwVnQtR01GT3ZVMjFHdENDdGVaRndSX1ZmbGV4bkg4U2JZakczZVBIbm9veFM1Tl9DVnRSSzFGTFZXR2VWNTJQWEhheUE5REFWUnNFTHFNZDlIZzFaa0tPYU1tRWVRbnVieG9uaUFpTHhDa0xad0VMSXJvb2RiNA?oc=5"
-        },
-        {
-            "source": "BBC",
-            "title": "Premier League team news LIVE: Maresca, Pochettino, Arteta and more speaking - BBC",
-            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CTHlLQmhHaF9fbE5BcGZiZHUxZTI1UmpDWVJ1NzlaYkFQZ0JqZUpPYUtnX0QwSlU5STNHUVFJOWFEbVlUQ0dIdHZuQU9RdW1CanptS3RzUWlYUjkxUE9YWDQ3aw?oc=5"
+            "source": "Sky Sports",
+            "title": "Liverpool vs Tottenham LIVE! Premier League match updates, news, score and how to stream and watch - Sky Sports",
+            "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNS241RUtrS0FRT0JwSXNvWThreGIwS2xRNGx2M2RseTdnRlJiYkU0dklPNzloZlk2OVhHc3E4NXB4UTB0OFdhUFJ0WGNEZExSN2VrdHZRSkFBalRNYTZxeGtvVWVveDBjUGE4ZFcybXdIQTNRN2R5bXFCampjcTR1Rjk3SENFOWo1SnVZRDhlZlZVcXFNUHdIMXFLOUZvTlJ6WWo5MzdxNDk1R3kxMTdWVkVsY1pDdkwwZzE3SHpRak1NT0UzWEpmcGl0a2I2Z0xvZ0pmS05fQlNpMXRhaWNuZEt6WQ?oc=5"
         },
         {
             "source": "Read Man Utd",
@@ -46,19 +46,29 @@
             "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOVpGWjJ3cFctbktjNm9pd19hb0JrekNkZ3FwOUFqRWJWU1ZKeWxIb202QVJXb3R5aEgtTk1OSzZGUUs1R3NFNEY1bTdvTVVmV2h5TFA2cF9CSVN5ZWtPTk9FTkhpOS16emxxMjMtM1E0T2FPM19uUHlRLWQzWVdpUEJIUEk0Z3dpRHJBTm51c1hVTW9jZU43dTAxVVB0T1ZaU05VejdsMA?oc=5"
         },
         {
-            "source": "The Empire of The Kop",
-            "title": "What David Ornstein has now heard about Liverpool & Lamine Camara transfer - The Empire of The Kop",
-            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORXhoVy1UOHFsY0lFV01EMkZtOHVub1RGWlphTWlrck9SM0pTdWdYUjZ3OW5RaVFNcnZjaVlHMWN4bkF4SUxsdlMxZzJYWUg2eVZfaTk3ZXNEM1FXTVZ3dFhSbUdtZEliQnBVblVMcjVSUU9CREJ1TGJDdGp1VFBZNUhlcnpjcTNfc2Z6T1MxMnJhczRVZFF5RmMxRl9aZFRfdk9MNk5tbVNqREdaX1JWNXgteDNNQdIBuwFBVV95cUxPZkRrMUV5NnlLUGFoTXFZdV91eXI5ZjFqSmV2eTNzUkZ0T0xPWVBwT2lVREtRMURoR05URGUyWW9GbFE2MkdERDdKVWpad2k3a0VBdGptOGdWci1nbTV3b29RdGFiY1Y0eE9IbmtZYm9DVUpOU3gyVjlsdjNsbXNiVjJYSUlIXzJNOHNyVkVvSGRGdzl4WHdnYnVxZUxGdW9OdDdaZ0VkWE9LSEF5YzNHOTliZnJ2SVN3eVM4?oc=5"
+            "source": "The New York Times",
+            "title": "David Ornstein’s The Athletic FC Q&A: Will Man Utd protests affect Glazers? Are clubs circling City players? - The New York Times",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb0hDc3NlekNoYmNkaDZqNnpxX3FWM200bWI3MXI5aXdiWVFtdFlvaEFsRjljbHVGcmFxTmoyQ2JKenprTEpEMldnNnFVa1g1ajdEYUdGQ0xDSXg1SUpyTG5QTDF0SzJsY1RSY2xZN1ZzTFNXMXdybVRaZXdNQ0sySGpWRFM5ckxJcHdhb3llaE9QS0x3YUFnUFJmSW8?oc=5"
         },
         {
             "source": "Sky Sports",
-            "title": "Transfer Centre LIVE! Football transfer news, updates and rumours - Sky Sports",
-            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5wTjRESXdPR1l3a0ItLW5rZkJyQlRDbmJoVGI5ME9iTnFmeXRzdXNaSnRPdXhHcHQwNzJqWEF5MjZCb19zZGhwUGZuOFp0S0EwdmhB?oc=5"
+            "title": "Leeds United transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts - Sky Sports",
+            "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUlB5ck9MdGNZeWdtYUs3eHFqMWhWMXFQTk5nRk5fYjlEcDBJMWdOS2lmWFNxcVB1Skt1bVZyZUxpa1hqODBDYmdrYVMwWHU4dHpSWlpoWW5kcFJsTUoxWnFELTc2NUxPRlptOVcxN0VBRVBUSnpiUEhSdjlMVmxnNzRxX1hSSm5ZS1Q3dTdleVhnZTFZZ0c5LWZja1N6d3BSRmpsRFJGb0N0Uk1CVExwQkJMMUttS2s5SncwNktkU2w3cEZaSHF0VHIzbGoxUHZudDBNa0tNWFRjSklUdjFqRm5STnA0ZmRoMi0xZWxLeWpsSEU?oc=5"
         },
         {
-            "source": "Premier League",
-            "title": "Fixture amendments for Premier League matches in December - Premier League",
-            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUm1jSnd4T2dCSTE2dThFbzZsOHB3QjRjTVp2SGJBZGZtZWphRUJKNW9mUXlxMER4Nk1tdF81a1dTT3piSWNPcGZ6NUFJcmV2U2xKSVptV1E5TkZMcUx2NW5qeWcxSTVnemxWVlk2VVhzbC1aLWhOdUN1V0dFQzdiUnpSQ1BPdk5FbzhDSXppbnVTVXl0STNzLTdTMV9WR3Z2MkRhV1dB?oc=5"
+            "source": "Sky Sports",
+            "title": "Man Utd transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts - Sky Sports",
+            "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVGxETjVqU2RwQ2J1N2o5MHliQkNSM2lLejh6TGN1UjIyTnZ3R3YyZVlQM0NBZ3dVOXF0Wk5yWHpvRl9zcmpmU2plOXRZeEhULTJuZGo3TDg2ai1SaUZObl9Md2IzUWUzNVU4LXhRWEhoeHhRZDFYb0x5T2F5dGFqZlZRWEhGZE5NTjNLdEpUSFV6bFJFM3BaQnZYU3p5OEJsMTJHS0xNbGlwbzZWM3o5a2FlUEZ1ZEtjaUIzdWxUaEdzNlcyNGMtTGE3N0FnN1pCZnk2TjBoZ1dnQUxyWUhLb0VFYWF0VC1VMDJiZQ?oc=5"
+        },
+        {
+            "source": "London Evening Standard",
+            "title": "Tottenham XI vs Liverpool: Starting lineup and confirmed team news - London Evening Standard",
+            "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQaGswMFd0MXN0bGpueTJoTnJ0UHV6T0g4LUdIYU9QeG5kb1lvU1FZdkpmOXZ2a3dLZ3cwTGo2TFlLRmRqeXNIY09wSTQwdGxabkdhRXA2X1k3cTczcWNHX2lfR3o2Z21jWDh6SFY2VzdydXo2U3BybFZON25WeU02bXhPTEF6ODRzQXgxMXlSdG15ckE4alpFN2hqbGQ5Y1c3TU96a3Y4X2RCRWloQ2pfSDUzQXpNUGhpN1JoY0RXV3hacnVhajc1dGZsSDNJM2hwZHVZeHJiWTRPVUp5b2czbFJpWkliT1M3amc?oc=5"
+        },
+        {
+            "source": "제민일보",
+            "title": "리버풀-토트넘, 20일 새벽 안필드 맞대결…반다이크 부상 변수·마르무쉬 반등 시험대 - 제민일보",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92ME5wbW9WdGlob2FIbDJ2ZXNpNTRoaFc0anQtcDRDU25sTXp3NHBlZnhrbHN5bUZzdTljOVdVamtoNXpabFRRNzVJNGxKUm9IU2FPX0RiUFZURTc2UmpzYTJ2MlJQTUU?oc=5"
         },
         {
             "source": "SPOTV NEWS",
@@ -66,24 +76,19 @@
             "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBSHBBOG9EZ0ZXRU83OXNBQU82THF3cWtCdDVCVFoxb1ExWlFEQ0NEUFNiLVZJY2NLMDJMbGlHZWk4NDF5eUhDLS1wcmN0cWdBOHBEcldMRzNsRElvMlRfcFRtbkFHSV9STkx4VTVjLUk?oc=5"
         },
         {
-            "source": "제민일보",
-            "title": "리버풀·토트넘 20일 오전 2시 30분…판데이크는 마지막 점검, 토날리 출전 가능 - 제민일보",
-            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DZVBoTXM2dGtmZTNnMVFhLXNJSFpuX1ZlM3ozandhWk05ZTNPNUsyb0Z3amhLMTJxWHJpci1IV1RwOWs3cERNVnhqaDd5TjlHaFJpYkxjSkZEc1JHZVcxY2RXVEZ1Vzg?oc=5"
-        },
-        {
             "source": "조선일보",
             "title": "'강등 위기' EPL 맨유, 구단 역사상 최초로 여성 코치 합류 - 조선일보",
             "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDN21iWFVZQkkyVm8zNzlmOEtBazVzWlVONFZOWDUtNEh5YktIQXhOLTdaR2x2M3U4TlptX2VXLUFEX0xiOGQyMHhINDFZRjc2NFY1LVhmeDNUUU85QXRWakllS3RKVHM2dWxzOTFTZUhWUFliXzRF?oc=5"
         },
         {
-            "source": "www.xportsnews.com",
-            "title": "大韓民國 손흥민, 이 정도면 EPL 불멸의 기록!…아무도 못 깬다, 케인과 47골 합작 '넘사벽 1위'→영국 매체도 깜짝 주목 \"이 듀오 절대 잊지 마\" - www.xportsnews.com",
-            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE12NUlpb2tNN1FjZWJzeE1jQzlyY2NuQ1kyVGdXMGdTUS1GbFhZMzJncmFwVXJPWGtHT205WnBlR2tKbWtMaDBRLUNBeThUYzJtMmoxMA?oc=5"
-        },
-        {
             "source": "인터풋볼",
             "title": "‘한국 선수는 찾을 수 없다’ 프리미어리그 TOP 50 명단에 日 국가대표 2명 배출...주인공은 스즈키 자이온·다나카 아오 - 인터풋볼",
             "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqLWdzQWYzUnpjeERYeVdHZnpKdVMxdG5WNnVyWUU4bUszcTV4SWhmcGZtZklfemVGN0p1Uy1vZEYxWUF2YzAtZXU3SDRYeUQyc0ZTcWNaeWxXdWN3Qm5DdHVrdUNSS0NHYWowRzZvcWkyY1hI?oc=5"
+        },
+        {
+            "source": "www.xportsnews.com",
+            "title": "\"맨유, 올여름 한국 투어 추진\" 2부팀으로 서울 온다? 박지성 뛰던 2009년 이후 18년 만의 방한 논의…英 유력지 \"베트남 거쳐 韓 갈 수도\" - www.xportsnews.com",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAyMUlfWTFYdDhkS2JZRnFqZG5KMFpJSlZzYVZaV0hoTGd6WkwwTXFsR2ItTjJTZ19xTEtUdHE1d0xTMEl0TlBzUGE2ZXR5aFlERTVVbQ?oc=5"
         },
         {
             "source": "스포츠조선",
