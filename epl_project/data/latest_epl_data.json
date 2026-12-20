@@ -1,10 +1,15 @@
 {
-    "timestamp": "2026-12-19 22:46:07",
+    "timestamp": "2026-12-20 01:30:31",
     "season": 2025,
     "standings": [],
     "fixtures": [],
     "top_scorers": [],
     "news": [
+        {
+            "source": "Sky Sports",
+            "title": "Liverpool 2-1 Tottenham: Cody Gakpo scores twice to haunt Spurs as Reds go third in Premier League - Sky Sports",
+            "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVFJ2SWd3eXRKaUdRN0g3OVhkZ3NUbEhIYjFqNXJEb3RmblBzSnBuNExLZmVSQ3VBXzJnVUlQUmRCb2ZwejhZd2M5ZFBQSllnNjV4V0x6dDF6aFk1eXlqNmpXcUV4U1NiSTBtbEJ0MmR0UHBVTExEMURoNXVOQjFuSEtHdzMySVR6bFRvRW9xM0tlb0lIcEI4RmlmcGpUd0ZEbDZISExDNXJQeTB4b05raENmbjd0R1pDTndFT3l4T3B3UGdKRGd6UHRwRUZDQ2g3UFZaRERsZWl2aDZZd1RR?oc=5"
+        },
         {
             "source": "BBC",
             "title": "Manchester City vs Hull City: Premier League preview, team news, stats & head-to-head - BBC",
@@ -12,13 +17,8 @@
         },
         {
             "source": "The Guardian",
-            "title": "Liverpool 2-1 Tottenham: Premier League – as it happened - The Guardian",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPREY4MFA2VzB4ckJkaHRPbVRrWFlwbGlYTUFJUGFsTXJHSTFPTW9meGxjdWVRNGpWUzV2MnpsNUc1X3JFSHV5N3FuNDQ0X2haVHhvT3BnZDNsbl9oODU0RHdGak42TWNOSnlZSVA1N1NsMGhLZVN4eXVSdlZpNF9vVm8wemltby1ncUpEaGtvTHdDb1otU0dyNlRFOA?oc=5"
-        },
-        {
-            "source": "Sky Sports",
-            "title": "Leeds 3-0 Fulham: Dominic Calvert-Lewin scores twice as Daniel Farke's Whites climb to fifth in the Premier League - Sky Sports",
-            "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOS1BFY0szTWE1WnlheGZTMjVXSEhwdjRuSWVtNk40SHhZQW9MVHFaazlKNHNDZ3hPMGxjdUJhZmo1Y1RxY3daWVBmenNyM2doQVRYQTVDdzR3SG9XeTJPbUJ5d2ZUNFRUS0NUakdIUGp2TTRSYWE2NG5FN25zTW1hUTBvRDNpVXlRdUdIVkRJSlJQVy1VN3J1Q014Wk00UGdsbl94b1ZxQzhlMVhINnV0MDVTYTUyZDE4VTJjYzRPSUs3MFBxX2djVF9Uc0FtbHRzU3NVT3k2QmQ3LW1kUkhQMld2ZFpvaXpPdmR3dzZoV3hUZ0U?oc=5"
+            "title": "Manchester City 2-1 Hull, Leeds 3-0 Fulham: Premier League, EFL and more – as it happened - The Guardian",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcURoMXlZZHpqeUV1ekRyWXVHZGhIT1EtOGhqSThfYjlFTWxBVG01eHBqd1VzNnFURFIxMmdsS09NdklOUFJiWGFIYWxET09rQTNRN1BudWlJZ2llSEp1V0dIbzA2SEtRdS12OWlEUjNUeVpCaG5abjBiUDNBNktVUmFNa1lPUEczTGdDV1huaVYxaE5BSXVlMXdBc3FSQzVnaXlDQzhDY0FtMDZEWTdhYUtEQTBOMmZEakZZQjRVcmx5RmZPR3l3V3l2SQ?oc=5"
         },
         {
             "source": "Read Man Utd",
@@ -52,8 +52,8 @@
         },
         {
             "source": "Sky Sports",
-            "title": "Brentford transfers, latest news, rumours and gossip: Live updates, goals and highlights - Sky Sports",
-            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQVBUZXpaSE00dWtkQTFNZ2U1QmZHRG04djlRLWNUWlQwb25vbnBkQnJfVWZOMEdXckswRDZRU2wtQi1POHk4ZUo5MDBfQVVDWWNJQ01uLV81cUpUYVA5R2dJZmRhX2VaRTFtbDNLWEthLVp4VVdodXdSNTE1MlZ5NmRSMHNZbUlRZHlxWWpQSVNnbnEzS0VRdTJBUnRaVDM3bEdGd1dEX21pSEpKZ281Vm1Hd19UTnBmU2FCUlhHVllBRHlzcmkxdllsbmZMb1RWeW50Uw?oc=5"
+            "title": "Leeds United transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts - Sky Sports",
+            "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUlB5ck9MdGNZeWdtYUs3eHFqMWhWMXFQTk5nRk5fYjlEcDBJMWdOS2lmWFNxcVB1Skt1bVZyZUxpa1hqODBDYmdrYVMwWHU4dHpSWlpoWW5kcFJsTUoxWnFELTc2NUxPRlptOVcxN0VBRVBUSnpiUEhSdjlMVmxnNzRxX1hSSm5ZS1Q3dTdleVhnZTFZZ0c5LWZja1N6d3BSRmpsRFJGb0N0Uk1CVExwQkJMMUttS2s5SncwNktkU2w3cEZaSHF0VHIzbGoxUHZudDBNa0tNWFRjSklUdjFqRm5STnA0ZmRoMi0xZWxLeWpsSEU?oc=5"
         },
         {
             "source": "Sky Sports",
@@ -61,14 +61,29 @@
             "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVGxETjVqU2RwQ2J1N2o5MHliQkNSM2lLejh6TGN1UjIyTnZ3R3YyZVlQM0NBZ3dVOXF0Wk5yWHpvRl9zcmpmU2plOXRZeEhULTJuZGo3TDg2ai1SaUZObl9Md2IzUWUzNVU4LXhRWEhoeHhRZDFYb0x5T2F5dGFqZlZRWEhGZE5NTjNLdEpUSFV6bFJFM3BaQnZYU3p5OEJsMTJHS0xNbGlwbzZWM3o5a2FlUEZ1ZEtjaUIzdWxUaEdzNlcyNGMtTGE3N0FnN1pCZnk2TjBoZ1dnQUxyWUhLb0VFYWF0VC1VMDJiZQ?oc=5"
         },
         {
-            "source": "Sky Sports",
-            "title": "Transfer Centre LIVE! Football transfer news, updates and rumours - Sky Sports",
-            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5wTjRESXdPR1l3a0ItLW5rZkJyQlRDbmJoVGI5ME9iTnFmeXRzdXNaSnRPdXhHcHQwNzJqWEF5MjZCb19zZGhwUGZuOFp0S0EwdmhB?oc=5"
+            "source": "Premier League",
+            "title": "Fixture amendments for Premier League matches in December - Premier League",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUm1jSnd4T2dCSTE2dThFbzZsOHB3QjRjTVp2SGJBZGZtZWphRUJKNW9mUXlxMER4Nk1tdF81a1dTT3piSWNPcGZ6NUFJcmV2U2xKSVptV1E5TkZMcUx2NW5qeWcxSTVnemxWVlk2VVhzbC1aLWhOdUN1V0dFQzdiUnpSQ1BPdk5FbzhDSXppbnVTVXl0STNzLTdTMV9WR3Z2MkRhV1dB?oc=5"
         },
         {
-            "source": "제민일보",
-            "title": "‘각포 멀티골’ 리버풀, 토트넘 2-1 제압…승점 29·3위 도약 - 제민일보",
-            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ESlB0T0RHRDk0V0t3RXFJWllEUW9CamRKaEJXa29nS3UzUW9JVGh0X1RQM3dKczFhM3V0bTBlbGxOenJaN1F4Z3RsaXVSdWoySFpiN0JQMVZZSE1BUVZGeXJLWGFwMWc?oc=5"
+            "source": "연합뉴스",
+            "title": "맨시티 홀란, EPL 입성 이후 상대한 26개 구단에 모두 '골맛' - 연합뉴스",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vNTRMeWw5LXBTZi1WYUo4VmdjZ2RMdXBkVWk1UFVOYkdGNUxqSU5LcThlcTR4UjQyZFBaX2J5YzRORUtRbGZaTUpaeVUzTGVRNV83aUxSbmhvbG_SAWBBVV95cUxQS1ZMbFpKMkhVSjRueXh3WldsZXRJajdQSVQyaE8tbUJQWHJmWS1hb3VNZDlTZUJ0RGNyY0pGdlpBTThqOXpSUmU5M1l2MEtZdGlPcXZ3Nnk0RmU2Y01iRDc?oc=5"
+        },
+        {
+            "source": "머니투데이",
+            "title": "수비수 4명이 달라붙어도 소용없다...'각포 멀티골 폭발' 리버풀, 토트넘 2-1 제압→3위 도약 - 머니투데이",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16SkhvVlVNQkNZOFo0NWZkejNoMno2UU9kZDFyNlVkMXVsWXpGQS1UaFNBZFRxeE1HalFiRWl4ZGFoN0psRkpINTZmVzdPdGdYYWF6aWVFUHZrRmRYcFBwanlRYWxJMUFNcnfSAW9BVV95cUxNZHRGMDhhbzBqZDh2WmppdlFYODJ6UmZFNk5GSTJjZHpDOTN3VEl5MS1ocjIyQkJkeDZ1dmtsb3dXY040MGttb0dSSU1iZk4xalNsQW11TjFtdjlBVjBoOGcyQjdpb291TWJqV3g1Zlk?oc=5"
+        },
+        {
+            "source": "SPOTV NEWS",
+            "title": "프리미어리그 스타에게 ‘발로 차고, 물고, 박치기’ 당했다고 주장한 여성…폭행 혐의로 '법정 공방 임박' - SPOTV NEWS",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBSHBBOG9EZ0ZXRU83OXNBQU82THF3cWtCdDVCVFoxb1ExWlFEQ0NEUFNiLVZJY2NLMDJMbGlHZWk4NDF5eUhDLS1wcmN0cWdBOHBEcldMRzNsRElvMlRfcFRtbkFHSV9STkx4VTVjLUk?oc=5"
+        },
+        {
+            "source": "Manchester City FC",
+            "title": "홀란드, 프리미어 리그 역대 득점 순위 공동 16위 등극 - Manchester City FC",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeWIxRjM1Q25pNU02VC1adl9wUVc4VlluVW1UVVRtRU94V1ZoN2JjWmNObzIzcmEyRVBaV2FRM1JVbGxrd3ZENVAySTNWcmhvaE5CanNfR2VlRnBIc0tUSVlmR1BsNEl4bXlPMVk4NTA3cWN3RDN2RFcwSk84a08ya0Npak1xRG9lanJ4YlpXRlE?oc=5"
         },
         {
             "source": "스포츠경향",
@@ -76,9 +91,9 @@
             "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ud24wZ2c3VFdNLTRldEp2ZlotMjYwckpLNGlocXdQcGVaZjRId2hhYmw5UE5oVWJ4YndlckJqbFhfeWtud1d1LTR6MEhKRWFHU3V3RUN1N25LV1hXdHfSAWNBVV95cUxPT2Z6c3pmYUxLVzlpMjgtVlp2UG91MUxGOTRXRDFKWktuX3dMSDJSNGlvYVRDaUlKMERzOWhJTlZSNFNxQTF1ZDVfTE05LXRTYTBjSWU4SkFjWVQ2OVVzVkxyWVk?oc=5"
         },
         {
-            "source": "SPOTV NEWS",
-            "title": "프리미어리그 스타에게 ‘발로 차고, 물고, 박치기’ 당했다고 주장한 여성…폭행 혐의로 '법정 공방 임박' - SPOTV NEWS",
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBSHBBOG9EZ0ZXRU83OXNBQU82THF3cWtCdDVCVFoxb1ExWlFEQ0NEUFNiLVZJY2NLMDJMbGlHZWk4NDF5eUhDLS1wcmN0cWdBOHBEcldMRzNsRElvMlRfcFRtbkFHSV9STkx4VTVjLUk?oc=5"
+            "source": "제민일보",
+            "title": "‘각포 멀티골’ 리버풀, 토트넘 2-1 제압…승점 29·3위 도약 - 제민일보",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ESlB0T0RHRDk0V0t3RXFJWllEUW9CamRKaEJXa29nS3UzUW9JVGh0X1RQM3dKczFhM3V0bTBlbGxOenJaN1F4Z3RsaXVSdWoySFpiN0JQMVZZSE1BUVZGeXJLWGFwMWc?oc=5"
         },
         {
             "source": "조선일보",
@@ -89,21 +104,6 @@
             "source": "인터풋볼",
             "title": "‘한국 선수는 찾을 수 없다’ 프리미어리그 TOP 50 명단에 日 국가대표 2명 배출...주인공은 스즈키 자이온·다나카 아오 - 인터풋볼",
             "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqLWdzQWYzUnpjeERYeVdHZnpKdVMxdG5WNnVyWUU4bUszcTV4SWhmcGZtZklfemVGN0p1Uy1vZEYxWUF2YzAtZXU3SDRYeUQyc0ZTcWNaeWxXdWN3Qm5DdHVrdUNSS0NHYWowRzZvcWkyY1hI?oc=5"
-        },
-        {
-            "source": "스포츠조선",
-            "title": "\"손흥민이 추천\" '국대 공격수' 오현규, 韓 역대 16호 프리미어리거 등극 무산되나...'경쟁자' 블라호비치 EPL 이적설 등장, \"맨유-토트넘 관심\" - 스포츠조선",
-            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5vbXhCQnB2ZGJKVkFjTmUyemh3TFhPSVhWZWRaRVZUSFFTZ0hZaGZqeXNXTkdrSnZJckhUblRYbGNzTy1pc0VGWENMMGZrd3p2RlVpc3NBSkVneVBjQzJjSWRmYzhWa0ZCR2cwb3dxOV9jQnFrYnliU05HcFVZQQ?oc=5"
-        },
-        {
-            "source": "www.xportsnews.com",
-            "title": "\"맨유, 올여름 한국 투어 추진\" 2부팀으로 서울 온다? 박지성 뛰던 2009년 이후 18년 만의 방한 논의…英 유력지 \"베트남 거쳐 韓 갈 수도\" - www.xportsnews.com",
-            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAyMUlfWTFYdDhkS2JZRnFqZG5KMFpJSlZzYVZaV0hoTGd6WkwwTXFsR2ItTjJTZ19xTEtUdHE1d0xTMEl0TlBzUGE2ZXR5aFlERTVVbQ?oc=5"
-        },
-        {
-            "source": "SPOTV NEWS",
-            "title": "토트넘 출신 작심 발언, 프리미어리그 향해 정면 항의…\"이건 재앙, 작은 구단들만 피해\" 프랭크 감독, 자료 6장 꺼냈다 - SPOTV NEWS",
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03dEVFbmN5YlRzeXB6ZjdTeTlRQkNMMVJwejBZMGhkbGdHVnB2UnR6UHRiSXREN1h6OVRxZ3QxN012ZEw1RFQ1MHZudG5hWkQ3MGZ5VWh4ZDhaUE9UbFRaV0FuZkpGV2hKRTIzZUlRNG0?oc=5"
         }
     ],
     "transfers": [
