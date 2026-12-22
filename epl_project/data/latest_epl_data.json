@@ -1,24 +1,24 @@
 {
-    "timestamp": "2026-12-22 04:38:44",
+    "timestamp": "2026-12-22 12:15:15",
     "season": 2025,
     "standings": [],
     "fixtures": [],
     "top_scorers": [],
     "news": [
         {
+            "source": "BBC",
+            "title": "Man Utd bottom of the table at Christmas - what does history tell us? - BBC",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kUE5PbDNidXVfZ19yWkx5eUVnLTgxX25Zb2tmTTVhaG1lazY0Znpodk9BR0NaLThRbzB5XzhXb0hIQkJJLThfQ3ZrRlZ2eEJwcXhpTmQ2dWxrMVdhTVp2YUhfc3lCYkZY?oc=5"
+        },
+        {
+            "source": "Sky Sports",
+            "title": "Mauricio Pochettino's switch to a back three: Could tactical tweak keep Man Utd in Premier League? - Sky Sports",
+            "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTE8zQlFBc3JkYXMtdkJjd0VLWHM4MGRxdFNxNmhkT2t1NkV3ZjRFS0doWktxN2V1MzBXZmRwLW5pZmtaTks2UXE2Ny1pX0Vwd3diUW5LZEhjeHB2ZEtUdzgtbWNlQnlGUTJSMEF3Mkhua3U4cTJLU3BQVG9faHBwaG84WV9XTnNEdVYteXNRWEtaSnU4al9zNE90U2x3cnlWelgxendRWjNIWGdBMjJCNVZqVElNR3N4SV9JRzEydGpXVEV3cXVMVjZXRWF1UHZ2cHhPUU9hWmExZVRN?oc=5"
+        },
+        {
             "source": "The Guardian",
-            "title": "Chelsea 0-2 Aston Villa: Premier League – as it happened - The Guardian",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT0R5bldha2Y3ektudEp0aWtWbkN1NzZKd1F6Znl2T0hIWXRxMTRLZ3BHTFdkaDYzTERZSVU0U1ZDRnppLUx1VjVndWZwRXlyVWpqV29ZODE2WnkxRXFqa3F6QzFpZ2hnMnZScm9KaG1KRFIzenNGeGNFRVNQTXZ3UHVfVjBzU2tjZEF6UnI2WW8teVhtMkxzVnd6WXNRT2NxWUxYcDU2VGFCRnduZUE?oc=5"
-        },
-        {
-            "source": "Sky Sports",
-            "title": "Man City charges: Appeal hearing concludes as club awaits decision over Premier League rule breaches - Sky Sports",
-            "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOemVzaDFhaHRYWnVKbXFGUG1GQTV0WFVpdkktZXFzRERHR3dQcm1ITndkNXUwaHVta2tjSjlWcy1zeFEyendfeVZ3RTFaamhNSXA3MWQ0eGZUOU1jb1dkWWJaWnFZZ0NxdkVkR285RnYwcXBFVmxEUndPR0tqc2lJZHZMUFc1aXBqemdENXBNLVJlVTdUTzJQbndQZkhPVWpVaGF1dFRMbUM2bnV2eGluc2pST05LYy1vNFVIejQ0ZGdyeWFnanNwZ2J1V08yUF8tN0ZwQWpZemxpSVZFRDNhRktB?oc=5"
-        },
-        {
-            "source": "Sky Sports",
-            "title": "Man City Premier League charges: What happens now appeal hearing has come to an end? - Sky Sports",
-            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNm0zTnF1bng2RjBSUEg5ZkU3RUwtVHdCc0JwVDF0REE5RllCTWFIMldoR3prNHg2aEVRNUNUN0ZiUXd1dlh0d2VDY29MUWtuU2Z2bjdFdVJ0Q2JDLUhLSW1NMkZXYl8xeFp5NG9jdnJ1UVh0c29Ca05nOFItaXBDWUpyUGxEd2t1MXhYd05jYldua2ZQSzNzbS1yX1Z2bHl6d01kZW5NOThUaW43dG9QbG1RUThCTVEtenFSbXBWckNHeWtmb1VhWWN6bw?oc=5"
+            "title": "Premier League: 10 talking points from the weekend’s action - The Guardian",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNF9yVmhPS2ZueDh4dktyNmdYdEVYX1lxbk1CVDNSQW1ISVY5UnhmRFdZRTlONUp0WHU2QWJsWm5lMHg3WDM0TVNaZE03eXc5aUQwQmZRRTdTQ0h1eDVjQTIwWEhqS2xsaVB2ZGdkUGFyNnIwU0RkVGtLQjg0LTZSYlhiOGoyNE9jLUZuTm9wdWhxQzN3TDgwZUxoQWlWNkM1STlFb0JxcFI?oc=5"
         },
         {
             "source": "Read Everton",
@@ -56,19 +56,14 @@
             "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNcjdXYWthZjE3ZWY0LXVtNzl0Ulg2T0ZlcEt5MnAtQURWWGpXOVlwQm53dUtxLTRBZDJNQXRSYzRDYmg5V2NsZmFjZGJVVjYtNlpXdnFqVU40U253dUppX2FqcEN5VGVlZkoxamdFakpFclFrZWFGWUxFOVRSNG1Sb3lhb2VxNW5OTHdZRHZzZGFPNUdJREFiUlYzckcyWkxTUW50TU5BMUxZeFVKMmpVVFl6SFM3S0t3cWlkUFk3UThlZmVhem80akl6S1ZVMzR4a3hYQVh4OG8xS3dFZ291OVdoeWY4MWxBeW1FbU5qd2c2QQ?oc=5"
         },
         {
-            "source": "Premier League",
-            "title": "Fixture amendments for Premier League matches in December - Premier League",
-            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUm1jSnd4T2dCSTE2dThFbzZsOHB3QjRjTVp2SGJBZGZtZWphRUJKNW9mUXlxMER4Nk1tdF81a1dTT3piSWNPcGZ6NUFJcmV2U2xKSVptV1E5TkZMcUx2NW5qeWcxSTVnemxWVlk2VVhzbC1aLWhOdUN1V0dFQzdiUnpSQ1BPdk5FbzhDSXppbnVTVXl0STNzLTdTMV9WR3Z2MkRhV1dB?oc=5"
+            "source": "talkSPORT",
+            "title": "Premier League Boxing Day and New Year fixtures 2026/27 – full schedule with kick-off times, radio and television picks - talkSPORT",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYzNmdGQtRXFJVWlhdUppOFVNUUg4YVBvYWY0eE92S0xKMFE1SHM3enRTbjZoUVMwMVhFZFR3SUIxS3BRTFdXaTV6VlVuZXNUV1VGZGk0R1gwTzJzNjJFYldRUmkyYmVLdVlYcEI5ZGQ5U0lpR1Z1NHJCNzEzQWkxcjlCbV9LbzYtc0lHc0c4VjZtMjREbWUzVEJMaFlVTHFla0huVUxodVE3V1A0bGtGdUJOTQ?oc=5"
         },
         {
-            "source": "이투데이",
-            "title": "애스턴 빌라, 10명으로 첼시 2-0 제압⋯EPL 12경기 무패 - 이투데이",
-            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HYTdvV3gxeVIwUEJkcnF6Vzc1YW85cGVTcERKeXltSG1HOGM5M0JnaFhNc29XaE05d3NLMm04WDdqU1pzSERKZmUtTzZmbmRNTXlPbw?oc=5"
-        },
-        {
-            "source": "머니투데이",
-            "title": "'전례 없던 EPL 퇴출' 맨시티 대위기, 유죄 판결→최종 징계 확정... '무려 1조 6500억' 허위 계약 - 머니투데이",
-            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAycFhrVHRUNmpYTmtnMGJPX2YtdER4LUZNMkFfODRYX2F6eUZZeWtURmFsX195Y1ZpQUlzeTZxMXU4SW9NNmtBWHdrNk9ydVNNQm9sc1QtT1hCMWl5M082Mm85Skh2MTlpcHfSAW9BVV95cUxPUWhRVTRJWktvb1dnRzM0N0hMR0pMdFlqblpKbWFyZ0YtdzQ5MmNFWjI1MURta2hXLTRyZW1GWWt0RWNkNFNKbFV6ZEtWNGRmX01SZlUzUWxlSjdsS0x2aUt5c3N4d1M4X24yeE1Mdms?oc=5"
+            "source": "Sky Sports",
+            "title": "Man City Premier League charges: What happens now appeal hearing has come to an end? - Sky Sports",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNm0zTnF1bng2RjBSUEg5ZkU3RUwtVHdCc0JwVDF0REE5RllCTWFIMldoR3prNHg2aEVRNUNUN0ZiUXd1dlh0d2VDY29MUWtuU2Z2bjdFdVJ0Q2JDLUhLSW1NMkZXYl8xeFp5NG9jdnJ1UVh0c29Ca05nOFItaXBDWUpyUGxEd2t1MXhYd05jYldua2ZQSzNzbS1yX1Z2bHl6d01kZW5NOThUaW43dG9QbG1RUThCTVEtenFSbXBWckNHeWtmb1VhWWN6bw?oc=5"
         },
         {
             "source": "마이데일리",
@@ -76,29 +71,39 @@
             "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pQkp4X3NlYUJCcHgzN1g0UzlCZm1xRndZYXktT3ZnbXg2dUctZDhUMVJ6amZZSlZUMXpZMURVYjgtWU5CWWM3MDZwWFQ1VVRmdDY4V2lFT0pXY2ZVY3BqaHFFYnFqUQ?oc=5"
         },
         {
-            "source": "위키트리",
-            "title": "맨유, 아스널에 2-3 져 90년 만의 꼴찌 성탄절…EPL 출범 후 처음 맞는다 - 위키트리",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80eGJFVHkzcWJRSFlydXh6RFRWemJsbUlFVjlZc244cWNSaGtRLXU3eFEzbHFrN1lJNk5KbjBiRE12N0lGQ0tvVkh5V1F6RWoyTmNYZHNR?oc=5"
-        },
-        {
-            "source": "이투데이",
-            "title": "아스널 1위 vs 맨유 꼴찌…프리미어리그 순위는? - 이투데이",
-            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9OWmhMMDFHUVBCZVdjaUJENkdLUXczOTEtMTFiMm8tRm9fVmRMd1FiaUgwRmZHTUZVUW1XLVZObGcyeVdtWHRXMVNxNF9NQ2U4VUZDbA?oc=5"
-        },
-        {
-            "source": "뉴시스",
-            "title": "맨유, 아스널에 석패…90년 만에 최하위로 성탄절 맞는다 - 뉴시스",
-            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1LQk5tS1ZXZU9jYWhnaVRtRFRCZjg2WWdkMEYtWGVKYnpPUGxkWl9TNXVoM2RSVkRsY25TWjdfYUtZTDhvTVI2QVEtQjdUcFIwZ1VEZWRsa1dhSFhVUzhmQ9IBeEFVX3lxTE9ubldET3E1ZWhYaXFYbVFHTEdpTXFoMk9SQmdKZWcyM3lNcXpraGtSRTFTTlFsOEVUcXNZRzRtQXlrWkRDZEVfb1lOX3lPeVZLZ3ZUQ2lPR3BxaXdpVnI4YnkxWk1hcjA2T3I4d0d0TnVkWW04TjFHNA?oc=5"
-        },
-        {
             "source": "제민일보",
-            "title": "'10경기 무승' 입스위치, 오닐 감독 경질…브라이턴 0-4 대패 뒤 6개월 만에 결별 - 제민일보",
-            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WRnM1V21sYklHYnFmU2RQMmxmY0lYT25ya0NyZGY4Qy1UMVQ4VzVkVUFUWEtXeENaWjZfSUpjYU4ySnFVXzFhcU02U0hteW41cllBckVyZ1JYa3ZXb0NhU2RVeVBaV28?oc=5"
+            "title": "'알리송 멀티골·만잠비 2도움' 애스턴 빌라, 첼시 원정 2-0 승리…프리미어리그 7위·승점 25 - 제민일보",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lMC1KWHR4TzZPRnNVQ3RlR285MmFycHc2ZGhEdXgwdVJwbmJuclpnRGFwcHU2SGt2OHc2WVJ2bjd0TUdtbFF5RkljOG5WaXNXSUZOMDNVR2xhQ1BPV3B5YkxlNG1xeDQ?oc=5"
         },
         {
-            "source": "스포츠조선",
-            "title": "'히샬리송 전격 합의' 초대박! 오현규 '韓 16호 프리미어리거 탄생' 청신호…매각이 결정적 영향 미칠까 - 스포츠조선",
-            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBGOGRDeU1zbmxUT3NEMkxKMjY3TlhTM2kwQmtkY2x0WjlQdkJ1T0lsa1FLMHA1clZ2YUR5VUNZSmpQczViMlZWMEJBMEl0WkhwLVNoVXFoNWFiUkFGQUphYmNDdzEtdmNmYmFfaEgzVWhRN3huSkhwaEVBUkRoQQ?oc=5"
+            "source": "머니투데이",
+            "title": "'전례 없던 EPL 퇴출' 맨시티 대위기, 유죄 판결→최종 징계 확정... '무려 1조 6500억' 허위 계약 - 머니투데이",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAycFhrVHRUNmpYTmtnMGJPX2YtdER4LUZNMkFfODRYX2F6eUZZeWtURmFsX195Y1ZpQUlzeTZxMXU4SW9NNmtBWHdrNk9ydVNNQm9sc1QtT1hCMWl5M082Mm85Skh2MTlpcHfSAW9BVV95cUxPUWhRVTRJWktvb1dnRzM0N0hMR0pMdFlqblpKbWFyZ0YtdzQ5MmNFWjI1MURta2hXLTRyZW1GWWt0RWNkNFNKbFV6ZEtWNGRmX01SZlUzUWxlSjdsS0x2aUt5c3N4d1M4X24yeE1Mdms?oc=5"
+        },
+        {
+            "source": "한겨레",
+            "title": "토트넘 히샤를리송 튀르키예 트라브존스포르 간다…이적료 170억원 - 한겨레",
+            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rRDBOZF9qWUViR1NmT0dNbVJHWjlrc3BPWFE5Tkh4MXRmSndfUU0wVndjeHFqcmhMcEgxWWFhbWRNcDRDNVdtSVdhNDBMY1hJd3hJZ0pvZHd2MWZaaHBsQnk4dWM?oc=5"
+        },
+        {
+            "source": "Goal.com",
+            "title": "손흥민 같은 프리미어리거 없지만, '웨일스발 엄지성 열풍'&'스코틀랜드발 김민수 광풍' 분다 - Goal.com",
+            "url": "https://news.google.com/rss/articles/CBMi3AlBVV95cUxNRWh1MHNIakVfajFVR0t0bHllWXAyZDBlQ1FjQ3M4RmNwb3p0blZUWUhGT3dSNmtBQkVHcFpGV1ZoRHdhMkNXYl84T1lwSy1aR3Y1S2pmalVLaVRQbms1RkFRbEJlX3Fld2w0YnYxa2VBdFkyeXkyQldURjNNckFtU0QzUzVnR3QtSGpfSHdtZlNnYlhuQzlUSXB4Sm9KZXdZVHJRZGpjMWN4X0JfYmhsWUV2cmhVMmdRejI2dlRvdlVhQ1J6NGVPUmNITWNQdW1zWFhsU09abkRMNkJMVzA0SXhTa0tiT01YZEZ4VUJudC1md2w1MHp3QzlDVTRSTDh1cVY3TWZWZFJ6TlVIZ3dmZzRXNV9BRlRfVWoyZV9hV012WXNiNjJUSkk4bnRyUmxqWDJLcUN1em1NQkU1NGc1dGlDZDM1RDN6UnhLeUl3QXVKeXE1WVo1RFlXQmtDVGx3bGNlTDdYUlY0TEtnRjJiZjFfbDFzazdLSjd5M29fUlJKUXNRRXFSZk9na24yX2NzWTJHdkZ4c3NwVEEyeEFzaXJNUDhPLVMwdGhOMk1RM3Y2dWQxNHhDRURNQldqM1NOM09EMnVoUDJDaUxOWTdwQ0pWUnk3OXBwS3phTkV6NXRZeWVlS1hJVHVnODFvc1JSZzVuZjVUMXpxdWd5RjFocy1HNEo4bFViWkNhc1pCM0Z5bXd1M19YNXZ5M0ZBLU5PUlFWUDVDaEcyYTVfRHJZWTJlQndJN3VKaEFOUHNyNHVBOHRNcExFZHhZbHZ4b3UtaHZhcXBURDVnTjhFTzE5OWo0V0NEYWtKbGZZQ0JRRTd1TVdXVnRyVm9vRWxSR2RtR19Fdm5xVmNqcEQ1WTRLel9UOS1BdkVyXzRqaFY1Vk5WU2ZyT3lFc19kNURlNlY5YTdzYnJLbXUzNmY1NWJaQTJfbnYwdENHZno5amRTVzByNXZzQnFTdl9wR2pWVGtDLUlpNXZkUVY1SWZKM3dabFNrUmdxU0M2UFVsNFJ6UkxxTjNTVV9SV21tZnpLbXJ6TjJTQVVtMlcyYlFKM3JsMmZOak42OFo3ZFNZZGFIeW9MMDRDVEk0ZVNKUTJJcVRERzcxbHltQ1JJZ1Y4c0lpNWNQelhoSHZnY215Skpuejg0b1ZyclhUQjNjN0xUQjdBVUNKMG81ZUNoa3BQN0t0RXAyQldkbnVvaHFoVFJQZ3dnWEt3bmt2WFU5WFBGMnNvYXd5eDljNEc3R2VkSjVzV1BMWVp0MEtQMFh2dVBuVDBRdktyX19pQkxmNzk5bThuRmg5bzI1RkFBMmtKMXVtRnpuX3dnNFo0cl9PUmNsNzNGQzhFc3VMaVVKb1pRRWhpSldLVjZWbXRDV2pKYWVqdzlXYmdmWTZ2OFBOdzJ5a1NLa1EtazVmWUtSbDhZekloU2NEamVVa3VWRTE5QmsyTVBpSGNib3l2LTEwR3JwUkg1WnhRd2U2c0dSQXVRM1ptbmdBZGtSQV9OMWJqNU81cC1adXZzOEhmLUxnVGlpT1BMSWE5VlFLbU0tZjhqLWZldXhiTU9MRUdPb3ptNEpzMldsaDdfQVVOa1AxQVQyVGI1aVJuUWhNbEVITTFXanJiSWM5LTdjQlRELVNlNWxJSFdYWVZKODF5alJyTQ?oc=5"
+        },
+        {
+            "source": "스포츠경향",
+            "title": "‘韓 대표’ 오현규 ‘英 프리미어리그 입성’ 예상 못 한 반전 터지나···토트넘 ‘OH 라이벌’ 블라호비치 영입... - 스포츠경향",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9SZUF3WGpNclBsaThodkNXX3BJWXp6Wm9YazIxUWNuVDAwU01YZHZFYkFaYy1CYzFkWDljcjhyWU1HUWVfVzl1cXRXMTFmTFlERTdVdVoxd1hoRkx2QXfSAWNBVV95cUxPTnBjQ1lCTkd4Z1dEeklDa05PRkViSkNEaVNoOS1IVWVFUXVSanRNOXJ3TzBEWDFvUTg2dzhLSDNsU2hTMWxTYXJLR2NYd2hLY0FzSmVMZmp3YkY5WExGQ2F1YUk?oc=5"
+        },
+        {
+            "source": "인터풋볼",
+            "title": "“19위나 20위나 마찬가지야” 프리미어리그 최하위 추락인데…맨유 사령탑은 “강등권이라는 것 자체가 재앙” - 인터풋볼",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5NUV9LZ3lyYzBYWnhyZm5rMXJLbDIwWThsREh1TGVVRGFOYTV0RXZwUDB2aHJqNmtDNWVtMnR1c0kyQmRlSjNvMU50cml4cGFudWlhTEdrYXZfdFFqVmlOU0RVS1R1M3N0aGpDVXh5VVdsLXgt?oc=5"
+        },
+        {
+            "source": "www.xportsnews.com",
+            "title": "\"손흥민 동상 세우자\" 외쳤던 그 선수, 충격의 EPL 명단 제외→결국 토트넘 떠난다…170억에 튀르키예 트라브존 이적 - www.xportsnews.com",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5WdS1sTDZFRXEydUx3OU5kem9tMmtZbVVxVnlvOTI5WDRIZGRxZjhBN1pyWDJ0Nm9jMGEtcURSTlE3Vm45NEhJUlE5U3RHUjVzTEtZcA?oc=5"
         }
     ],
     "transfers": [
