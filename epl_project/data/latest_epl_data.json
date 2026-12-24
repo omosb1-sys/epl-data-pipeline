@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-24 11:01:02",
+    "timestamp": "2026-12-24 17:59:25",
     "season": 2025,
     "standings": [],
     "fixtures": [],
@@ -7,18 +7,18 @@
     "news": [
         {
             "source": "BBC",
-            "title": "Premier League cult heroes - tell us your stories - BBC",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KTWRmWWNtR1E1bWw1dklQRGl2dDh5dG9od2V4dUVSQjlmcERaNm8tbEthWE5yZEpiNVhNNzRqRmFGYWhHMlo0dFRoVkVTTlVZUFhWZEUyZi1oR3haOTl1M2o1NzZ1UGV0?oc=5"
+            "title": "Premier League predictions: Chris Sutton v Everything Everything drummer Michael Spearman & AI - BBC",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oNkNRdEc3Q1FNOGphNmNkTkZGb0FQZW9yVGhSOHJwM0FGZVJkajlBVG5admdBdE5VUlN5SmlQQjlOcmFZWm1Mak1rdElramF1T1MyWEFJbGVkeF9rcmlRd3QyUU1HbjFY?oc=5"
+        },
+        {
+            "source": "Sky Sports",
+            "title": "Man Utd bottom of the Premier League at Christmas: A reverse Leicester where bad decisions made the impossible possible - Sky Sports",
+            "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNSHFra21rLTBrY0xLc01RLTh6TkhES3N3b1c0bU5TaGxFTl9jWTY5WndMdzB5c2NHeFNyNUlCYVF4eTlsUHhOUmptSXI5VGpuN0EtQnotYjR2Z3RtdTRnUVhKX3lnclA3SWFTR3pQRkVpMWhQckUtVmpCeDJXSTZUSExIZFc2S3JYZWhHeDhBaGwzNnF4QS16N0hWb0hVOVRKbkxGdUpycnlpcGp1S2tzX24yUERZdXJ3ZFUyNnJBTVY2WjlZczNOMTVQaUNDUWxxdXR1dTF1VGxpUUhsUkN5Y3F4VUM0VWRLcm01REh4bnRUSVZRaE1jcEtWQQ?oc=5"
         },
         {
             "source": "BBC",
             "title": "Premier League latest LIVE: Transfers, team news and match previews - BBC",
             "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5oVDFodnV2NUVVSjhmR0pwMHhRNkZYY1EydTRHYXA0OFhlU3pPcGNEaVVzUXhYYTE0S0lPYkM5YmNjV2dsR1p3aEZMWkpIY29UdnVIZGpMbm9ZMnEtZUpueWJFSEJfUQ?oc=5"
-        },
-        {
-            "source": "The Guardian",
-            "title": "Errant shooting, most fouls and supersubs: the alternative Premier League awards for 2026 - The Guardian",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMHBxTVh2VkNuQ3JVVnE2TXVDZmZfZVJFZGQ5S25jRldMUS1wMzFIUkNsclZJTS1kRFRWZXpJV29tb2k5S2sxZnVud0Y5d0xzdFp2dm9vUUVnbGJDN2FVN0NGWkRVSVgxRXZmVmZpeGFyZ2FWTXhjU2RvOUdYXzNISTlmNXZVbVloNDRINlRlT3BrcFV4WVE2NHRncTFoLUE?oc=5"
         },
         {
             "source": "The Empire of The Kop",
@@ -36,9 +36,24 @@
             "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLU5CcURZOTBnYlFJdU85N3ZMVnB2QXY0VVROUXB2QzRxdUhMN2VrSzNhVXV0ZkJGT0N6RWJpU1FnTHhrRm9mNy1lT3ZoZEtmdlhhT3VCc2ZxS3VId0tnV19nUVB4Q1BUNThmTmZrNUNVOVRETlZ6cEw0azlMZWItS2ZsT2hHTkxqanVaZ00yaw?oc=5"
         },
         {
+            "source": "The New York Times",
+            "title": "Liverpool working to appoint Manu Fajardo as technical director - The Athletic - The New York Times",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRGhtMDhRY2M2UVZGc1VTMnFydHFtLVBGU3pDWEhlbTc5ZmNGYnNvUDc2UXJkbDlJeW0wOEVRNVBibkFxVHFIcFpPZkJGVGEzS0kzTnRtMFBfTFA3YU5pMk5WejJvS1YwYXE3dzZka0M5SHJyR014cmhEV2RwQlVMSWZSaG54TVFlZW9iczNrZUlRRGVoNjFoa2gwazVMR3FpZkE?oc=5"
+        },
+        {
+            "source": "The New York Times",
+            "title": "Anthony Barry’s Ipswich move off, to remain as England assistant coach - The New York Times",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNndrblVfU1YxWHBtOFNUZUNHdUhBY0dIVlQybV9NZnk5dm8yOU04a2trY1RfZVdobF9tTGxnM00xbUwxdl9wU1ItYU1lRG5yNU5WZ0ZSTUEwaXJlUGhSNzd6cGYzc3NYTFZtbUpKQVlWc0lhcWFobjJEUGM0eWtfRHFEdjJOdTAxMDN0MmZIUlowbXY2?oc=5"
+        },
+        {
+            "source": "The New York Times",
+            "title": "David Ornstein’s The Athletic FC Q&A: Man Utd relegation clauses? Gibbs-White’s future? Liverpool ownership? - The New York Times",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdUdOVU9kVmQzOGZ5MDE4VmtFTkNHMW9TUHYwRU5adlM3QUpDdWZkaVZJWE4xVWdPY0xTZ2l4N2pNU2JnUHJxR1RPb18wVWdDU3pXdTN1UXdISEpTVUZheVVMU1FVemZOMGw4VjBUd0dLZXRDUnUyM2JYekRWUWJzVmZDZ2xJQk9Dc0RFNkljRzhXcDBlVkE?oc=5"
+        },
+        {
             "source": "Sky Sports",
             "title": "Transfer Centre LIVE! Football transfer news, updates and rumours - Sky Sports",
-            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeVdkVlNUdFpSOHJBeFZRaURCSmVRQVozM05xRTIxX0ZFWjdLQm1iWGlLcm5tLVFlRG10M2xjM3g0SUJFbGRld0ppMXNjN05KblBSVTZuSUdHMS1qWDJMQzRJaVI1elBmVG1KWWFQeHZja3VscDRaYnRjQmdRdmNRV0hxRnNzQ3I3dlVCQ251TGYxWnZJeGZaZHFraWxpTGRNaG5haVluQklnamtPYy1ZSlNSak1Ec1d6?oc=5"
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbW9ZaWpSbE9rU3JDUGRXYnU0ZVRmSTNpX3Q5Q1NrRGtWYmpJWXhkeW94dlE3dFNBekFlZTJCVVFOS1FaUG5Ka05OeTdpRWU1Z1NVbVBrMDdZWFJ3N1A5a2M5UGtPSDgtekdxOW1LZjdiUUl6VjVVRzd5VzZzMlpOSUhrempJZk1UakN2S0k5TWItODN0TzBEQUhwcDVIdkNsMU1NendEWDhCdXNrUVpHbGhzVnV2c1FWZzdNWUdPWFc?oc=5"
         },
         {
             "source": "Premier League",
@@ -46,34 +61,29 @@
             "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdy1qMDNuZTYwN0JHdldJMUJKdHRCb0V5cnpnTUJuOEpGek9COVZYNlI2UGU1RHlEZVpXY0NTblFZRG5jaUR2cWkyYVhnMFhQRjltRVlMYXdPZjFXR3JnMDBMTDhFcVBiX1lTWkUyeXFReTlzYUxNUy1oMG1OdHVyeEp0XzlxaXE1bFF6UGw3SnhPUjJFZmJxTFVfeENLZU01UjNGVms2REtqZUst?oc=5"
         },
         {
-            "source": "Arsenal.com",
-            "title": "February Premier League fixtures confirmed - Arsenal.com",
-            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObkl1ZExqcWtFeWp4VzFyeXFkbGFTdm04ME1oQmhUSy1oLWVlTlpYUlF3dGNHRGtNSmZsRGJrXy1xdmw0ODFTUmVFZlU2S0hZdV9uUWRHNkZHbWJoeDN5WjFVUllnLXRoSGc0Mnd2RE1tY3VSWjdXc3hLZjd6Rm11ZFdVNVBQc2dVVFNTVQ?oc=5"
-        },
-        {
-            "source": "뉴시스",
-            "title": "맨유, 아스널에 석패…90년 만에 최하위로 성탄절 맞는다 - 뉴시스",
-            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1LQk5tS1ZXZU9jYWhnaVRtRFRCZjg2WWdkMEYtWGVKYnpPUGxkWl9TNXVoM2RSVkRsY25TWjdfYUtZTDhvTVI2QVEtQjdUcFIwZ1VEZWRsa1dhSFhVUzhmQ9IBeEFVX3lxTE9ubldET3E1ZWhYaXFYbVFHTEdpTXFoMk9SQmdKZWcyM3lNcXpraGtSRTFTTlFsOEVUcXNZRzRtQXlrWkRDZEVfb1lOX3lPeVZLZ3ZUQ2lPR3BxaXdpVnI4YnkxWk1hcjA2T3I4d0d0TnVkWW04TjFHNA?oc=5"
-        },
-        {
-            "source": "SPOTV NEWS",
-            "title": "'강등 위기까지 갈까' 맨시티, 프리미어리그서 결국 퇴출될지 최종 판단…내년 1월 20일이면 알 수 있다 - SPOTV NEWS",
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OaEMzSEpKS3pXQ1l5eTJycHh4S1d5NmJiT2Z2TDlURklubW5PTFZjTHBZZFM1V2QyU09tNXVXZnhlWllyME5Lbk44Ml9rRndfTDByMkpxNm1LOEl0a21FT0pGUnM3RzF0WDNrQUFzN0s?oc=5"
+            "source": "Sky Sports",
+            "title": "Premier League transfer news: What every club plans to do in 2027 January window - Sky Sports",
+            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVWhhR0t2clZPbmRRZGs2SzNiSzl1V1FkcTE2NkE2Z0ZxaVVpRGFhQ1pYbGNFZkxheTBGYVgtS2JVTm1VRXAwa2RrZ25SNnlLOVBIUUZ3QmdFZTVZbzRMcGZsVEItd2VEczhZNzFiWkZiOWlRN0lLLTdFaU1ySkg5cDJKNXdtUGF3c1JCNmhSY0JUVHhKT3BVZVhpTnkwU2E5T1pGdF9pR0hkU2V2OGRBZEFMLWVuVkZpTXFqb3R5eGFtTEM2VEY4?oc=5"
         },
         {
             "source": "조선일보",
-            "title": "손흥민 떠나고 PK 0개... 토트넘의 577일, 데 제르비도 심판 판정에 폭발하다 - 조선일보",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYWwyVWlvaFAtVTVKdUtsMlNDTWRLVGhfVnRHUEluLWE4d190dHBSeVVUczRiaktqUHo3S3JZZzRfQXVLQ0tKaWhvWE9sZXR6VWJaN3YtT01seVQ4TUp0ZmJGcHVCM2x0NjhIMGxrMF8zdnR1TXRvSVBtWU9iM3lEZnk0bVJTUk94dHE0?oc=5"
+            "title": "15세에 PL 역사 새로 썼는데 어쩌다...아스날 천재 소년, 프랑스 찍고 독일 가더니 8경기 고작 48분→1년 만에 세 번째 임대 가능성 - 조선일보",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaDZkcmhEODF2V2lRTFdZMlE0QV9oTjNwMFBsU3lCeUJpcjRxYkJ5RkFCcXRtbGtPOU1Qa3FjM0hfUTZuNDVsS19Kb21scG9Da09rb1N1Y0JUVHlvbTJBNlNjWmhGdWhHcGdDNjFQcHd5bzBBQWFVUlNGenZDaVAzbFRKMjAtZDR6Zk84?oc=5"
         },
         {
             "source": "조선일보",
-            "title": "베컴, '충격의 꼴찌' 맨유 구세주 되나.. \"사들이면 최고 영웅\" 인수설에 한마디 - 조선일보",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYVVzZmFKS09lQWhDVld6YTBsblpVcksySEFPbVFsd21LWldUSWk0RW1BOUtxQ0RVdlhfWEhHc2R0X1lUVTFDRm50cmVXVnJRNXRGRGxxc1FYdDdkcEwwNGFKOTVNZW4wME1JYW8wLUI4eFpiTS1uY3pBeGQ2WERET1dhNzFWaEZDNHFF?oc=5"
+            "title": "황금 세대 등장, 유소년 육성… 그리스 축구의 부활 - 조선일보",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTGRmczBTVVZhRTNyU1daU1dkaE1mRVo5dmtIMWVHRUtpWXRZNW41VU9fZjUybFpLd3pvVDA0Q2VVbmFZcFFmdDdEdWxiZ2ZVR0NVWXB4R1pEQzVMZFFZZlJ1RVFSQ3ZXc1BGUGdPcl9ZR2VZLTBwUkdSU0kwMlc5SEJadw?oc=5"
         },
         {
-            "source": "네이트",
-            "title": "강등 확률 41.3%…'EPL 최다 우승팀' 맨유의 생존 경쟁 - 네이트",
-            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9HZVJSZzdVUHpxeE9UMXVjMmdCSGlZVFRwSlVDd0hXNTVDbGFPc2h0Rm1VWXpLRUFraHBJbVMyNXhlZVFpOU1QRDJyNkhtc095QnVHWXJiZS1US1E4akhrVU9ibkt3UUZGa0lIak5pb1NOT3d0a2UxQw?oc=5"
+            "source": "스포츠경향",
+            "title": "‘韓 국대’ 오현규, 英 프리미어리그 입성 끝내 어려울 것, 소속팀 이별 의사 없다 “시즌 끝날 때까지 매각 검... - 스포츠경향",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zOElPcDFOdnAwSnBoVVo0WTZkVlp6VzU4LTlOTzFXYlRRbEdlcnk3QTAzaVJjS0YyYzhFSWpXb2xNV0M4cVlMRXZCaV9La3Z5YUR3Um8ybzE0SzBsYXfSAWNBVV95cUxNXzRRUzQ0al9yQUpobDNWVWhaVnB4cXBJdkcwMW9aeWVyUmhpMXhKc0pudGpuTEVheWhKVnQ4NVdNd194aVlLZ0V2ZkN5OWNRenZUTlp1MVI1RklFa05kdG84UnM?oc=5"
+        },
+        {
+            "source": "스포츠조선",
+            "title": "'EPL 득점왕' 손흥민 사무치도록 그립다, 프리미어리그 대위기, 슈퍼스타 실종 사태...\"홀란 다음은 누구? 월클들의 후계자는?\" - 스포츠조선",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Jc216ZWJTVjF4bHUwV0tmN1ZVYXlkLVM5WjZaa0psaDNLU01WZzdMMk55a0JRX3h1X3UzNEt3QnNwSl9CRXpCQkpIU3MwcGJ0Q09qMWlQQUd6SkZGZ1NvOTUzQnV3cl83Y0ozbFdaTGRZN3hCNlNIYmtCU1VWZw?oc=5"
         },
         {
             "source": "뉴시스",
@@ -81,14 +91,19 @@
             "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVU1VzWmVPdk1KWlU4NjdZb1BzaFpNWlNRa3VMSU5pdUJlWkhaNWVpTXpsbWpudGV5NzJLMGtmX3dIUUhzVjZaSWZxLUVrNEJjeTdxNk9EdXB6YXBGNVRMc9IBeEFVX3lxTE5hYXJPaW1raDFUOGVrRU5vdTFvYXk3WWF5VDhNQklnWkRheDgwYzd4RmRRMmNMMGZKWXU4c1dDQ2htbTdsZzA0NDhFOC01Q3NCT09JNEduc1JaeXhDSnI2TzJ1TGlNT256LUVacjlTN0lRSWNhemtfUA?oc=5"
         },
         {
-            "source": "한겨레",
-            "title": "‘축구 수도’ 맨체스터가 이토록 우울한 이유 [한준의 EPL 리포트] - 한겨레",
-            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RYnF3SXJEa05xUzk1N2t6MjBFYnp3d0VJajZSQWt5WFFXTkplSVhVR3pPRnp1ZnExSnpjemNxYkR4MjB1a1ZhRDF2bVRPQy1sMkVLSGl2RnRDVE5mQnJ3NW1UaFo?oc=5"
+            "source": "네이트",
+            "title": "강등 확률 41.3%…'EPL 최다 우승팀' 맨유의 생존 경쟁 - 네이트",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9HZVJSZzdVUHpxeE9UMXVjMmdCSGlZVFRwSlVDd0hXNTVDbGFPc2h0Rm1VWXpLRUFraHBJbVMyNXhlZVFpOU1QRDJyNkhtc095QnVHWXJiZS1US1E4akhrVU9ibkt3UUZGa0lIak5pb1NOT3d0a2UxQw?oc=5"
         },
         {
-            "source": "스포츠경향",
-            "title": "‘韓 국대’ 오현규, 英 프리미어리그 입성 끝내 어려울 것, 소속팀 이별 의사 없다 “시즌 끝날 때까지 매각 검... - 스포츠경향",
-            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zOElPcDFOdnAwSnBoVVo0WTZkVlp6VzU4LTlOTzFXYlRRbEdlcnk3QTAzaVJjS0YyYzhFSWpXb2xNV0M4cVlMRXZCaV9La3Z5YUR3Um8ybzE0SzBsYXfSAWNBVV95cUxNXzRRUzQ0al9yQUpobDNWVWhaVnB4cXBJdkcwMW9aeWVyUmhpMXhKc0pudGpuTEVheWhKVnQ4NVdNd194aVlLZ0V2ZkN5OWNRenZUTlp1MVI1RklFa05kdG84UnM?oc=5"
+            "source": "SPOTV NEWS",
+            "title": "'강등 위기까지 갈까' 맨시티, 프리미어리그서 결국 퇴출될지 최종 판단…내년 1월 20일이면 알 수 있다 - SPOTV NEWS",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OaEMzSEpKS3pXQ1l5eTJycHh4S1d5NmJiT2Z2TDlURklubW5PTFZjTHBZZFM1V2QyU09tNXVXZnhlWllyME5Lbk44Ml9rRndfTDByMkpxNm1LOEl0a21FT0pGUnM3RzF0WDNrQUFzN0s?oc=5"
+        },
+        {
+            "source": "이투데이",
+            "title": "‘EPL 최하위’ 맨유, 사우디 리그 득점 선두 토니 영입 검토 - 이투데이",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mbFBQTXFOellJTVBZTmNxV1dxVEdqOEE0NWZ3ZjJOSmtGNjAwbEJjV0dJOVZHdEZaSXI3REgyT3Q2VzBzU2h6TllVWU1rdWlYVS10TQ?oc=5"
         }
     ],
     "transfers": [
