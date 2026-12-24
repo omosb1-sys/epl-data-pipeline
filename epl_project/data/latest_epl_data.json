@@ -1,15 +1,10 @@
 {
-    "timestamp": "2026-12-24 17:59:25",
+    "timestamp": "2026-12-24 22:30:16",
     "season": 2025,
     "standings": [],
     "fixtures": [],
     "top_scorers": [],
     "news": [
-        {
-            "source": "BBC",
-            "title": "Premier League predictions: Chris Sutton v Everything Everything drummer Michael Spearman & AI - BBC",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oNkNRdEc3Q1FNOGphNmNkTkZGb0FQZW9yVGhSOHJwM0FGZVJkajlBVG5admdBdE5VUlN5SmlQQjlOcmFZWm1Mak1rdElramF1T1MyWEFJbGVkeF9rcmlRd3QyUU1HbjFY?oc=5"
-        },
         {
             "source": "Sky Sports",
             "title": "Man Utd bottom of the Premier League at Christmas: A reverse Leicester where bad decisions made the impossible possible - Sky Sports",
@@ -17,8 +12,13 @@
         },
         {
             "source": "BBC",
-            "title": "Premier League latest LIVE: Transfers, team news and match previews - BBC",
-            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5oVDFodnV2NUVVSjhmR0pwMHhRNkZYY1EydTRHYXA0OFhlU3pPcGNEaVVzUXhYYTE0S0lPYkM5YmNjV2dsR1p3aEZMWkpIY29UdnVIZGpMbm9ZMnEtZUpueWJFSEJfUQ?oc=5"
+            "title": "Premier League predictions: Chris Sutton v Everything Everything drummer Michael Spearman & AI - BBC",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oNkNRdEc3Q1FNOGphNmNkTkZGb0FQZW9yVGhSOHJwM0FGZVJkajlBVG5admdBdE5VUlN5SmlQQjlOcmFZWm1Mak1rdElramF1T1MyWEFJbGVkeF9rcmlRd3QyUU1HbjFY?oc=5"
+        },
+        {
+            "source": "The Guardian",
+            "title": "Premier League: 10 things to look out for this weekend - The Guardian",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZjZlMHNLUWplcElaQi15UnVqY2UwTTFvVDk5dEp5Q0hOaVRiNHgtbFpHQmFGdXI0WkpGNDVIcjUxTFN5VXlmYnp1X0JWaFZNMGtqSGtmdjhXOFBQZ1N4Z3llRVZDeXQ2MGFNZmcybFlRQ1lGWnNSaEJGd2hKZER6SzFZRHJRaUY2VjZRS1dQRHVqcHZJb3R2blpWZFRWbVRCOTVKZg?oc=5"
         },
         {
             "source": "The Empire of The Kop",
@@ -42,13 +42,13 @@
         },
         {
             "source": "The New York Times",
-            "title": "Anthony Barry’s Ipswich move off, to remain as England assistant coach - The New York Times",
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNndrblVfU1YxWHBtOFNUZUNHdUhBY0dIVlQybV9NZnk5dm8yOU04a2trY1RfZVdobF9tTGxnM00xbUwxdl9wU1ItYU1lRG5yNU5WZ0ZSTUEwaXJlUGhSNzd6cGYzc3NYTFZtbUpKQVlWc0lhcWFobjJEUGM0eWtfRHFEdjJOdTAxMDN0MmZIUlowbXY2?oc=5"
-        },
-        {
-            "source": "The New York Times",
             "title": "David Ornstein’s The Athletic FC Q&A: Man Utd relegation clauses? Gibbs-White’s future? Liverpool ownership? - The New York Times",
             "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdUdOVU9kVmQzOGZ5MDE4VmtFTkNHMW9TUHYwRU5adlM3QUpDdWZkaVZJWE4xVWdPY0xTZ2l4N2pNU2JnUHJxR1RPb18wVWdDU3pXdTN1UXdISEpTVUZheVVMU1FVemZOMGw4VjBUd0dLZXRDUnUyM2JYekRWUWJzVmZDZ2xJQk9Dc0RFNkljRzhXcDBlVkE?oc=5"
+        },
+        {
+            "source": "This Is Anfield",
+            "title": "Liverpool Set To Appoint Manu Fajardo As New Technical Director - This Is Anfield",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOTV6QXFqUWt5WGx6dWg2OGhlT0RsRXF0QXhybEdvZzI0LTA1NHI0VUNUOWVUbXRLOUhJVW1UeUR1WkFJLWFkeXFFM0Q5WWdvd3dCVW5zcnM0RXJMaGRxcWY1ZG9FRm9jVi1SLVJxaUlldFFqVzFzdzJYdU9pdXk5ZmdpbzFFbXNqckI5RWZzNkE3QQ?oc=5"
         },
         {
             "source": "Sky Sports",
@@ -62,18 +62,18 @@
         },
         {
             "source": "Sky Sports",
-            "title": "Premier League transfer news: What every club plans to do in 2027 January window - Sky Sports",
-            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVWhhR0t2clZPbmRRZGs2SzNiSzl1V1FkcTE2NkE2Z0ZxaVVpRGFhQ1pYbGNFZkxheTBGYVgtS2JVTm1VRXAwa2RrZ25SNnlLOVBIUUZ3QmdFZTVZbzRMcGZsVEItd2VEczhZNzFiWkZiOWlRN0lLLTdFaU1ySkg5cDJKNXdtUGF3c1JCNmhSY0JUVHhKT3BVZVhpTnkwU2E5T1pGdF9pR0hkU2V2OGRBZEFMLWVuVkZpTXFqb3R5eGFtTEM2VEY4?oc=5"
+            "title": "Scottish Premiership news, transfers, rumours, gossip and more - Sky Sports",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaHlJWEtxaXQtTGxoM0w4SE1XSUZ6ZTFqbzlsalJxUXZyRVJIbmpUajYxWlhDWWNjUTBzSXZ2dkoteUowbWNzdFZXUGtUZmNuMmxFZXBPckpTWFpMVHlENXpualpqblN5TnZSVmNpRUl3X0ktUGk1VjVsWWhyS1NweTFKRFYyMmtieXFqVzRIdERsYlBzbXdEa0YtenYzWTRkWXdueW5zVVhtd3VUTHYxOUg2NA?oc=5"
         },
         {
             "source": "조선일보",
-            "title": "15세에 PL 역사 새로 썼는데 어쩌다...아스날 천재 소년, 프랑스 찍고 독일 가더니 8경기 고작 48분→1년 만에 세 번째 임대 가능성 - 조선일보",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaDZkcmhEODF2V2lRTFdZMlE0QV9oTjNwMFBsU3lCeUJpcjRxYkJ5RkFCcXRtbGtPOU1Qa3FjM0hfUTZuNDVsS19Kb21scG9Da09rb1N1Y0JUVHlvbTJBNlNjWmhGdWhHcGdDNjFQcHd5bzBBQWFVUlNGenZDaVAzbFRKMjAtZDR6Zk84?oc=5"
+            "title": "'손흥민 주장' 때가 마지막이었다! 英 BBC \"토트넘, 577일째 리그 PK 0개\"...데 제르비 감독도 불만 폭발 \"믿을 수가 없다\" - 조선일보",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbWl1QmpiQXVMdjNtUzRZMy1OVTRDUXhhZEtOLUZ6dDdTbk9TQTM3OVh4bWZIeUFILWVkdk5kY3VuN25LZmtHRXk2ZDY4R1ZIRlVFM3lIbW1BWGp1bVVxM1hsbXFzVWJVQ3MzMkVnQ0FYUGJ2RHBrRzZwTFgxZTlhWUxrZDBaV1NSV1ZB?oc=5"
         },
         {
             "source": "조선일보",
-            "title": "황금 세대 등장, 유소년 육성… 그리스 축구의 부활 - 조선일보",
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTGRmczBTVVZhRTNyU1daU1dkaE1mRVo5dmtIMWVHRUtpWXRZNW41VU9fZjUybFpLd3pvVDA0Q2VVbmFZcFFmdDdEdWxiZ2ZVR0NVWXB4R1pEQzVMZFFZZlJ1RVFSQ3ZXc1BGUGdPcl9ZR2VZLTBwUkdSU0kwMlc5SEJadw?oc=5"
+            "title": "'가장 뜨거웠던 도시' 2026년은 여러 의미로 맨체스터...'한쪽은 꼴찌, 한쪽은 114개 유죄' 영국 맨체스터의 '대재앙' 크리스마스에 나란히 강등 걱정 - 조선일보",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSTZ3UkJJeEgzUFBac3p0cVpHOUlHSUY4TVlJbTAtN1N1blVjbmNBSTBaY1JXcUwtOHUwa3BsRS1XZ2QtaFAwWDEzdWtNNFIzZ1Z3QnJRaVVZYmd5UVBlZTF1MW4zbXc0b3FXeFlPRnBRcVZLbGxHWEIwZ2RGZF9JaS1NaG5saUN0Z2hN?oc=5"
         },
         {
             "source": "스포츠경향",
@@ -86,14 +86,14 @@
             "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Jc216ZWJTVjF4bHUwV0tmN1ZVYXlkLVM5WjZaa0psaDNLU01WZzdMMk55a0JRX3h1X3UzNEt3QnNwSl9CRXpCQkpIU3MwcGJ0Q09qMWlQQUd6SkZGZ1NvOTUzQnV3cl83Y0ozbFdaTGRZN3hCNlNIYmtCU1VWZw?oc=5"
         },
         {
-            "source": "뉴시스",
-            "title": "6팀 중 5팀 강등…성탄절 꼴찌 맨유, 박싱데이 기간 반등 조준 - 뉴시스",
-            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVU1VzWmVPdk1KWlU4NjdZb1BzaFpNWlNRa3VMSU5pdUJlWkhaNWVpTXpsbWpudGV5NzJLMGtmX3dIUUhzVjZaSWZxLUVrNEJjeTdxNk9EdXB6YXBGNVRMc9IBeEFVX3lxTE5hYXJPaW1raDFUOGVrRU5vdTFvYXk3WWF5VDhNQklnWkRheDgwYzd4RmRRMmNMMGZKWXU4c1dDQ2htbTdsZzA0NDhFOC01Q3NCT09JNEduc1JaeXhDSnI2TzJ1TGlNT256LUVacjlTN0lRSWNhemtfUA?oc=5"
-        },
-        {
             "source": "네이트",
             "title": "강등 확률 41.3%…'EPL 최다 우승팀' 맨유의 생존 경쟁 - 네이트",
             "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9HZVJSZzdVUHpxeE9UMXVjMmdCSGlZVFRwSlVDd0hXNTVDbGFPc2h0Rm1VWXpLRUFraHBJbVMyNXhlZVFpOU1QRDJyNkhtc095QnVHWXJiZS1US1E4akhrVU9ibkt3UUZGa0lIak5pb1NOT3d0a2UxQw?oc=5"
+        },
+        {
+            "source": "뉴시스",
+            "title": "6팀 중 5팀 강등…성탄절 꼴찌 맨유, 박싱데이 기간 반등 조준 - 뉴시스",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVU1VzWmVPdk1KWlU4NjdZb1BzaFpNWlNRa3VMSU5pdUJlWkhaNWVpTXpsbWpudGV5NzJLMGtmX3dIUUhzVjZaSWZxLUVrNEJjeTdxNk9EdXB6YXBGNVRMc9IBeEFVX3lxTE5hYXJPaW1raDFUOGVrRU5vdTFvYXk3WWF5VDhNQklnWkRheDgwYzd4RmRRMmNMMGZKWXU4c1dDQ2htbTdsZzA0NDhFOC01Q3NCT09JNEduc1JaeXhDSnI2TzJ1TGlNT256LUVacjlTN0lRSWNhemtfUA?oc=5"
         },
         {
             "source": "SPOTV NEWS",
