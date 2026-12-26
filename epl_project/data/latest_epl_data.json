@@ -1,24 +1,39 @@
 {
-    "timestamp": "2026-12-26 14:31:05",
+    "timestamp": "2026-12-26 19:11:04",
     "season": 2025,
     "standings": [],
     "fixtures": [],
     "top_scorers": [],
     "news": [
         {
-            "source": "The Guardian",
-            "title": "Aston Villa v Leeds United: Premier League – live - The Guardian",
-            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTUFnY294eXRTc0hvcWotUS1Vc2xHandyYjNYZ1JzS3hya1ZZQUlWZGFPbXBBaTlhRV9zNExleml4RXJUTzNwVjRtcWxTUVJNRGZiRTBNd0tBZGk0WDM4M3hoX3o0Njl6WXg2cmVOOTVYOFE4M0ZXcWxxOUJOT3d0cHFTWDVDQVphZ2F5U1E3UXZQX3pjUFVJa3JaVHdNeDM2SlE?oc=5"
+            "source": "BBC",
+            "title": "Hull City vs Liverpool: Premier League preview, team news, stats & head-to-head - BBC",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJQndhak1ldW9zWjFMMEYwN1VpVDBSYmRYRUgxWkgtTzhiRTd5anlQQ1pidF9oM3ZLem9XNkF4VWxDZnQ3MVV4OTJKLUp5eGxVNUk5bHpxdlVpbUVWdjFmZ0ZmVFlHQQ?oc=5"
         },
         {
             "source": "Sky Sports",
-            "title": "Spurs vs Bournemouth LIVE! Premier League match updates, team news and score - Sky Sports",
-            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWFNfRUZlUmx3U0ItVW9sSVZUYnRLUzdtVjNCWFJVVjhDWHA1Ykl4aWVsR0ROSHBEZGt3NmpUeVN4cmlYeGlfOHEyaFhvcXhIaGh1SnRRcGJzem84Z0FHaEdvSm5MQjZpSklsMENXbGR2ekRnbloxV25CdFJHTmV5dFAzaVpOTmppdU56cXVhQ3A4ODdocjFVVWNMeHp4cDM5NEduR21KaWdEMlBIRHVTTGROOVFJLXcyWC1zUHFYRFFTWE5pcW0w?oc=5"
+            "title": "Fulham 0-4 Brighton: Alvaro Arbeloa booed as Jack Hinshelwood scores twice in dominant Premier League win for Seagulls - Sky Sports",
+            "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQTFRjeXBDdWNpTDR6dExiM0t1MVUzTkRWSnhPb2plV3BUVFhvcDg0UGZ0a1dTNXpDLVd6R2ZhQTQxQVlTZ25mLWpOSm5uZmJUOVliMHo4QVpqaVZLQ01zbXdEWV9lenJuS0prNnZmUl8xMUs1eUNnUFZ6bXVaajd4RmtZTWRUdm9HNWZ3MXFqWTRIdXp2TXNFTTJ5Ny0wSDNQc05XQnM4S0UybHlycVNfSERZNlJjUnRlUURVRU9MNXNzb2Q1aWJqYVFhdFByaGU3dENOZlNtaWtXa2V6Y2dTSVV5M1hlcnI2akpjRy04QVhaZ0NaS1ZLRHp3?oc=5"
         },
         {
-            "source": "The Guardian",
-            "title": "(1) Tottenham v Bournemouth, Everton v Sunderland and more: Boxing Day football – live - The Guardian",
-            "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOLWpJbFlDU3JXZVNxVFljUWEzd2ZZS2RjU3VQWnR4YjBoNkpNUmNORTdxYjd1d2xyUTd3OWl2Rk9JTEJickNoLTdyYlFIb2xUb293OVJpdHVfaVQzNm81TjdmOHFqb0lMSElDTG9fdGNtZ2JiajBEZmp3N1RBbm5ib29EQWJsdGhLOWNaVUhhUXpPWWZtZmFycUljLWwzUEhsSmZNeWlTTXUxTFZKbHJfMWZxa21QSXRXaHhRcnZjWGZVOXg0YVVaSmpjaGdRd3dUOFRwSHE5RjJoS3ZyVjVyRUgxcFVDSHFy?oc=5"
+            "source": "BBC",
+            "title": "Fulham 0-4 Brighton: Hinshelwood double helps Brighton move second in Premier League - BBC",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEcHZNUElKQXY2SUlhSnM2Z3FZNEM4UlNCVU1MWVV2Z0pWVFJCWE5lbW5oa1Q5MVFaTFQ1NnctaGIwSHR3UDhaUEhqUVc4b1JFV0FUazUxQUFETTNMZ3pWYmtReDhuUQ?oc=5"
+        },
+        {
+            "source": "TEAMtalk",
+            "title": "Fabrizio Romano reveals whether Man Utd will sign Calvin Bassey after 'official contact' - TEAMtalk",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOXpURGxHc1F0UGRJc2pIZUxvdFBYNXNQa2V3Mm9UX1VXVXFvdDc1VEhmcjVQZHFSdEp3S0VPMlRvWE5ZSFNrWVRWenZ4elFJZ0ZnbWN6aDFSMGVYTFNnN0FlVXZMVXpzdHhCX3o3WkxjYVcyWFVmemhQNk1tTGZvQUt3WXBWdnJPaGhhTVJGSnVrclo3cGllMHIzWExqdzk2UkpFRU1Tbw?oc=5"
+        },
+        {
+            "source": "The Empire of The Kop",
+            "title": "Fabrizio Romano drops important Rio Ngumoha update on Thursday morning - The Empire of The Kop",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMllfT1MtOHpXZlM5dUVZdjlPV0kzMklucU5ZeXYzQk4wV1BKTzNBU3I3Rkl6Ni1pRVlxQ1dySGZ1RnlyOGk0VzlTSEhUYVFBVC1teWpXNU1YcU1aTFVYYnZsQ2VMOHVPSlh0M2J6bktyUmdEN2FmQ0dTRWcwLXBnb2NFeTdnMFRqa2NRZHhocEpxdTJ5Nzh4bGdzbHJ6aU96ZHktVFVuZ2ZHNjVDYnFzNm53TdIBuAFBVV95cUxOcW5Kc1FYRThtYUh4bkVSZXNQUGpwYlJrUTl5RDdNMS1zNXVwaDZjaUk2eExrWjhzam83WWx3NEZBNUx1aXc5ZTdBUXp0aFN2SGJJUFl5VFBpbWVJOUpJcXhMT1k3cC1pYks1a3FFV2pHaktNMmFUVjY3OGtPbkxNdDlOeUMyd215MVByenFnTHNGWWRaLWVKeFhNMHhjem9HWTN1bmFGM0pzMnFlRV85dXhyNEJOc2ZK?oc=5"
+        },
+        {
+            "source": "Read Everton",
+            "title": "Fabrizio Romano confirms Everton’s €45m bid for striker - Read Everton",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4zdlQ0SHVIX1VLbDIteUdkLUdUWmV6WXRhWWtNVVBxVkUyTmVETzBlWXlxOEpiQV9IMW9SNmVSdmNfZkE3WnVrQ0VJVjV4ZjZ1N2xDOHktSV8tRGhsV2hNVFpRVjBYSmhnUGVuSGwwSHVQbE1xMDJIalBjVG80Zw?oc=5"
         },
         {
             "source": "The New York Times",
@@ -27,23 +42,18 @@
         },
         {
             "source": "The New York Times",
+            "title": "Bayern Munich weighing up move for Marcus Rashford from Manchester United - The New York Times",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeklTYkFZb3B0bXZXbkIzUEtEUkRnRURjZFlqeW9ZX0hRb05xb0FMYUpyRDFRcWphWDhHVF8xU0lNbXgybjNEd2FIMFFwUmRjYjFZTnA2VnJsMHV0NjZuaDdUWDhiVktBS0pTNjVkZXNmWGZwZDkxRmljV2IydVVWYjlCbnI4bE9kM0gyRkFOQ0ZRYnVfS0s0LVBpa1hPNFl1QXc?oc=5"
+        },
+        {
+            "source": "The New York Times",
             "title": "The Transfer DealSheet: Latest on January window plans for Man Utd, Arsenal, Liverpool, Real Madrid and more - The New York Times",
             "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNV1VmOUF1azhGN2NmVXplYUZ1UzhrbXRrYS15QnB1SjViYl9IR3FtRjFiMk5vbThDSVp1cUdySFY2WmYyUnlDdUphZExTeWNhUWExZnBPNDN4QzFlMlVxdWROUW90NHZWQkh1S1lWOVpjRmxpYllhV1pMQTNoMWdWa2MzeHJOcEZmanBYVEJ3VjNma25FOVRSWDh1OUFtQVp4X3dOalZ4TEI2ZnBvakh3UFI2N0I2LXZQTWVSU21STkNqYUNibl9DSXp6VVJvY0dyM1o0?oc=5"
         },
         {
-            "source": "The New York Times",
-            "title": "Anthony Barry’s Ipswich move off, to remain as England assistant coach - The New York Times",
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNndrblVfU1YxWHBtOFNUZUNHdUhBY0dIVlQybV9NZnk5dm8yOU04a2trY1RfZVdobF9tTGxnM00xbUwxdl9wU1ItYU1lRG5yNU5WZ0ZSTUEwaXJlUGhSNzd6cGYzc3NYTFZtbUpKQVlWc0lhcWFobjJEUGM0eWtfRHFEdjJOdTAxMDN0MmZIUlowbXY2?oc=5"
-        },
-        {
-            "source": "Wales Online",
-            "title": "Boxing Day Premier League fixtures and how to watch full TV schedule to New Year's Day - Wales Online",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcGUxYVBscy1xX2RKVS15YlBJajI1RU5xelAtenlxcDJlX1ZweHdKcXp2bWZyT3Y4SmRoLUFOWUg4VDNSaUlnNl9sZFZiQmQ3dDVYcVRmbkR3a3pNTkJKRTVmTlhURFlhMzEwRy10MnJ1Zzd1ZzAxb2Jhdm9CbVZxdFc0ZTdkRVl0NUpZUG5LY2pjMVEyd1hmR0djN0ljVVBILVNPd9IBqgFBVV95cUxNNmpFVjJQQlJtY1p6V01oNHFNMnlGbVpCdUlBVmNFRXZnM0FZZVo2M0FaWXNRRDlvWFJha2hYZ09wWXJaWDlLbVF6Rmdydk05Y1hoX1Z2SXp6ZUk2WXdjZHkxdW1Sd1NLaTY5Ty1idUFVZlhLSUU1cnNKTk5BcGhLOGdtR1NwX2NySnk2ZTdqb1JaWVotVm9SQ3FoOGp1SU0yRzhqanU0eUladw?oc=5"
-        },
-        {
             "source": "Sky Sports",
             "title": "Transfer Centre LIVE! Football transfer news, updates and rumours - Sky Sports",
-            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbW9ZaWpSbE9rU3JDUGRXYnU0ZVRmSTNpX3Q5Q1NrRGtWYmpJWXhkeW94dlE3dFNBekFlZTJCVVFOS1FaUG5Ka05OeTdpRWU1Z1NVbVBrMDdZWFJ3N1A5a2M5UGtPSDgtekdxOW1LZjdiUUl6VjVVRzd5VzZzMlpOSUhrempJZk1UakN2S0k5TWItODN0TzBEQUhwcDVIdkNsMU1NendEWDhCdXNrUVpHbGhzVnV2c1FWZzdNWUdPWFc?oc=5"
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeVdkVlNUdFpSOHJBeFZRaURCSmVRQVozM05xRTIxX0ZFWjdLQm1iWGlLcm5tLVFlRG10M2xjM3g0SUJFbGRld0ppMXNjN05KblBSVTZuSUdHMS1qWDJMQzRJaVI1elBmVG1KWWFQeHZja3VscDRaYnRjQmdRdmNRV0hxRnNzQ3I3dlVCQ251TGYxWnZJeGZaZHFraWxpTGRNaG5haVluQklnamtPYy1ZSlNSak1Ec1d6?oc=5"
         },
         {
             "source": "Premier League",
@@ -51,19 +61,29 @@
             "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdy1qMDNuZTYwN0JHdldJMUJKdHRCb0V5cnpnTUJuOEpGek9COVZYNlI2UGU1RHlEZVpXY0NTblFZRG5jaUR2cWkyYVhnMFhQRjltRVlMYXdPZjFXR3JnMDBMTDhFcVBiX1lTWkUyeXFReTlzYUxNUy1oMG1OdHVyeEp0XzlxaXE1bFF6UGw3SnhPUjJFZmJxTFVfeENLZU01UjNGVms2REtqZUst?oc=5"
         },
         {
-            "source": "스포츠조선",
-            "title": "[오피셜]또또또 '공식발표'! 국가대표 수비수 김지수, 세 경기 연속 리그 출전 명단 합류…'시즌 첫 EPL 출격 정조준' - 스포츠조선",
-            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBoTFcyQ3JJRU05SkZGdDRIQXRkZVp6OGE2Z0VfV0ViMVVWZGFDaEtTdGV1cUlsdTJMVTA2dDFYd2tDMDR0bVJpNExnOTZveW9SVFE2eWhYWEpzLTJvaFpYbkxQdlRnOVFmVkVQT05lX3FSU1oyaDl5eHRlY0I5dw?oc=5"
+            "source": "London Evening Standard",
+            "title": "Liverpool XI vs Hull: Starting lineup and confirmed team news - London Evening Standard",
+            "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTjUyWTk2bllCb2ZHU0RtQWZzV1dJb1F1ckVsckw3VlQ3d2dPQnFyTGc3MW1jcjFRcDlmd3pfN2RYT1lJdEhndkVWdDNfcldXN2o1X3lRaFdibXhHMVFRR21mMGtBMFpYTmVaREJ0VWF0Qlk4blU4UTNxaWtVYWh6Z0Y5WWo4M0RiN3FFRjNYZ25mWWJwV3h5Rm9YZFZ2V3RLcXpvQjJjZ1VfaWtNeGd3eWdidzBkM2FPSENkSEd1WDlpMGR3SWZpbzRZeE1hV1RTNW9hS1EyM1BJNXFTNTlWcjllVWNGUWxtazdpT0ZGc2dyNlJ1ak9Z?oc=5"
         },
         {
             "source": "제민일보",
-            "title": "프리미어리그 무허가 도박 스폰서 금지, 2027년 8월부터 소매·전광판도 막힌다 - 제민일보",
-            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkWUdCWUtRMnF1WnVucWNkc09rV3dIZjRMNF96dkFnSU9IZGpZcUE4MEl0OHBCTzlkQTBzWUIzU05VWGEzVzJWdVJMSUVJVTV1X1JnQ1p1UGNGTnI5YjBSVEphUTlDR0E?oc=5"
+            "title": "'힌셸우드 멀티골' 브라이턴, 풀럼 원정 4-0 완파…EPL 2위 도약·승점 33 - 제민일보",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYSk4yU0JFWE9yT2V6SFgzUUVwWVozcVQ1X2NrZHlPZjJWbjhqSkVfci1kYzVRSDBsR3ItajFJMHhVb3hQLVpEYmhURnhHNUhJSl9yUXRJZkhXc0QybUVES1g0N2lXdDQ?oc=5"
         },
         {
-            "source": "포포투",
-            "title": "[공식발표] 韓 프리미어리거 탄생 청신호!…배준호의 스토크, 94년 만에 최고의 시즌 출발→승격 열기에 티켓 매진 - 포포투",
-            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vMVI2WEFVdUJaXzYyN3RvbkRKc2hKa2NWTkV0Y29ZOHBYUFNWb0UyUzZsT3lRMzF5S2ZWdk9zcE10c0JXWHk2Y2lUeGl5Qk1hdHo0WjZXeENyMUV6ZHA5dVJrSmltTk5jVVB4QURuVkd4Zw?oc=5"
+            "source": "제민일보",
+            "title": "'잭슨 10호골·30.8m 자책골' 아스톤 빌라, 리즈 2-0 꺾고 EPL 5위…13경기 무패 - 제민일보",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZR2xaa1FPTDhTZnhacm1jLXdpc0ZpWUdic1YwSUxnOFN6dzJBcWktSlVDUnkxc2V2dU1VT2JlTG5qRW5mN2h1THEtRjFXVVhjSm9OazdWZ3JfVDJ2SUV3RHg0LTc0Nkk?oc=5"
+        },
+        {
+            "source": "제민일보",
+            "title": "'매디슨 결승골' 토트넘, 본머스 1-0 꺾고 EPL 4경기 무승 탈출…승점 23·11위 - 제민일보",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DV0ptYkV3WkJzbGYtTFVVZVg1clhfcURjWHJaWXBNX3RSa29nQ2tiREtHYmhna2xhajJJZ1NyVGp0VHpXTDF5WHR3ZTF4ZHdHNFMyY1lINzRmVldIcWVleXlWcHRQaTQ?oc=5"
+        },
+        {
+            "source": "Goal.com",
+            "title": "꼴찌인데도 맨유는 맨유네...'라리가 17경기 9골 1도움' 스페인 국가대표 FW 맨유 이적설에 \"프리미어리그는 환상적\" - Goal.com",
+            "url": "https://news.google.com/rss/articles/CBMixwpBVV95cUxPNDctWWdKdG5pM1hHNGhvdWNocVM4WUFDQnJEZlkybnY3eUwtV3R4VUNzS0VLNHhIcXVuYlpyS3FrbG5jekt5SE1LeHhJOVlFczVOX2RTQ0I1R1VmUFY2Q3VwNGFsM05mbUt5eE42OGZQTGh4NFBNMnJkNnFsX25mZjdITEpDeDBYd3pyOHlPQ0E0TjZFbGxTbUtjWl9ESXM5MlVtYTd4U3RHbkZWVF8zcHFwREdoeUdKLWhycVEyeUNzTnVPRFlDa2NGeXUySVVXNndtdWtyUDl4WmlwMkxoa3ZhekFkN3gzYjhPZy1xdWRRaVNrc1I4QmVzRm40M0ZKX0h4cWZKUy1tVER0MEllVnkyWkhvRnMxajkyakVxYk9qSEJ5dWg5ZnFqbUdyTjVqZXlvbU5Gc2pheGpSd3gySGFOR29tc05fSlRncW9VUWVCaWRVWkVYT0NqOUJyRE00R0Z0YTlZX3hrNm1TcURaSUdFdFNyZjZMSUVjQlZEYklpOXhlN19KSFFHNFAxeC1hSDBxV1pPQ3B5OG1hMktSZWNCa0lVRFdVVlNlVzdEdGhkbXVCZGkwRnNXamc3UlFXZXY4dTBiSjB0ZGQ3U2p3b05Hc1FxM2w4ejRGdG4zRDRKazFwSDE5X1NQTDFqMkZUN2dxLXpyaXRCZ0RFcFVRNDZMbjVXeFVZQ2FNaFRNMm9MSXlEOC1oNFI4UVd0ajlwM2ctOVNHVFlLUThEaGdSa1UxalRCLW11RjJUZjZrMHV5MHZVRk9pc0t5UXdjdFdrVldIaXEwUmZhUHB3bHNlbTZLR0FzMVBmOERPWU1FT2lKX3kxOUJSMFhXU2gtSHZHNW53bjRUQkRoSHptSXJEMTZ0aXZWR2ZHNWstZGVYaERUWVJlZllmZl9GSzNyZHVhc01CT2JFczNseWRCZkhNREtuWTF0dnlFLUIteEIzYzlqYkIyTUE4NkVRTWRXZHAzRFdUODlyRjZ6MHJjZFhSeVdPZ0w4Mm5RNzVLaEFHRk9aMWhZcE90VjVWd29QMDQ3X3RCVWlwcEVYbTc5UVdFNUpvS3Q5MW5JeFZpMS1FRmlfTC1xMTJjZUtmVkFfMmwtV1dsejdDS3NwVFVYUDBSVnMwR0gzX3FuZkVkdU0xQWhfYTE1X2dxZ3lEUFZVcHhjNGVEUTBBZHduX3I1ckhzNXpRTnFyQ1dmdDNMYVhtZ0dZUHRqem8zcjktNnJBNTk3a2p4Z0sxQjRBNGJTY0EzbVdQQmxXVVJIZDdZcVBfc0tBVF9NRDl1SjJYczVtNEdGbnVJdEhIMjJONjZsMUV2dnNRMGNIQVF0RmlxajVNYldlRDVHOFhienVMYm10bE1zR0ZkRVdIUXkwSUVNQjVCeDcxNDYzYU5nZzJZcnE3WS05c2dHdkQ1N2Q4M0NqRWdLRVhxb0xzZEZuTlNFWVR4aVNhUUxldnd1eUQxVkV1VjVPbzNsNjJfQXJaNFJaeE5wMG9qUi1zQm83cTN2WVB4WkVET3lHUzV5cTROOUJjRV9YVERjM0VYZS1DV3JOaGs5RWZ6UEVXeHZNTHYtdE1KbmJfcGJpN3RRZHJMcDVsSHRFRGQyTXRMRGlXajk2VDZudXZrYnVTOG5OTEhtU0tERnRDN180bWk3VjRLSmg4TnVkYnNCWFRDVGVQSUo2dkJidVFmSld2Z0JCVjdhWlQ4TWVVQjZCVFNCZURob1hOMy1ocEg2dVVWLVRjSE5ZM3NiWjN4T1JCVmFSczdGcV8tcXkwYmc1OFVGRW1TaDl6eURGaG8wU25n?oc=5"
         },
         {
             "source": "조선일보",
@@ -71,24 +91,19 @@
             "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTG42UW1YVl82TVExVFlWemR3aUV0LTJqOXd3R2FfQ2t1d184VWJMS1BuanZQQm80d3UzcTZfeXA4eWhndV9Nem1XbWVkUTNxN2dHRGFjeExjOEdraGRnWExhYzFtcE9CREVkZ2lwc2FEdk05UGFEZzNpVFZJUldUZ0FEYVJfejJhOW9F?oc=5"
         },
         {
-            "source": "데일리스포츠한국",
-            "title": "EPL 출전 막힌 김지수, 반년 만에 다시 임대 가능성…겨울 이적시장 촉각 - 데일리스포츠한국",
-            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE84OTFDTy1CbUdCcVN0ZThPNkN3TjNOSjVMQks2M0pmSGlXSXVtMnlDOTd5dS16eElkRVJMZko5WDVyT2ctdGNwcjVnRjczYU9oaHZrMzQwZURZcldxQTV6eWdtNTNsWlk3Y0R5Z1VxVU5idm94Nkk1WVIza9IBf0FVX3lxTE5nc2NSZVB6OGV5dmpmeHhtMlFWbWZpcXpZeTVQTjRkOUFaTjZ0VmJxd0JIVjRQQW9majlSa09jVWdQVUJuY09UT2JKTUFuUnBSeC1FaGlkSEZ3OGJJS29uT1NVeVpkNmlLakVPRk9iUmM1ZnFaNXdvclB4MUtndUE?oc=5"
+            "source": "포포투",
+            "title": "[공식발표] 韓 프리미어리거 탄생 청신호!…배준호의 스토크, 94년 만에 최고의 시즌 출발→승격 열기에 티켓 매진 - 포포투",
+            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vMVI2WEFVdUJaXzYyN3RvbkRKc2hKa2NWTkV0Y29ZOHBYUFNWb0UyUzZsT3lRMzF5S2ZWdk9zcE10c0JXWHk2Y2lUeGl5Qk1hdHo0WjZXeENyMUV6ZHA5dVJrSmltTk5jVVB4QURuVkd4Zw?oc=5"
         },
         {
-            "source": "www.xportsnews.com",
-            "title": "[오피셜] 손흥민 깜짝 통계!…EPL 족적 여전히 대단하네→골·AS 아닌 이게 7위! 2009-2010시즌 이후 TOP10, SON 이름 딱 걸렸다 - www.xportsnews.com",
-            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE14V05mazc5NjRzU0N5QnJ5NUhReUhnS25pckx2V2NXa3JFMGcxZXVoZHpqUDhxVElZeUxiQVYtYUFOY3daSzc4WHhydEVXZkpteVItcA?oc=5"
+            "source": "네이트",
+            "title": "\"토트넘은 오현규를 포기하지 않는다\" 깜짝 보도! 손흥민 추천→'韓 16호' 프리미어리거 나올까…\"가장 유력한 후보 중 한 명\" - 네이트",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE82YVc5M25VT09OaVBDbGwxTGNjdWNnLTk2TzFDWnVIeGowT3RIWnNId2lvdTNxeW5zeXZJQTZMeW1TMmVrLXRFWlZTWEVDcHdveDJ1T0FjS1ZIaTYw?oc=5"
         },
         {
-            "source": "뉴스핌",
-            "title": "[EPL] 오현규, 이번에는 진짜 토트넘 갈까…\"베식타시 핵심선수 이적 결사반대\" - 뉴스핌",
-            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9hWmk3dUdkNkZSMXlBVDNHTF9IVGZCUGlDZy1sOU1KYVVEWXZ5RXZTcFF0YzVqXzlPODJIVlNIbk5peUs2c3NmelpYZEdrbWotQ3NwaWhyRlhVX1Ni?oc=5"
-        },
-        {
-            "source": "스포츠경향",
-            "title": "“심각하게 추락했다” 손흥민이 너무 그리운 세계 축구 팬들···“PL 스타 수준 차이, 과거에 비해 너무 차이 ... - 스포츠경향",
-            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5jX08xRWppRVlqN212YlFTdDZaUHpENzQwUUlacVI0R21PSW82aTVsNzI0R0FPS0stVHVRVE8wQ3ppVnZrNWJGTzBvaHRwWU9JeTJqNjktZi1VcmJtLWfSAWNBVV95cUxNaEs2MlZ4VmlDeVg1Z2dzcWs5TVFhWlJxRmE3MnZsQWU1WHljcWFlQ2xsTmExOUw2V2o2UmRfa1I4OFVDS1lrMmZ5dGNyTkpGVEtkaVVTTndRRmZHZFlCOENpcXM?oc=5"
+            "source": "인터풋볼",
+            "title": "대한민국 역사상 이런 선수 있었나…“토트넘 그 누구도 손흥민이 보여줬던 수준에 근접하지 못했다” - 인터풋볼",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZWDVYT0JwSGpabnpFRE1zTFRsOEJJakNpVXVTREFDczhGTi1MM2RYSnEycHdCLUxGSklITkFBRU5JVV9iY0ZFNC1FQk1QZnZEMW1XRFdYb3VHMGxFdGZoQjlwYUNjWlktbjlPM1c5TWpLNkx5?oc=5"
         }
     ],
     "transfers": [
@@ -98,6 +113,13 @@
             "type": "Official Transfer",
             "from": "Bournemouth",
             "to": "Manchester City"
+        },
+        {
+            "player": "Tottenham Transfer News: Richarlison Jan 1 Exit Confirmed",
+            "date": "2026-12-26",
+            "type": "Rumor/Verified News",
+            "from": "Unknown",
+            "to": "EPL Club"
         }
     ]
 }
