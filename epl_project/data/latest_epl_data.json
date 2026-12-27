@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-27 17:09:35",
+    "timestamp": "2026-12-27 21:38:26",
     "season": 2025,
     "standings": [],
     "fixtures": [],
@@ -7,18 +7,18 @@
     "news": [
         {
             "source": "BBC",
+            "title": "Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea - BBC",
+            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQQnVvSE1FbHBieWIxWHJsaW95Rnh2RXlZZnZCUlo2eTlxUDVkV0ZUZHlmSGtRRUp1ang0aW5tYVhJLUxKelBiVDRuNVBxYlh1elFibmo2UXZfSTdFVjdkclVJVQ?oc=5"
+        },
+        {
+            "source": "The Guardian",
+            "title": "Crystal Palace v Arsenal: Premier League – live - The Guardian",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaG4ycldIVzZkcTJkWXh1cVpXUWNQUDZjbExxc2g1M3I2UHpuMUIyZGpBTDFRd0FhaC1NZUpKVVpOdWVYUmw1SGZ1MldzU0JRSm5MZkhSUXdmTndPTXV6RlJQLXYxZzRodVRDNnR4WWFhdmNYZ0lxcUp4bm9zelZBLUJGX0ZmYjA3c1pfamRSX3FlQWVkN0R3TUdteUtEMVk?oc=5"
+        },
+        {
+            "source": "BBC",
             "title": "Coventry 1-3 Chelsea: Joao Pedro marks comeback from injury with a hat-trick - BBC",
             "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QU1N5UHRSTGJnVlg0TTc4dmhFNUpWQ2NLMHhfamRnaG1NTVRMeHY0SmxweURQVUJhZzU5empuY1hldzk2aFlvUElraGlCYmJCTjlVRTZ4QldrMU1kTUNlNXpFb3lUUQ?oc=5"
-        },
-        {
-            "source": "Sky Sports",
-            "title": "Man Utd vs Nottingham Forest LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream - Sky Sports",
-            "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQbGZWdnBXT2VFWFhndzdaSXVnVEM0bk9RUzlQcVVjbmhqQnphc2theXhMdHlmOW03Q1hwWVRSZlBqdVJWQ1RLb0ZUcUZ5ZkpSU1NiVFV1VEFmWTdQVUcxY1lXekNMTExPN1RwcmNNTkoycGRBeEpJd2VRNFBXZTdBS3RJbFFGYlpoVUlPOG5YRjhWU0pNVHpfYjFfZlBMR1hCSVlnRHBUYmpibVhYOVBzb3RlRkNvV205UDVQdWRNOGhVMUJjcUdqMDR6eVF2Nkxhb2pvNFNyV2ZEbTF6ZWF6bVUtdTU3SEVPQjF6TkNJeTJITWpLOFVuQjVHN0g?oc=5"
-        },
-        {
-            "source": "London Evening Standard",
-            "title": "Arsenal XI vs Crystal Palace: Predicted lineup, confirmed team news today - London Evening Standard",
-            "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxONVJoSlBPOC1Ca0YxeGdiQkFmeHdEekNuUjVac1Mya3hrRExWNHN5bUxsS29CMkFneTZKemFBNE9xN01BQU1zMTVad3pjX0ViMUVPSVdOMTA2SUNPS0s3ZVo3cTdUb0JPU05idzhaeU1DZEIxNkZIUjFLenNqbWdTTFpwaXU4RWJZblAzZDhNOWhqYnV4SlowXzNoZHN1N1Q5ZEZ3ZURWd1BUWm1PN0QtOTJ2M0FReEVIQlY2cF9Sb2lpNUQyTUpsZVN6RWstVm15WU5mSmpubEhMdmpJZ0hOaldqQ1RCWjdscTExbEpXdDF1ZnJ5cjFz?oc=5"
         },
         {
             "source": "TEAMtalk",
@@ -37,11 +37,6 @@
         },
         {
             "source": "The New York Times",
-            "title": "David Ornstein’s The Athletic FC Q&A: Man Utd relegation clauses? Gibbs-White’s future? Liverpool ownership? - The New York Times",
-            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdUdOVU9kVmQzOGZ5MDE4VmtFTkNHMW9TUHYwRU5adlM3QUpDdWZkaVZJWE4xVWdPY0xTZ2l4N2pNU2JnUHJxR1RPb18wVWdDU3pXdTN1UXdISEpTVUZheVVMU1FVemZOMGw4VjBUd0dLZXRDUnUyM2JYekRWUWJzVmZDZ2xJQk9Dc0RFNkljRzhXcDBlVkE?oc=5"
-        },
-        {
-            "source": "The New York Times",
             "title": "Bayern Munich weighing up move for Marcus Rashford from Manchester United - The New York Times",
             "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeklTYkFZb3B0bXZXbkIzUEtEUkRnRURjZFlqeW9ZX0hRb05xb0FMYUpyRDFRcWphWDhHVF8xU0lNbXgybjNEd2FIMFFwUmRjYjFZTnA2VnJsMHV0NjZuaDdUWDhiVktBS0pTNjVkZXNmWGZwZDkxRmljV2IydVVWYjlCbnI4bE9kM0gyRkFOQ0ZRYnVfS0s0LVBpa1hPNFl1QXc?oc=5"
         },
@@ -51,6 +46,11 @@
             "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNV1VmOUF1azhGN2NmVXplYUZ1UzhrbXRrYS15QnB1SjViYl9IR3FtRjFiMk5vbThDSVp1cUdySFY2WmYyUnlDdUphZExTeWNhUWExZnBPNDN4QzFlMlVxdWROUW90NHZWQkh1S1lWOVpjRmxpYllhV1pMQTNoMWdWa2MzeHJOcEZmanBYVEJ3VjNma25FOVRSWDh1OUFtQVp4X3dOalZ4TEI2ZnBvakh3UFI2N0I2LXZQTWVSU21STkNqYUNibl9DSXp6VVJvY0dyM1o0?oc=5"
         },
         {
+            "source": "The New York Times",
+            "title": "David Ornstein’s The Athletic FC Q&A: Man Utd relegation clauses? Gibbs-White’s future? Liverpool ownership? - The New York Times",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdUdOVU9kVmQzOGZ5MDE4VmtFTkNHMW9TUHYwRU5adlM3QUpDdWZkaVZJWE4xVWdPY0xTZ2l4N2pNU2JnUHJxR1RPb18wVWdDU3pXdTN1UXdISEpTVUZheVVMU1FVemZOMGw4VjBUd0dLZXRDUnUyM2JYekRWUWJzVmZDZ2xJQk9Dc0RFNkljRzhXcDBlVkE?oc=5"
+        },
+        {
             "source": "Wales Online",
             "title": "Boxing Day Premier League fixtures and how to watch full TV schedule to New Year's Day - Wales Online",
             "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcGUxYVBscy1xX2RKVS15YlBJajI1RU5xelAtenlxcDJlX1ZweHdKcXp2bWZyT3Y4SmRoLUFOWUg4VDNSaUlnNl9sZFZiQmQ3dDVYcVRmbkR3a3pNTkJKRTVmTlhURFlhMzEwRy10MnJ1Zzd1ZzAxb2Jhdm9CbVZxdFc0ZTdkRVl0NUpZUG5LY2pjMVEyd1hmR0djN0ljVVBILVNPd9IBqgFBVV95cUxNNmpFVjJQQlJtY1p6V01oNHFNMnlGbVpCdUlBVmNFRXZnM0FZZVo2M0FaWXNRRDlvWFJha2hYZ09wWXJaWDlLbVF6Rmdydk05Y1hoX1Z2SXp6ZUk2WXdjZHkxdW1Sd1NLaTY5Ty1idUFVZlhLSUU1cnNKTk5BcGhLOGdtR1NwX2NySnk2ZTdqb1JaWVotVm9SQ3FoOGp1SU0yRzhqanU0eUladw?oc=5"
@@ -58,7 +58,7 @@
         {
             "source": "Sky Sports",
             "title": "Transfer Centre LIVE! Football transfer news, updates and rumours - Sky Sports",
-            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeVdkVlNUdFpSOHJBeFZRaURCSmVRQVozM05xRTIxX0ZFWjdLQm1iWGlLcm5tLVFlRG10M2xjM3g0SUJFbGRld0ppMXNjN05KblBSVTZuSUdHMS1qWDJMQzRJaVI1elBmVG1KWWFQeHZja3VscDRaYnRjQmdRdmNRV0hxRnNzQ3I3dlVCQ251TGYxWnZJeGZaZHFraWxpTGRNaG5haVluQklnamtPYy1ZSlNSak1Ec1d6?oc=5"
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5wTjRESXdPR1l3a0ItLW5rZkJyQlRDbmJoVGI5ME9iTnFmeXRzdXNaSnRPdXhHcHQwNzJqWEF5MjZCb19zZGhwUGZuOFp0S0EwdmhB?oc=5"
         },
         {
             "source": "Premier League",
@@ -66,34 +66,14 @@
             "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdy1qMDNuZTYwN0JHdldJMUJKdHRCb0V5cnpnTUJuOEpGek9COVZYNlI2UGU1RHlEZVpXY0NTblFZRG5jaUR2cWkyYVhnMFhQRjltRVlMYXdPZjFXR3JnMDBMTDhFcVBiX1lTWkUyeXFReTlzYUxNUy1oMG1OdHVyeEp0XzlxaXE1bFF6UGw3SnhPUjJFZmJxTFVfeENLZU01UjNGVms2REtqZUst?oc=5"
         },
         {
+            "source": "제민일보",
+            "title": "'래시포드 2년 만의 골' 맨유, 노팅엄 2-0 꺾고 강등권 탈출…프리미어리그 17위·승점 14 - 제민일보",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1MZnp0dW9MSUZEVHpldDZEY0xtdGhwaFVYZ05pRENzR3c1SElpczhRWXFKQlV2NC1mV1BCRmV1SHl5T2VlbnlCdlM5UDYzcDlqQW54eF9YRDgtMy05RnVvbzdBRFRtWjQ?oc=5"
+        },
+        {
             "source": "머니투데이",
             "title": "결국 손흥민 기록 깨졌다! 홀란, EPL 통산 128호골 넣자→英도 SON 조명 \"EPL '컬트 히어로' 넘어서...\" - 머니투데이",
             "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MY1lodXQ2c0piXzhwcmdmM3RMZFpBZFRaa1B6MEhuOFJjWmc0dDBndURqczVYNFd4V1phcWVXTFE2MzMxeS1IY2JjR1kyT1N6RTdvTzhMd2RNTTlPZTVibThGMTFUZ0pVcFHSAW9BVV95cUxPSHJQYnI2SEpYYjRscmxmbHBiNXBNWFJadHpocHhMd2lwTVFMTzNxSXJjOXRWTkY3Zmh1RV9jUDFjbU9BNk1qdFhXcGwwdHpOVWJ0V0x1WHMzX2R1ZFV2YTJrVGpseDcwaFpoWG9jWDQ?oc=5"
-        },
-        {
-            "source": "Goal.com",
-            "title": "꼴찌인데도 맨유는 맨유네...'라리가 17경기 9골 1도움' 스페인 국가대표 FW 맨유 이적설에 \"프리미어리그는 환상적\" - Goal.com",
-            "url": "https://news.google.com/rss/articles/CBMixwpBVV95cUxPNDctWWdKdG5pM1hHNGhvdWNocVM4WUFDQnJEZlkybnY3eUwtV3R4VUNzS0VLNHhIcXVuYlpyS3FrbG5jekt5SE1LeHhJOVlFczVOX2RTQ0I1R1VmUFY2Q3VwNGFsM05mbUt5eE42OGZQTGh4NFBNMnJkNnFsX25mZjdITEpDeDBYd3pyOHlPQ0E0TjZFbGxTbUtjWl9ESXM5MlVtYTd4U3RHbkZWVF8zcHFwREdoeUdKLWhycVEyeUNzTnVPRFlDa2NGeXUySVVXNndtdWtyUDl4WmlwMkxoa3ZhekFkN3gzYjhPZy1xdWRRaVNrc1I4QmVzRm40M0ZKX0h4cWZKUy1tVER0MEllVnkyWkhvRnMxajkyakVxYk9qSEJ5dWg5ZnFqbUdyTjVqZXlvbU5Gc2pheGpSd3gySGFOR29tc05fSlRncW9VUWVCaWRVWkVYT0NqOUJyRE00R0Z0YTlZX3hrNm1TcURaSUdFdFNyZjZMSUVjQlZEYklpOXhlN19KSFFHNFAxeC1hSDBxV1pPQ3B5OG1hMktSZWNCa0lVRFdVVlNlVzdEdGhkbXVCZGkwRnNXamc3UlFXZXY4dTBiSjB0ZGQ3U2p3b05Hc1FxM2w4ejRGdG4zRDRKazFwSDE5X1NQTDFqMkZUN2dxLXpyaXRCZ0RFcFVRNDZMbjVXeFVZQ2FNaFRNMm9MSXlEOC1oNFI4UVd0ajlwM2ctOVNHVFlLUThEaGdSa1UxalRCLW11RjJUZjZrMHV5MHZVRk9pc0t5UXdjdFdrVldIaXEwUmZhUHB3bHNlbTZLR0FzMVBmOERPWU1FT2lKX3kxOUJSMFhXU2gtSHZHNW53bjRUQkRoSHptSXJEMTZ0aXZWR2ZHNWstZGVYaERUWVJlZllmZl9GSzNyZHVhc01CT2JFczNseWRCZkhNREtuWTF0dnlFLUIteEIzYzlqYkIyTUE4NkVRTWRXZHAzRFdUODlyRjZ6MHJjZFhSeVdPZ0w4Mm5RNzVLaEFHRk9aMWhZcE90VjVWd29QMDQ3X3RCVWlwcEVYbTc5UVdFNUpvS3Q5MW5JeFZpMS1FRmlfTC1xMTJjZUtmVkFfMmwtV1dsejdDS3NwVFVYUDBSVnMwR0gzX3FuZkVkdU0xQWhfYTE1X2dxZ3lEUFZVcHhjNGVEUTBBZHduX3I1ckhzNXpRTnFyQ1dmdDNMYVhtZ0dZUHRqem8zcjktNnJBNTk3a2p4Z0sxQjRBNGJTY0EzbVdQQmxXVVJIZDdZcVBfc0tBVF9NRDl1SjJYczVtNEdGbnVJdEhIMjJONjZsMUV2dnNRMGNIQVF0RmlxajVNYldlRDVHOFhienVMYm10bE1zR0ZkRVdIUXkwSUVNQjVCeDcxNDYzYU5nZzJZcnE3WS05c2dHdkQ1N2Q4M0NqRWdLRVhxb0xzZEZuTlNFWVR4aVNhUUxldnd1eUQxVkV1VjVPbzNsNjJfQXJaNFJaeE5wMG9qUi1zQm83cTN2WVB4WkVET3lHUzV5cTROOUJjRV9YVERjM0VYZS1DV3JOaGs5RWZ6UEVXeHZNTHYtdE1KbmJfcGJpN3RRZHJMcDVsSHRFRGQyTXRMRGlXajk2VDZudXZrYnVTOG5OTEhtU0tERnRDN180bWk3VjRLSmg4TnVkYnNCWFRDVGVQSUo2dkJidVFmSld2Z0JCVjdhWlQ4TWVVQjZCVFNCZURob1hOMy1ocEg2dVVWLVRjSE5ZM3NiWjN4T1JCVmFSczdGcV8tcXkwYmc1OFVGRW1TaDl6eURGaG8wU25n?oc=5"
-        },
-        {
-            "source": "제민일보",
-            "title": "프리미어리그 무허가 도박 스폰서 금지, 2027년 8월부터 소매·전광판도 막힌다 - 제민일보",
-            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkWUdCWUtRMnF1WnVucWNkc09rV3dIZjRMNF96dkFnSU9IZGpZcUE4MEl0OHBCTzlkQTBzWUIzU05VWGEzVzJWdVJMSUVJVTV1X1JnQ1p1UGNGTnI5YjBSVEphUTlDR0E?oc=5"
-        },
-        {
-            "source": "인터풋볼",
-            "title": "한국인 프리미어리그 승격 5호 탄생하나…韓 축구 기대감 폭발, 엄지성 5G 4골 1도움 맹활약→스완지 6위 유지 “트리피어를 여러 차례 압도했다” - 인터풋볼",
-            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzcm0zVjdCM0kxRUdqaE40RHZGWE5RcFBtMzVKVXVBdUhfWTl5b2FaSnBIR2pTQ21SUHFKT1h6cVFHVkhHTjFGQ0UxQmpoQ04zREJSdEtneHo5NUxKd1lqTTZzX0g0dHJpZWZzbTNzYWFnYjNz?oc=5"
-        },
-        {
-            "source": "파이트타임즈",
-            "title": "2년 만에 터진 황희찬…독일서 부활, 43억 완전이적 기대 - 파이트타임즈",
-            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5YXpQLTN1cFF5QWsyRl8tSG56SXMzN3IyVHNtUEd3cThrWGI1d1BQWGUxdmxOU28zbEsxc2IzaDY5U1ctZ1dJcE1MSXFEdlM1ZnRpdHZNV29OQ3BmU0pYYlYtSGw5dw?oc=5"
-        },
-        {
-            "source": "포포투",
-            "title": "한국에 0-1 무너지고 감독직 물러나더니…야망 컸다 “프리미어리그 돌아가 다시 시작하고파” - 포포투",
-            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9BNHNlLTZQNnZUMFZNaWVGbTFTc0g2Y1pNbkZqZGVoU2gwQ2phTzZFM25ENTZXTEVWUnVLNmRDUFJDeG0zWVBVOW85NlA0aXdwcWNLUFVrYVRtVmotTEhCWWdJRVdrRmJ5Q0NUTzFZMnZYUQ?oc=5"
         },
         {
             "source": "스포츠조선",
@@ -101,9 +81,29 @@
             "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE05Qk05ank4a1ZGSm9rVl9BbUxiN3pHNUZhN0ZBSkNWeFh0Sm1RZENqSmJudVhHNjhHN0pwcTBaMkhHUG5CZzc2NUg1WGpZYWNoZXdyU25uLTVPby1PdWRxUGYtWmVCaDR5VXFBOUR4ZXptdmVhYmQ3eU5wRW1yUQ?oc=5"
         },
         {
+            "source": "인터풋볼",
+            "title": "'김민재 동료 된다고?'...못하는데 빅클럽이 또 원한다! 바르셀로나 깜짝 임대 이어 뮌헨 이적설 \"케인 백업으로 딱\" - 인터풋볼",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1WjJiekdQUER0SHdYMmI0SDM2SGM4dS1WWTgzWVk5ODc5aTlUX2ZOSXVTS2dhM1NKQ0hZc0paSk1ZUUZXcHdlb1BSUTdpU1I3Vldud0h3UnN2cGFLWjlhMnRwVmIyWWVtLU9GSkJibWxGakU2?oc=5"
+        },
+        {
+            "source": "懂球帝",
+            "title": "맨체스터 유나이티드 대 노팅엄 포레스트 중계 – 프리미어리그 실시간 무료 생중계 | All Football - 懂球帝",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE80cWw4bndMV1d4SWpxVlg0SWpZclFMcmY0VEdnWUZxR00ybDYxWmhoLUo3azUyVk91ak9mQXhfN0ZVMWotLU5KUldxV29QNmFs?oc=5"
+        },
+        {
             "source": "스포츠조선",
             "title": "'韓 국가대표' 오현규, 1월에는 프리미어리그 못 가나...'스트라이커 단 3골' 토트넘, 최전방 영입 계획 없다 \"새 공격수 추가 가능성 낮아\" - 스포츠조선",
             "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Kd0QyV185TEpQdGxMS2ZrNnhtN3FPSmZoT1BablBIb2ZLYmhBbWVaUS1ZNzc2RzFyU0VPY21QaVZpQm01ZHRXX1ExcWZHYTA5V2gzQk9vVzBRRWk0MlVFMUhveC1wY3VWYmJYOFNfeFN4WDlvWWxWS1NfUFBDUQ?oc=5"
+        },
+        {
+            "source": "제민일보",
+            "title": "프리미어리그 무허가 도박 스폰서 금지, 2027년 8월부터 소매·전광판도 막힌다 - 제민일보",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkWUdCWUtRMnF1WnVucWNkc09rV3dIZjRMNF96dkFnSU9IZGpZcUE4MEl0OHBCTzlkQTBzWUIzU05VWGEzVzJWdVJMSUVJVTV1X1JnQ1p1UGNGTnI5YjBSVEphUTlDR0E?oc=5"
+        },
+        {
+            "source": "懂球帝",
+            "title": "토트넘 대 본머스 (1-0) 경기 결과·하이라이트·골 기록 (프리미어리그) (#11 vs #12) | All Football - 懂球帝",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9NZUNtNEZuY3Z0MUJyN3RpYmc3MmlOLVFLbHd1eTlZYkpmb2hHMzQ1M2dtdEFaMXNqZzJBei1rWVVTa1I1ZFI5T1g5X1JFcVlz?oc=5"
         }
     ],
     "transfers": [
