@@ -1,24 +1,24 @@
 {
-    "timestamp": "2026-12-30 12:24:07",
+    "timestamp": "2026-12-30 19:57:59",
     "season": 2025,
     "standings": [],
     "fixtures": [],
     "top_scorers": [],
     "news": [
         {
-            "source": "The Guardian",
-            "title": "Everton 0-0 Manchester City: Premier League – as it happened - The Guardian",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWWo0eW14WE1JUGh6WWQyQ3Y2eU1rWkNEcnFJZ0kyb0R6S3E4WWpCVHJiU192bTlQT1piclMwWXZIeUNXb2w4N095VUU5UXppWGRQVjJtMjFqcFhmWmY2bXo1Q3FHaVB2SGUzUVg1OWlxMFRTdXM0TzJ1d0JfU01tNThPUC1qT3c3QXZLNlRJQzRMeW5PTy1ySEZSN05ZRG1U?oc=5"
+            "source": "London Evening Standard",
+            "title": "Fulham vs Arsenal LIVE: Latest score and updates from Premier League - London Evening Standard",
+            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQc21ka3dlRV9WWVV2SHhOQVBWaHkwWW12UlVlX09YSlJRVEpBYkVDUnhYalBBcDRSVlJZUEdLNlowSGJ1a2FwV0hscmlKeE9pNlhoUnpTMTJfZjQzZVhPMm1FQlRhTWhqMFpldHNGZS1fcVF1Z2U0M3FMVHItRDFFbkJBeERCdHhzMEwzUlpoVzlZUEwxSlh0QzJNLVYtdFFQUGo3ZTU4SGNydC1GT2ZaQ0pfcGoxV0JmRE9paUJsTWpLYW1idjNiSmtVRU5abVZBTVE?oc=5"
         },
         {
-            "source": "BBC",
-            "title": "Premier League highlights: Everton 0-0 Manchester City - BBC",
-            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfTUdJODUyUTJCeFpwaHBUa1lOOEVxUkdyQl9NWGJBZkJ6T2dVOXh4OEpramdvSFBjQ1ZUSTlCTm1fdjBNTmJFSWZ3V0NvMUgyS1JMMVFaeEsxSEdrYk94eUZSQUROUQ?oc=5"
+            "source": "Sky Sports",
+            "title": "Fulham vs Arsenal LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream - Sky Sports",
+            "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNX2R0X3Ayclo5NkV0bkx2c1NUTG1WaVpkSjhtNURTS1VmM1dfa0FLOGhIWmloR0NpSUV0T2xadEZOSnVOd1ZVOFZobnpRWF9jY0trQ3U5Z1J3RldCZkpCZTBEdHJXcE9fSUd6UVROeDNER3BLM1Jadk5CZmxvRWZLOElManBSNy1tdktJZUJQUjFiRVYwTlhCa1MwUkE5dERBay14SmVnOVRtRVVCeUE4bXA5X0tsR253eXBmbkczVGNxTW8zQU9MVWVhZFpYQ0VfQjhKa2tRX3MtZEh0YkZJWlhtUlRPN29PT2xCUVBR?oc=5"
         },
         {
             "source": "The Telegraph",
-            "title": "Rulli justifies Donnarumma axe but rest of Man City team-mates fail to turn up - The Telegraph",
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNUYzdEFodUVMWnRkelhDRHJROTFwYXBXNW5IY3I1RzhUd3FPaVV4NjJJb3kzWm5udi1JQnBDY2ZEcFdtYWFfd2lfdEhWZXN6aEI1RjNJX1d0S1BmVDRqUXJiOE1MR2xNZDE1MndXUXU0WjFWQ2JEVWtoeHd0QWx3djZVMkdteHQtcUhHYlBycHRaTjF0MHZxNkVLek11dFdnZUgtZHRNV1hSQQ?oc=5"
+            "title": "Fulham vs Arsenal live: Score and latest Premier League updates - The Telegraph",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdlAxeVpxUWppVi1RSTZFb2kyc19UV1FVX3ZWaFhSMThqOXQ1aFJjZkNZc3FDMmNRN3FPeGxEVFZuQklYa0FSR1RMazBDdXNmejZ2TTdrQmgxZzBldDFmeUVHcXFLNHVQRXdtaXJ0VlZPTGF3RXZzanVHV0QxR2dCVEtTN0w5WHBtX0JsOEllaW1pWDNGRloyM2lRUThFUjVTekpHMFowNWNfR1E?oc=5"
         },
         {
             "source": "TEAMtalk",
@@ -31,9 +31,14 @@
             "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOMEplZ1ZvRHQxZkg2ekY5ZEdNeW0tN0xhRlM4VEwzUGZqRWNJdmhOMXZSNF9ONlNFMGpJV1I2ekR0emt1d3JFcjFVeXV6YjRNZy15SUkwVWdiOEJKbl9RbGdJNWdpQVJ4TUIxWE5YUXViX3plY3hiVF9heVR3dmxaamtZbkdlQzJMZFlZT0o3SkVzRS03NFRpQzM4TWZOVU1keks3ZmVvLWlxLTZ1TldMNnlrYWtmbnhMSmRXZk5pZ0U3ekhfWXg0ZjBjbGNnMVRxd3FqM1hoaXMwWllPTjRpSGZ5UW1RbVRoakFaRlJGdk9HdHpvU3ZsbF9oSQ?oc=5"
         },
         {
-            "source": "Read Everton",
-            "title": "‘Prepared to pay’ – Fabrizio Romano confirms Everton transfer news - Read Everton",
-            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQ3BoTHR5di1GUmxWQ0Z2Z3BJWlZqZXRfTXVDenhZQ1RoclQ0UVNpZHFIZ0Q2UGljbmhmalZ5eXRlckRrOEQxRHgySmZwdmFqUXlXZmwwNExFazNiVlMwQktOQ193N1FEWFR3WWhQRTV3YVFhZVpLNWt5dEk5dXB6WDRKOURYdmFFUjQyMWM4cnI?oc=5"
+            "source": "The Empire of The Kop",
+            "title": "Fabrizio Romano relays breaking Balde to Liverpool update - The Empire of The Kop",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZVNCeExpYmNsaE5MYzVvWjdHQ0RSVTh1SzF4NWhLeGtHZDhXWVRRM1NqQUVoY0tWV2RYWGtjamgtUTlxUDQxbHNJdlBnbXJibVFuQ3FrYmo4S1FyWXZlN0w4bmVadUViSW5Ocl82b3VIUWVrN2h3cnlWVnB2TXRlcW1rZFhUcDJhX1NXMUhkWWxlR2dUaDBZWXVjTG1kMWJfT2fSAacBQVVfeXFMT0I5Ml9weEtPSDNmdnQ4NjZ4ZDgyTmZkMnI1b2d4bDFsbGxERmo1N3JDa0FoTzBCNW4tSFNfSU1EclgzcGtnR3pvVmdVdUI4RDBqSjRJQjdXUjBkWUlyeEFvSTdIS0F4T1VGdUdWRE9KeGh2TWJkWlRNNEVUQ0hsOUxjdG1DdHB4Tl9kOWZhZ3FiX3NRS3d5TS13ODFTSTJzVlh0b2ZmaUk?oc=5"
+        },
+        {
+            "source": "The New York Times",
+            "title": "The Transfer DealSheet: Latest on January window plans for Man Utd, Arsenal, Liverpool, Real Madrid and more - The New York Times",
+            "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNV1VmOUF1azhGN2NmVXplYUZ1UzhrbXRrYS15QnB1SjViYl9IR3FtRjFiMk5vbThDSVp1cUdySFY2WmYyUnlDdUphZExTeWNhUWExZnBPNDN4QzFlMlVxdWROUW90NHZWQkh1S1lWOVpjRmxpYllhV1pMQTNoMWdWa2MzeHJOcEZmanBYVEJ3VjNma25FOVRSWDh1OUFtQVp4X3dOalZ4TEI2ZnBvakh3UFI2N0I2LXZQTWVSU21STkNqYUNibl9DSXp6VVJvY0dyM1o0?oc=5"
         },
         {
             "source": "The New York Times",
@@ -42,28 +47,23 @@
         },
         {
             "source": "The New York Times",
-            "title": "The best of 2026: Our staff pick their favourite pieces (by their colleagues) - The New York Times",
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS0JFNURuUEF5dWtjYzRNZlU3WDdNMUNHa1l0dmpxRHRxZUw2N3Ftck5lTkwzQ3pnUGRWdExKU1QxQnRZRlp5R0tieWhSelNOTUV0aVlMZ3BpVVhSMGpCM05TMU5ybHJNbFo3R3J4aGgzNnJQU3BRT2drQ0FxRVBLV2JYR2M?oc=5"
-        },
-        {
-            "source": "The New York Times",
             "title": "Bayern Munich weighing up move for Marcus Rashford from Manchester United - The New York Times",
             "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeklTYkFZb3B0bXZXbkIzUEtEUkRnRURjZFlqeW9ZX0hRb05xb0FMYUpyRDFRcWphWDhHVF8xU0lNbXgybjNEd2FIMFFwUmRjYjFZTnA2VnJsMHV0NjZuaDdUWDhiVktBS0pTNjVkZXNmWGZwZDkxRmljV2IydVVWYjlCbnI4bE9kM0gyRkFOQ0ZRYnVfS0s0LVBpa1hPNFl1QXc?oc=5"
         },
         {
             "source": "Sky Sports",
-            "title": "Tottenham transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts - Sky Sports",
-            "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWVp3WUhtRmhYc2JBU3ZFTjB6bzlqWTYwcEE1T2tCeVIySGtjTzljdTNVQ3pjSkdqbXY2b1lsT0tNWEk5cW9NRmNfS1RRVy11cFJxT082dEFDdld3X1QxQmhENXJMMzAxOEIyQ3hsSzhtLWNhWXVqa1lWazZKYThqT2J6bHFuQVRhdTk0a1ByaFhOMEZUYjlPVmRHX1BYdDE0WUpGVXNXcTFyRmcwNGJpc0tZVFV0VVQ5OG1QR090bktnRUp1TzZZT3FST0hpX3k5eGVIYkFFbHFsVEtXcXc3b2ZOWVJ5ZzdRQW9QT0pCRQ?oc=5"
+            "title": "Transfer Centre LIVE! Football transfer news, updates and rumours - Sky Sports",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeVdkVlNUdFpSOHJBeFZRaURCSmVRQVozM05xRTIxX0ZFWjdLQm1iWGlLcm5tLVFlRG10M2xjM3g0SUJFbGRld0ppMXNjN05KblBSVTZuSUdHMS1qWDJMQzRJaVI1elBmVG1KWWFQeHZja3VscDRaYnRjQmdRdmNRV0hxRnNzQ3I3dlVCQ251TGYxWnZJeGZaZHFraWxpTGRNaG5haVluQklnamtPYy1ZSlNSak1Ec1d6?oc=5"
+        },
+        {
+            "source": "Sky Sports",
+            "title": "Man Utd transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts - Sky Sports",
+            "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVGxETjVqU2RwQ2J1N2o5MHliQkNSM2lLejh6TGN1UjIyTnZ3R3YyZVlQM0NBZ3dVOXF0Wk5yWHpvRl9zcmpmU2plOXRZeEhULTJuZGo3TDg2ai1SaUZObl9Md2IzUWUzNVU4LXhRWEhoeHhRZDFYb0x5T2F5dGFqZlZRWEhGZE5NTjNLdEpUSFV6bFJFM3BaQnZYU3p5OEJsMTJHS0xNbGlwbzZWM3o5a2FlUEZ1ZEtjaUIzdWxUaEdzNlcyNGMtTGE3N0FnN1pCZnk2TjBoZ1dnQUxyWUhLb0VFYWF0VC1VMDJiZQ?oc=5"
         },
         {
             "source": "Premier League",
             "title": "Fixture amendments for Premier League matches in February - Premier League",
             "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdy1qMDNuZTYwN0JHdldJMUJKdHRCb0V5cnpnTUJuOEpGek9COVZYNlI2UGU1RHlEZVpXY0NTblFZRG5jaUR2cWkyYVhnMFhQRjltRVlMYXdPZjFXR3JnMDBMTDhFcVBiX1lTWkUyeXFReTlzYUxNUy1oMG1OdHVyeEp0XzlxaXE1bFF6UGw3SnhPUjJFZmJxTFVfeENLZU01UjNGVms2REtqZUst?oc=5"
-        },
-        {
-            "source": "Sky Sports",
-            "title": "Transfer Centre LIVE! Football transfer news, updates and rumours - Sky Sports",
-            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeVdkVlNUdFpSOHJBeFZRaURCSmVRQVozM05xRTIxX0ZFWjdLQm1iWGlLcm5tLVFlRG10M2xjM3g0SUJFbGRld0ppMXNjN05KblBSVTZuSUdHMS1qWDJMQzRJaVI1elBmVG1KWWFQeHZja3VscDRaYnRjQmdRdmNRV0hxRnNzQ3I3dlVCQ251TGYxWnZJeGZaZHFraWxpTGRNaG5haVluQklnamtPYy1ZSlNSak1Ec1d6?oc=5"
         },
         {
             "source": "머니투데이",
@@ -76,9 +76,19 @@
             "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE95aHpFSXpBZFl0YVJUVVhPZ0g5TXUzZVFFb25qTVpOZ3YxTDJRb0JRZGk3WjNiZ3JjRmdRNHFLaXZod0YxZFhmTW5aSjFCalRuVE51dVd4SDVSRTFSeDRPQm5lQUMyMVVYY1FUOHF0RmVvTHlSTFZYd3RySjVoZw?oc=5"
         },
         {
+            "source": "이투데이",
+            "title": "토트넘·맨시티 나란히 무승부…프리미어리그 연말 일정은? - 이투데이",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3QzFOcWM1Nk1tVG1jRFcxUVhxNi16UUxncmMwdWMyR2RfYXpPa1JiZlF5Qk1nNUNTR243a09WTUFtZVFHanEyUDZHVW45ZXowUkdONg?oc=5"
+        },
+        {
             "source": "조선일보",
-            "title": "\"오현규, 진심으로 프리미어리그 가길!\" 셀틱 벤치 신세였는데...'무려 430억' 대형 이적설에 스코틀랜드도 깜짝 - 조선일보",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNX0xCSjZsZzhZTm9hSkJMb3IxaFQ1TkJUY0t3Ykt1OXVZdVZWZzhKV2JvNUVtWVZmenhqSl85R0ZtNjNEcnE5Z3pIUzJBNUdjZGNuUXd3N2huOV8xWHJ4SndpczRNemNFM2d3VFRrQ0NYb09seUxMVmhUb1FRTll5OHo3cW9pVXVmSC1Z?oc=5"
+            "title": "래시퍼드 쐐기골… 맨유 강등권 벗어나 - 조선일보",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ1lTN1BOd1NvUmdUNXJFdDd2cnpLMVZMQmFlOVM3UzV0Qm5LcEZ0Y0FycVZBVXYxbFhzUTJnX3dQQmdIWkllbVRwZ01ZRmhPNS0yTG5hMV94S3hCMG5HLUxpNGJsNVpqZnhfbFBqTUktYVJJVHVsTUgzNm5rOFRxSkx0YjhFOXlMcUhF?oc=5"
+        },
+        {
+            "source": "MHN스포츠",
+            "title": "\"누녜스로 변해버렸다\" 리버풀 'PL 역대 최고 이적료' 공격수 대굴욕! 2138억 투자에도 처참한 골 결정력→빈 골문 앞 황당 실축에 비판 쇄도 - MHN스포츠",
+            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Ub2pia1BlUkdJTnluaEdqVmdhU1pJY3ZjQURQSEFkVDNqTTNqRzJ0RUpRVGpIMHFyS2tUV29Gck5GTXFJZGEyWUc4RjRrZ2c5anNWcFIwNHJJbklCX0pxNXhpdw?oc=5"
         },
         {
             "source": "인터풋볼",
@@ -86,24 +96,14 @@
             "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBOUGZoN2NmR1F0WEpuU3RDMmZTTTlOZDhrVzE0di1JaEZuTzFXX1ZLU2xYOXZCaDZIYVdEbDhEY19vYjRoNFlzRkwwVEJTVGR6YkxzQm1zUEdfVFEtQlpnV0tER2NLRFNwSWRYU2xOa244LURU?oc=5"
         },
         {
-            "source": "매일신문",
-            "title": "반환점 돈 잉글랜드 챔피언십(2부 리그), 코리언리거 활약에 승강 달렸다 - 매일신문",
-            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAwTllWenhvdE9TZXVWWk1OM1JlSWRmeDJ5UXY0OWNXenZDQmFQNDltd0UxSlBpVkpMcEVqT0tVMUJNTW9YR01xNWdZN2hNbUExVzE2bE1qTUF1emdERlhxT0ZR?oc=5"
+            "source": "경기신문",
+            "title": "그라운드여 안녕....'국가대표 출신' 미드필더 김보경(FC안양) 은퇴 - 경기신문",
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8yRTlfYnduTk9Od3RkZGU1d3MyR0ZCMS0zSjM0Ynh4Tk9ONG9nUXZnTnRFbXJ5R2ZtTldrTDhUUGVqU2ZleURnMmdHRFI3VHVPU1VEUmdwbHdneW1fN3JLVkRn?oc=5"
         },
         {
-            "source": "이투데이",
-            "title": "토트넘·맨시티 나란히 무승부…프리미어리그 연말 일정은? - 이투데이",
-            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3QzFOcWM1Nk1tVG1jRFcxUVhxNi16UUxncmMwdWMyR2RfYXpPa1JiZlF5Qk1nNUNTR243a09WTUFtZVFHanEyUDZHVW45ZXowUkdONg?oc=5"
-        },
-        {
-            "source": "Goal.com",
-            "title": "손흥민 이을 '韓 축구 에이스' 오현규, 토트넘 이적→PL 무대 입성 끝내 불발되나…\"아게호와·파블리디스 동시 영입 추진\" - Goal.com",
-            "url": "https://news.google.com/rss/articles/CBMiggtBVV95cUxQWVZlQ180akVFRjEwbUN3S2prV2I1dXBfTGFOVWc3eGkyYURlTlZKT2pCSHVLU05ZbnVHcmNSZVEzWlk4empZVWRHVkxGM24xclJrNHNrM3FjVXZVR1lyblpOUXNjLVpTbWMtUllMVjdZTWY3UE5NemYxR25qVnZXV1lQbk9QZEhMWTVSWXczOUdoa0ZPclZVd2lZSzZ3WTFjN3lOR3dEVEJweXFUVnlpamtySkFPX3l1WU1kQlJSWUhkbm9DTlRGelhUOG1ka295MVZCenZNNGd2UFpPZWdKUG9WMTdFdU44eXVPX0RiVEZnVWNfNmx1NThxVndnbzhGWTBiNVpmNnVQQ1llMEVzeTZEQUJBc0FWSTUxZVIybkFFVzV0YzU3ZTJ1ajZmRlpxTjNTZ0NreGdEdUxoY09mUUhLek9vUDBXWmNHZGdFUlY5Y1RlQkdTN1h2U1hBRWtmd0swOWNjZ0FVQUtvZHpERUdzWnFnNUpGbGN5Q0ZuS2NlUTdmRFE1SHhPdExrRjNMRzhablpTUDNZbllDaFh5VjBKbTZpWjZsQjd5TFZ5UVBVdWtQMWlsZ1JNd3JIMzg0U0JWeXIyX0F6M1BEd2wtdm5VcldlSWZRUUpIU2ZwX1JwUUticlVjRlUtZFluUWJQQnVMY1JPUUE1S3djZGFzenpqNE5TbnpwSUZBMFA0MThjRTlPWF9WamVpSHFMTW1BS1NpcTctZ2kwd01yaWtXTXpEcThiSk93M3ZFQ09xa3RjQlNfT083NE5UMm9MazRwaERvM0dqLVRHdVB4Tk5Za2pOUm9idEo5aHFDNHI1TDFOOTVXWE40dXlOTmk0ZFRoVGlCbkRvd293aDkxS2U0V3ZHNkxZSVdxQVRoazBlX3V3NGRrM29DUTRCRXQ0TG44b3Z2MmtaSlJWMG5IZW1FSTMxYW1Yc1RaNXh0TzJRNW9IbFFHcFRVcE1PZ0tBaDZEcnNHcnhDS21NUnBMS3kzZmZMS19sQ0FIVXBDNzNZZ05mZVUwZHk0N01mc0QzcW42Mmp3MmswcnpfRzcxQ19DdjhlcUMxOENRcjN6eHNxUUwyNTlCWERtZG04ODJZVnlsNHVxLUFBSjRlSGhKZ1QyX3NpSm9DUEw3V0dQNjI4aDZZQUpObjZnU3BKNUhxS29hWjhHMDhyT1o5bmRobENROVd6bEdHMURuTlpzM202Rld0RkVlS01qVEkxVWxnT21rYWNrNlB1QVE2dnZ5cWZuRHNHN1ppT0hmSmoycTRiWllvcEN2c2RFellHekJwQ2MzMWU2WUJwRHlnclF6ZW40SE1zd3h5a3ZHT2dpY3FWdVZsUFgtNXVyRlI2S3o4cmtmZ0NqUmNsYTBtbzFyMW1QMVAyNVZXS09oRkNqMm1JeUgzMmtaQV9FWnZIbjlISHV3LWdkSW11RXEtVjBMSmNnVVN3STVaQmZGR0otSHVBUmJqQWEtdFZDcDljaUlXQzN3SFgzQ3lLeG9JOHN1cGdmaHJHMTZKZ29WZGdSNVl1ajBpd0xTMUQ1UFhUR0ZRdlAwakpCMFVXTktBYW41OTYzM2RKRXhMVTBobm9fckU4dC1xRk1aTFg1QlV2ZGZGSTBiem9nUGFPNmVqZDA2SlY5UTRMZEdEdWNuNWRiSU02TDczYnZyZG41YWJibFREdVdiT19LV1ZQdlJGaWF3RjBURU43N1FrRWUyeUF3eUJBMXllWkVwcHgwYU1kSnJ1QjZ5WTRrRzU4VW0tZ2RRakJBWFFiWUZPaktwX3JDbXB5LTc2OWNkaWQwYlVjVHNqcEdYV09Tb1hRQjhkSlk3bUw3RS1MVE54c3NkMkQyT05jdmlpVjZSaEdBUkV4cHdSb2dFekE?oc=5"
-        },
-        {
-            "source": "bnt뉴스",
-            "title": "프리미어리그 순위·18R 남은 일정 - bnt뉴스",
-            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NY2NDeTVmb21JVFZ3N2NPUWxKVWRrWDFVczZhRW5JUEJsZmdGWkRUUkM1UHFlSkR0bjRVRms1RC1PYXlTdTRncm82czctY1VoLUMwSTBMY0J2U0JXdnVrdjY5Qm4?oc=5"
+            "source": "懂球帝",
+            "title": "맨체스터 유나이티드 대 노팅엄 포레스트 (2-0) 경기 결과·하이라이트·골 기록 (프리미어리그) (#17 vs #13) | All Football - 懂球帝",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE80cWw4bndMV1d4SWpxVlg0SWpZclFMcmY0VEdnWUZxR00ybDYxWmhoLUo3azUyVk91ak9mQXhfN0ZVMWotLU5KUldxV29QNmFs?oc=5"
         }
     ],
     "transfers": [
@@ -113,13 +113,6 @@
             "type": "Official Transfer",
             "from": "Bournemouth",
             "to": "Manchester City"
-        },
-        {
-            "player": "Summer transfers 2026: All the Chelsea ins, outs and new contracts so far | News | Official Site",
-            "date": "2026-12-30",
-            "type": "Rumor/Verified News",
-            "from": "Unknown",
-            "to": "EPL Club"
         }
     ]
 }
