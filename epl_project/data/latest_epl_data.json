@@ -1,14 +1,64 @@
 {
-    "timestamp": "2026-12-31 07:30:54",
+    "timestamp": "2026-12-31 15:51:08",
     "season": 2025,
     "standings": [],
     "fixtures": [],
     "top_scorers": [],
     "news": [
         {
+            "source": "The Guardian",
+            "title": "January transfer window 2027: what every Premier League club wants - The Guardian",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMjhpdjhJVFVZUGIzckpHVl8tQ3NxRTI2R1FFamIzdklWQkIwUjB5Q1pKcllNNjJIN1ZpeFpjRE9vZVYzbmVad1pTQWtkOHQyelpyNWZkZi0wWTBXZGZlQjNPTFo2WG1zQnRkQkw1MTNIbnVDU3dhZUZpRnNqbEc0V2ZmSEZRNXpoVDN2LXhDa2ZaZ1VzMlBicEp0Wm11SlpxWDBPczRZakRUM2dVekVmQmJveVg?oc=5"
+        },
+        {
+            "source": "London Evening Standard",
+            "title": "Man City XI vs Tottenham: Confirmed team news and predicted lineup - London Evening Standard",
+            "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYzB4YVl0aVVZN0dUZFBMdFhpZ3JucHZ2eGU5cnNpOENsaUJLXzFjcjFHVU9pbXp6RVMzbE1MWi1haHdnR2V2ZmE4VG5mWkNkQ1VHM2pLWGVZMkZMUFlNRk1feWtQcUlaeEtlb1NlQTVYd3h2bFgxeGtyU05wcFphb3pKY2NPWUNwT2dGdGxGZHZtV2x3WDBhaS1KTHJRYk1WSklvajc0OExoZ01fVG9FRE14NlRhdzAzd1ZvQjE3bEtlaFA5bl9FVWtzV0szOU9xemxLZDJMTmRMQQ?oc=5"
+        },
+        {
+            "source": "BBC",
+            "title": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look - BBC",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xcmoyVU9kdElWRV8zWkFuRWw2MktUZkx2akI1UmVkcHFXX09kMXZTV1JGSFVLR09OU29uRVJXeWxSdDljTkdHYi1obTFxZUdOMjhPVVJTa29CS1Y4c1lLd2k1ekhuOWpH?oc=5"
+        },
+        {
+            "source": "TEAMtalk",
+            "title": "Fabrizio Romano reveals whether Man Utd will sign Calvin Bassey after 'official contact' - TEAMtalk",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOXpURGxHc1F0UGRJc2pIZUxvdFBYNXNQa2V3Mm9UX1VXVXFvdDc1VEhmcjVQZHFSdEp3S0VPMlRvWE5ZSFNrWVRWenZ4elFJZ0ZnbWN6aDFSMGVYTFNnN0FlVXZMVXpzdHhCX3o3WkxjYVcyWFVmemhQNk1tTGZvQUt3WXBWdnJPaGhhTVJGSnVrclo3cGllMHIzWExqdzk2UkpFRU1Tbw?oc=5"
+        },
+        {
+            "source": "FootballTransfers.com",
+            "title": "Man Utd dealt huge January blow as Fabrizio Romano confirms official transfer u-turn - FootballTransfers.com",
+            "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOMEplZ1ZvRHQxZkg2ekY5ZEdNeW0tN0xhRlM4VEwzUGZqRWNJdmhOMXZSNF9ONlNFMGpJV1I2ekR0emt1d3JFcjFVeXV6YjRNZy15SUkwVWdiOEJKbl9RbGdJNWdpQVJ4TUIxWE5YUXViX3plY3hiVF9heVR3dmxaamtZbkdlQzJMZFlZT0o3SkVzRS03NFRpQzM4TWZOVU1keks3ZmVvLWlxLTZ1TldMNnlrYWtmbnhMSmRXZk5pZ0U3ekhfWXg0ZjBjbGNnMVRxd3FqM1hoaXMwWllPTjRpSGZ5UW1RbVRoakFaRlJGdk9HdHpvU3ZsbF9oSQ?oc=5"
+        },
+        {
+            "source": "The Empire of The Kop",
+            "title": "Fabrizio Romano relays breaking Balde to Liverpool update - The Empire of The Kop",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZVNCeExpYmNsaE5MYzVvWjdHQ0RSVTh1SzF4NWhLeGtHZDhXWVRRM1NqQUVoY0tWV2RYWGtjamgtUTlxUDQxbHNJdlBnbXJibVFuQ3FrYmo4S1FyWXZlN0w4bmVadUViSW5Ocl82b3VIUWVrN2h3cnlWVnB2TXRlcW1rZFhUcDJhX1NXMUhkWWxlR2dUaDBZWXVjTG1kMWJfT2fSAacBQVVfeXFMT0I5Ml9weEtPSDNmdnQ4NjZ4ZDgyTmZkMnI1b2d4bDFsbGxERmo1N3JDa0FoTzBCNW4tSFNfSU1EclgzcGtnR3pvVmdVdUI4RDBqSjRJQjdXUjBkWUlyeEFvSTdIS0F4T1VGdUdWRE9KeGh2TWJkWlRNNEVUQ0hsOUxjdG1DdHB4Tl9kOWZhZ3FiX3NRS3d5TS13ODFTSTJzVlh0b2ZmaUk?oc=5"
+        },
+        {
+            "source": "The New York Times",
+            "title": "David Ornstein’s The Athletic FC Q&A: Man Utd relegation clauses? Gibbs-White’s future? Liverpool ownership? - The New York Times",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdUdOVU9kVmQzOGZ5MDE4VmtFTkNHMW9TUHYwRU5adlM3QUpDdWZkaVZJWE4xVWdPY0xTZ2l4N2pNU2JnUHJxR1RPb18wVWdDU3pXdTN1UXdISEpTVUZheVVMU1FVemZOMGw4VjBUd0dLZXRDUnUyM2JYekRWUWJzVmZDZ2xJQk9Dc0RFNkljRzhXcDBlVkE?oc=5"
+        },
+        {
+            "source": "The New York Times",
+            "title": "Bayern Munich weighing up move for Marcus Rashford from Manchester United - The New York Times",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeklTYkFZb3B0bXZXbkIzUEtEUkRnRURjZFlqeW9ZX0hRb05xb0FMYUpyRDFRcWphWDhHVF8xU0lNbXgybjNEd2FIMFFwUmRjYjFZTnA2VnJsMHV0NjZuaDdUWDhiVktBS0pTNjVkZXNmWGZwZDkxRmljV2IydVVWYjlCbnI4bE9kM0gyRkFOQ0ZRYnVfS0s0LVBpa1hPNFl1QXc?oc=5"
+        },
+        {
+            "source": "The New York Times",
+            "title": "David Ornstein’s The Athletic FC Q&A: Is Antonio Nusa an Arsenal target in January? And who is Marcus Reed? - The New York Times",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUzNyY3VYU1pBajBQem5heGxaMkFvakhxOHJjWHNOUTNVV05WaWhJeExGb2JPVjFrQmZSYmVtT2VVaUlhMFc0YmcwcFNvWk91NzExWnd6VXpQTXRUZmRsN29fX1BZY2g5Z3dxc1N4ZEpxQ2tzX3p4YzBNY2FBR1JOaDNGRnlsWElEV3R6MDBpZjE?oc=5"
+        },
+        {
+            "source": "Sky Sports",
+            "title": "Premier League transfer news: What every club plans to do in 2027 January window - Sky Sports",
+            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVWhhR0t2clZPbmRRZGs2SzNiSzl1V1FkcTE2NkE2Z0ZxaVVpRGFhQ1pYbGNFZkxheTBGYVgtS2JVTm1VRXAwa2RrZ25SNnlLOVBIUUZ3QmdFZTVZbzRMcGZsVEItd2VEczhZNzFiWkZiOWlRN0lLLTdFaU1ySkg5cDJKNXdtUGF3c1JCNmhSY0JUVHhKT3BVZVhpTnkwU2E5T1pGdF9pR0hkU2V2OGRBZEFMLWVuVkZpTXFqb3R5eGFtTEM2VEY4?oc=5"
+        },
+        {
             "source": "Sky Sports",
             "title": "Transfer Centre LIVE! Football transfer news, updates and rumours - Sky Sports",
-            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5wTjRESXdPR1l3a0ItLW5rZkJyQlRDbmJoVGI5ME9iTnFmeXRzdXNaSnRPdXhHcHQwNzJqWEF5MjZCb19zZGhwUGZuOFp0S0EwdmhB?oc=5"
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeVdkVlNUdFpSOHJBeFZRaURCSmVRQVozM05xRTIxX0ZFWjdLQm1iWGlLcm5tLVFlRG10M2xjM3g0SUJFbGRld0ppMXNjN05KblBSVTZuSUdHMS1qWDJMQzRJaVI1elBmVG1KWWFQeHZja3VscDRaYnRjQmdRdmNRV0hxRnNzQ3I3dlVCQ251TGYxWnZJeGZaZHFraWxpTGRNaG5haVluQklnamtPYy1ZSlNSak1Ec1d6?oc=5"
         },
         {
             "source": "Premier League",
@@ -16,9 +66,44 @@
             "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdy1qMDNuZTYwN0JHdldJMUJKdHRCb0V5cnpnTUJuOEpGek9COVZYNlI2UGU1RHlEZVpXY0NTblFZRG5jaUR2cWkyYVhnMFhQRjltRVlMYXdPZjFXR3JnMDBMTDhFcVBiX1lTWkUyeXFReTlzYUxNUy1oMG1OdHVyeEp0XzlxaXE1bFF6UGw3SnhPUjJFZmJxTFVfeENLZU01UjNGVms2REtqZUst?oc=5"
         },
         {
-            "source": "Sky Sports",
-            "title": "Coventry transfers, latest news, rumours and gossip: Live updates, goals and highlights - Sky Sports",
-            "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMnlTZzRmcHFLcW9RQVJNM29IR0tNVDBDOUFabTNjSGs1U05BSWVqbEs3eVJlN1E4Z1NiMzdUbWFpWVVvc0tETVZmY25heFc4OVgzTGVjMmJnbVhRcHREWXlSVWZyUGhpWTBIQVlPeFpwX2dKclRvS2tNeUpqa0NfV2QzUGNDZmRJZHo4TUR2dm9oejNjakRBR0E2aktfQWJ1TmRQR1VCVTZRYkt3NGJ2eUxCNkJiUVUyN09RMEMzYkppQk93YjhFb29TNmJxWjVualNn?oc=5"
+            "source": "SPOTV NEWS",
+            "title": "'韓 축구 초대박!' 16호 프리미어리거 탄생하나! '최근 5경기 5골' 오현규, 토트넘 아닌 브라이튼 깜짝 등장 \"430억 지불할 수 있다\" - SPOTV NEWS",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2R19XSXBaa0lKUDZKYXYwd25xcG0tVGRCSEthSkxiTXlRT3FrMG9kLURLTjN6SnVVRFlsVWs2RW52T3JLaTFyOEZjTFVEd0NYMmsxNEphUXM4ZUw3Q25JQkZSMHF1M2w1LUpqOXNfekc?oc=5"
+        },
+        {
+            "source": "제민일보",
+            "title": "‘촐리스 결승골’ 아스널, 풀럼 2-1 제압…6점 차 선두·리그 13경기 무패 - 제민일보",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5TVnZyM2VLRXI1T2ZfNUFKU3lTRHY1ZmJpQ2pxd01KRkF0UGU1Y3FkdGExREktYy1kaEtIYVhQcGxLTGlKdm5iMmpGODdzTldJUUNENVdGYWdpcmdYd2VaOVhLUnRtQQ?oc=5"
+        },
+        {
+            "source": "뉴시스",
+            "title": "EPL 맨유, 선덜랜드 꺾고 2연승…리그 15위로 순위 상승 - 뉴시스",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOZ0tpM0YzRzh4elJhX0ZSTlRQdFN1YUItMlJiNGJGT2lOSldVRnMzQkYyamhxNDZFN1lIYnlwRmRSMi1IZG40ZWRrTW1yN2t5NlRMQkhsNW41bEl1WWYxctIBeEFVX3lxTE5kZlZxT0RhZUNfSnBWR0QyWEI3cjh1SjNlV0dtRERFMlhYcWVMYkZwSXN3SWYyMU8yQ0dHWGlXUUVRWTFaamtKZkJtelBnOHJuUDFlUnJLOTJ6ZHJmYU1HQmZkajhpNEZrRjhwS0dkaFZIdTMycjJBYg?oc=5"
+        },
+        {
+            "source": "조선일보",
+            "title": "\"오현규, 진심으로 프리미어리그 가길!\" 셀틱 벤치 신세였는데...'무려 430억' 대형 이적설에 스코틀랜드도 깜짝 - 조선일보",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNX0xCSjZsZzhZTm9hSkJMb3IxaFQ1TkJUY0t3Ykt1OXVZdVZWZzhKV2JvNUVtWVZmenhqSl85R0ZtNjNEcnE5Z3pIUzJBNUdjZGNuUXd3N2huOV8xWHJ4SndpczRNemNFM2d3VFRrQ0NYb09seUxMVmhUb1FRTll5OHo3cW9pVXVmSC1Z?oc=5"
+        },
+        {
+            "source": "이투데이",
+            "title": "아스널, 풀럼에 2-1 역전승…맨시티와 승점 6점 차 - 이투데이",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0bnFvREZZcTc5OHZaUEpDbmNFZkxiYTF2SGNaSjh5OG1lbkR6UVpkVWo2dVkwSlZEaHJENDJaMGtUaTdGMW93WGNUZmxLeVhlc1ZBVw?oc=5"
+        },
+        {
+            "source": "스포츠조선",
+            "title": "'한국 축구 초대박' 배준호, 이렇게 좋을 수 있을까...韓 역대 16호 프리미어리거 등극vs'빅리그' 리옹-툴루즈 FA 이적, 경력 대반전 기회 등장 - 스포츠조선",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZQ1o3clo5TkFVQnBSV2pMcDVkVFJBeGlqUFh3dEdwcjZvMjZIdmVUbmdWRUNIb256M0sya0w5YS1sdlBBV19BR0dXSGFEWW4tNUQwQkRqY2ZaQVZVN3NlVHQ2MWI2RWczLS0yanlDcmJCQlExRlBDX0ZxeHVkUQ?oc=5"
+        },
+        {
+            "source": "스포츠경향",
+            "title": "[PL·리뷰] 맨유 ‘20→15위’ 수직 상승! ‘리그 2연승+무실점’ 달성, 래시포드 대활약 속 선덜랜드와 홈... - 스포츠경향",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBZU1JiUWpBZG1GRTdyZk9PUVppRDBFVGxSUk4wVTZnMldpb0VPTmlyZzVQeThGMHFteUVjb1Z3b3ItNWY4WW9feG00UVV1Y1dBXy0zdk5IQW9oQ0NCeGfSAWNBVV95cUxOUHJPM2tPMWVrRUtWTDNaaFBQRDZNRC1QM1NCRWtBb2NjTkh4b09saEItUmFHbF9UNEFSOUZRZ2tmd2hIZTZDOUFlNXJCRGZXOGppTC1jV19YWHJBQ29PQUdFVHM?oc=5"
+        },
+        {
+            "source": "인터풋볼",
+            "title": "‘깜짝’ 소식! 손흥민, 토트넘 복귀 원한다…“10년 지내면서 사람들과 깊은 유대감 형성, 은퇴 이후 어떤 형태로든 돌아가길 바라고 있다” - 인터풋볼",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LejZoR0ZfTXJtQV9ZZzFWWlJjZ2s1TXNESGtLRkZLd3QtbkdieWZfaTJ2aUJKTzRGYzFkWHZhS2paTW54SExkcVNTa0JheTJhZmxfaXZ2ejVaekR2V3VqMlBadkt0UDdNT2UwYVNZTHg0TFVU?oc=5"
         }
     ],
     "transfers": [
